@@ -27785,8 +27785,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "baggaid-x-famignol",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-26T13:23:05.270Z",
@@ -28574,6 +28573,30 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "amphinobi-x-carchacrok",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-28T23:17:12.329Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Lanssoréen x Carchacrok",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "lanssoreen-x-carchacrok",
    "idx": null,
    "avant": null
   }
@@ -34985,6 +35008,31 @@
    "par": "Marlou'ent",
    "img": "https://www.noelshack.com/2026-48-7-1795907154-garchompxgreninja-helicopter-depardieu.jpg",
    "id": "amphinobi-x-carchacrok"
+  },
+  {
+   "nom": "Lanssoréen x Carchacrok",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Lanssorien",
+   "b": "Carchacrok",
+   "types": "Dragon/Spectre/Sol",
+   "talents": "Infiltration / Corps Sain / Corps Maudit / Voile-Sable / Peau Dure",
+   "adn": "",
+   "desc": "",
+   "mega": "peut-etre",
+   "megaNote": "",
+   "expl": [
+    "Fusion thématique avion supersonique, idéal pour une monture volante.",
+    "Lanssorien :\n\"Lanssorien est inspiré d'un amphibien préhistorique, le Diplocaulus : un fossile complet de la queue de cet amphibien n'a jamais été découvert, ce qui pourrait être l'inspiration de sa queue fantomatique. Sa tête ressemble à un Northrop B-2 Spirit, un célèbre bombardier furtif.\"",
+    "Carchacrok : \n\"Quand il se recroqueville et étend ses ailes, on dirait un chasseur. Sa vitesse est supersonique.\"\n\"Il vole à la vitesse d'un avion à réaction et ne lâche jamais sa proie.\"",
+    "Son utilité en stratégie reste à démontrer ; cela dépendra fortement de ses ADN mystère."
+   ],
+   "tags": "Aéroporté, Spécialisée, Monture, Stylax, Expérimentale",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "https://www.noelshack.com/2026-48-7-1795907781-garchompxdragapult-fusion.jpeg",
+   "id": "lanssoreen-x-carchacrok"
   }
  ]
 }
