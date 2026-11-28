@@ -27742,31 +27742,7 @@
    "msg": "Modification : Tags",
    "coll": "propositions",
    "ref": "dracolosse-x-airmure",
-   "idx": 51,
-   "avant": {
-    "nom": "Dracolosse x Airmure",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Dracolosse",
-    "b": "Airmure",
-    "types": "Dragon/Vol/Acier",
-    "talents": "Fermeté / Armure rouillée / Regard Vif / Attention / Multi-écaille",
-    "adn": "ADN mystère Airmure octroyant lévitation. ADN mystère dracolosse, amélioration supposée de multi-écaille mais avait échoué sur la fusion de Lana.",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Pas rentable, car pas de synergie notoire entre Méga-Airmure et Méga-Dracolosse à mon humble avis",
-    "expl": [
-     "Une fusion très défensive de type Dragon/Acier, avec lévitation et multi-écaille.",
-     "L'ADN mystère dracolosse, amélioration de multi-écaille, pourrait décupler le potentiel du pokémon.",
-     "Je présume que l'ADN mystère dracolosse nécessite de prendre le talent \"mue\" lors de la conception de la fusion pour fonctionner : étant donné que l'ADN opère directement sur la potentialité des écailles, la mue pourrait faciliter le processus de transformation de celles-ci ?"
-    ],
-    "tags": "Strat, Expérimentale",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "dracolosse-x-airmure"
-   }
+   "idx": 51
   },
   {
    "d": "2026-11-26T13:00:39.415Z",
@@ -28550,6 +28526,30 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "drattak-x-roitiflam",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-28T21:36:43.074Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Gurren Lagann ( Minotaupe x Golemastoc [PUTAIN] )",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Potentiel méga",
+    "Précision sur la méga-évolution",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "gurren-lagann-minotaupe-x-golemastoc-put",
    "idx": null,
    "avant": null
   }
@@ -34910,6 +34910,33 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "drattak-x-roitiflam"
+  },
+  {
+   "nom": "Gurren Lagann ( Minotaupe x Golemastoc [PUTAIN] )",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Minotaupe",
+   "b": "Golemastoc",
+   "types": "Sol/Acier/Spectre",
+   "talents": "Poing-de-Fer / Annule Garde / Maladresse / Force-Sable / Voile-Sable / Brise-Moule",
+   "adn": "",
+   "desc": "",
+   "mega": "oui",
+   "megaNote": "Méga-Minotaupe x Méga-Golemastoc",
+   "expl": [
+    "Combo Annule-Garde ( via Golemastoc ) x Attaque qui TUE en un coup ( Empal'Korne / Fissure via Minotaupe )",
+    "Peut méga-évoluer, combine deux talents qui permettent d'outrepasser les capacités de protection comme Abri. ( Poing invisible x Perceuse x annule garde x Empal'Korne ??? )",
+    "La méga-évolution peut transformer ses POINGS PERCEUSES en MISSILES.",
+    "Fusion MECHA thématique Gurren Lagann giga perceuse [PUTAIN]",
+    "Peut voler grâce à Golemastoc",
+    "PUTAIN"
+   ],
+   "tags": "Strat, Aéroporté, Stylax, Thématique, troll, Monture, Méga-fusion",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "gurren-lagann-minotaupe-x-golemastoc-put"
   }
  ]
 }
