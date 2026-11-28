@@ -27813,27 +27813,7 @@
    "msg": "Modification : Description brève",
    "coll": "propositions",
    "ref": "base-triopikeur",
-   "idx": 15,
-   "avant": {
-    "id": "base-triopikeur",
-    "nom": "Base Triopikeur",
-    "kind": "base",
-    "base": "Base Triopikeur",
-    "a": "Triopikeur",
-    "b": "",
-    "types": "",
-    "talents": "",
-    "desc": "Utiliser la capacité spéciale Piège pour bloquer un Pokémon adverse contre lequel on a l'avantage, et prendre un KO.",
-    "mega": "",
-    "megaNote": "",
-    "expl": [],
-    "tags": "",
-    "real": "",
-    "pour": "",
-    "par": "",
-    "img": "",
-    "adn": "Triopikeur : séquence validée chez Popol — « la séquence véné de Taupiqueur » (ép. 300) ; « L'Adn de Famignol et de Kangourex semble s'être révélé sur son évolution » (ép. 381)."
-   }
+   "idx": 15
   },
   {
    "d": "2026-11-26T18:22:00.000Z",
@@ -28616,6 +28596,43 @@
     "par": "Marlou'ent",
     "img": "https://www.noelshack.com/2026-48-7-1795907781-garchompxdragapult-fusion.jpeg",
     "id": "lanssoreen-x-carchacrok"
+   }
+  },
+  {
+   "d": "2026-11-28T23:25:54.680Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Amphinobi x Carchacrok",
+   "champs": [
+    "Image"
+   ],
+   "msg": "Modification : Image",
+   "coll": "propositions",
+   "ref": "amphinobi-x-carchacrok",
+   "idx": 67,
+   "avant": {
+    "nom": "Amphinobi x Carchacrok",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Amphinobi",
+    "b": "Carchacrok",
+    "types": "Eau/Ténèbres/Dragon/Sol",
+    "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
+    "adn": "",
+    "desc": "",
+    "mega": "oui",
+    "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
+    "expl": [
+     "Fusion thématique hélicoptère",
+     "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
+     "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
+    ],
+    "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "https://www.noelshack.com/2026-48-7-1795907154-garchompxgreninja-helicopter-depardieu.jpg",
+    "id": "amphinobi-x-carchacrok"
    }
   }
  ],
@@ -35024,7 +35041,7 @@
    "real": "",
    "pour": "",
    "par": "Marlou'ent",
-   "img": "https://www.noelshack.com/2026-48-7-1795907154-garchompxgreninja-helicopter-depardieu.jpg",
+   "img": "portraits/garchompxgreninja-helicopter-depardieu-mx11gnmu.webp",
    "id": "amphinobi-x-carchacrok"
   },
   {
