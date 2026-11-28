@@ -27764,8 +27764,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "xatu-x-moumouflon",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-26T13:08:24.198Z",
@@ -28550,6 +28549,31 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "gurren-lagann-minotaupe-x-golemastoc-put",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-28T23:08:42.674Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Amphinobi x Carchacrok",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Potentiel méga",
+    "Précision sur la méga-évolution",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "amphinobi-x-carchacrok",
    "idx": null,
    "avant": null
   }
@@ -34937,6 +34961,30 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "gurren-lagann-minotaupe-x-golemastoc-put"
+  },
+  {
+   "nom": "Amphinobi x Carchacrok",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Amphinobi",
+   "b": "Carchacrok",
+   "types": "Eau/Ténèbres/Dragon/Sol",
+   "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
+   "adn": "",
+   "desc": "",
+   "mega": "oui",
+   "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
+   "expl": [
+    "Fusion thématique hélicoptère",
+    "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
+    "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
+   ],
+   "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "https://www.noelshack.com/2026-48-7-1795907154-garchompxgreninja-helicopter-depardieu.jpg",
+   "id": "amphinobi-x-carchacrok"
   }
  ]
 }
