@@ -27824,51 +27824,7 @@
    "msg": "Fiche déplacée dans le groupe de Sam Deter, à la demande de MasskoDeter, auteur du spin-off (topic, 25 nov.). Rien n'est perdu : la fiche est recréée à l'identique dans le groupe.",
    "coll": "persos",
    "ref": "soeur-nuit",
-   "idx": 149,
-   "avant": {
-    "nom": "Hortense (Sœur Nuit)",
-    "sous": "Adoratrice des Ténèbres sous contrôle mental",
-    "cat": "Neutre",
-    "bio": [
-     "{410} (Spin-off de Sam Deter, ép. 25) Cinquième des Adorateurs en toge noire lancés contre Sam et Phaonce, « l'autre femme blonde » : elle n'envoie aucun Pokémon et paraît « soucieuse, presque triste ». Sam lui crie qu'elle est manipulée ; Aquila ordonne : « Sœur Nuit. Activation du Protocole Eclipse, maintenant. » Sa main tremble vers sa ceinture, et elle murmure : « Non. »",
-     "{410} (Spin-off de Sam Deter, ép. 25) Sam, en transe, voit des « filins maléfiques plantés dans la tête de cette femme » et tire dessus : elle s'effondre, évanouie.",
-     "{410} (Spin-off de Sam Deter, ép. 25) Après le combat, sa carte de dresseur donne son nom, Hortense De La Nuvelle, quatre badges et six Pokémon. Sam l'emmène, inconsciente, jusqu'au sanctuaire de l'île. Il y voit les « câbles mentaux » qui la relient à « quelque chose au Nord-Ouest - probablement à Corrésone » et renonce à les arracher : mieux vaut la confier à du personnel médical."
-    ],
-    "equipe": [
-     {
-      "raw": "{410} Delta Roserade"
-     },
-     {
-      "raw": "{410} Roserade"
-     },
-     {
-      "raw": "{410} Corboss"
-     },
-     {
-      "raw": "{410} Luminéon"
-     },
-     {
-      "raw": "{410} Momartik"
-     },
-     {
-      "raw": "{410} Lianaja"
-     }
-    ],
-    "lieu": "",
-    "img": "pp-hortense-de-la-nuvelle.webp",
-    "extras": "",
-    "relations": [],
-    "appart": [
-     "{410} Adorateurs des ténèbres | Sœur, sous contrôle mental"
-    ],
-    "id": "soeur-nuit",
-    "classe": "Cultiste",
-    "famille": "De La Nuvelle",
-    "recherche": "Sœur Nuit; Hortense; Nuvelle",
-    "images": [
-     "pp-adt-nuit.webp | En toge des Adorateurs des Ténèbres, sous le nom de Sœur Nuit"
-    ]
-   }
+   "idx": 149
   },
   {
    "d": "2026-11-26T18:22:00.000Z",
@@ -28632,6 +28588,43 @@
     "pour": "",
     "par": "Marlou'ent",
     "img": "https://www.noelshack.com/2026-48-7-1795907154-garchompxgreninja-helicopter-depardieu.jpg",
+    "id": "amphinobi-x-carchacrok"
+   }
+  },
+  {
+   "d": "2026-11-28T23:48:53.957Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Amphinobi x Carchacrok",
+   "champs": [
+    "Image"
+   ],
+   "msg": "Modification : Image",
+   "coll": "propositions",
+   "ref": "amphinobi-x-carchacrok",
+   "idx": 67,
+   "avant": {
+    "nom": "Amphinobi x Carchacrok",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Amphinobi",
+    "b": "Carchacrok",
+    "types": "Eau/Ténèbres/Dragon/Sol",
+    "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
+    "adn": "",
+    "desc": "",
+    "mega": "oui",
+    "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
+    "expl": [
+     "Fusion thématique hélicoptère",
+     "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
+     "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
+    ],
+    "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "portraits/garchompxgreninja-helicopter-depardieu-mx11gnmu.webp",
     "id": "amphinobi-x-carchacrok"
    }
   }
@@ -35041,7 +35034,7 @@
    "real": "",
    "pour": "",
    "par": "Marlou'ent",
-   "img": "portraits/garchompxgreninja-helicopter-depardieu-mx11gnmu.webp",
+   "img": "portraits/garchompxgreninja-helicopter-depardieu2-mx12a8ko.webp",
    "id": "amphinobi-x-carchacrok"
   },
   {
