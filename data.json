@@ -27890,34 +27890,7 @@
    "msg": "Trouvaille de Narza : à l'ép. 308, Mike Hawk repart accroché aux pattes de son Plumeline. Ligne ajoutée à la biographie et Plumeline ajouté à son équipe ; le style Pom-Pom vient de la vignette (jaune, à pompons), le texte ne le précise pas.",
    "coll": "persos",
    "ref": "mike-hawk",
-   "idx": null,
-   "avant": {
-    "nom": "Mike",
-    "sous": "Agent alolien",
-    "cat": "Ennemis",
-    "bio": [
-     "Agent alolien venu s'enquérir de Sam Deter auprès de Célestin ; bonimenteur qui revend des babioles à prix d'or comme objets évolutifs (« incompétent » selon Sam).",
-     "Ses babioles se « chargent » en énergie d'un type par des attaques et pourraient permettre d'évoluer sans objet évolutif (à tester).",
-     "{306} Aborde Célestin en costume beige et cravate rouge, attaché-case à la main : « Mike Hawk. Clerc d'Huissier de Dracolosse Audicit. » Il dit chercher Sam Déter pour un héritage de « 3 Millions et des cacahuètes » et promet 52 500 P$ à qui le retrouvera ; il sait que Célestin est le dernier à l'avoir affronté.",
-     "{307} Le double fond de son attaché-case cache un bric-à-brac qu'il présente comme des objets évolutifs : « Pierre glace », « Pierre Éclat », « Dent Océan », « Alliage Métal » et un « Magmariseur ».",
-     "{310} Il a pris le numéro de Célestin sans donner le sien ; Célestin met Sam Déter au courant.",
-     "{337} D'après Marcheur, il a quitté le territoire.",
-     "{397} (Spin-off de Sam Deter, ép. 22) Chef de l'ancienne brigade de Sam au gouvernement alolien, avec Noa Kelani, Makani Alika et Anela Kainoa : un supérieur si « naze » que Noa menait le groupe par défaut."
-    ],
-    "equipe": [],
-    "lieu": "",
-    "img": "pp-mike-hawk.webp",
-    "extras": "",
-    "relations": [
-     "Secrétaire de Mike Hawk | sa secrétaire"
-    ],
-    "id": "mike-hawk",
-    "appart": [
-     "Alola | Agent"
-    ],
-    "recherche": "Mike Hawk",
-    "famille": "Hawk"
-   }
+   "idx": null
   },
   {
    "d": "2026-11-26T18:22:00.000Z",
@@ -28690,6 +28663,29 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "carchracrok-x-noacier",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-29T15:49:32.455Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Mimiqui x Manternel",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "mimiqui-x-manternel",
    "idx": null,
    "avant": null
   }
@@ -35174,6 +35170,33 @@
    "par": "Marlou'ent",
    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/364.299.png",
    "id": "carchracrok-x-noacier"
+  },
+  {
+   "nom": "Mimiqui x Manternel",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Mimiqui",
+   "b": "Manternel",
+   "types": "Spectre/Fée/Plante/Insecte",
+   "talents": "Déguisement / Essaim / Chlorophylle / Envelocape",
+   "adn": "",
+   "desc": "",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Fusion thématique : fabrication de déguisement.",
+    "Un Mimiqui capable de concevoir et réparer son déguisement plus facilement, grâce aux compétences exceptionnelles de Manternel en matière de couture.",
+    "Théorie / Expérimentation : Cette fusion devrait être en mesure de maintenir son déguisement plus longtemps lors d'un combat, grâce aux aptitudes de Manternel en matière de couturerie.",
+    "Par ailleurs, je pense que cette fusion pourrait éventuellement concevoir des déguisements pour elle même, et autrui...\nUne sorte de Mimiqui capable de modifier son déguisement à sa guise, lui permettant de se déguiser en n'importe quelle pokémon/forme ? Une sorte de pseudo-Illusion ?",
+    "Manternel : \n\"Il fabrique des vêtements de feuilles pour les Pokémon encore jeunes grâce à son fil de soie adhésif.\"\n\"De nature calme, il fabrique des vêtements en tressant des feuilles. Il est impitoyable envers ceux qui s'attaquent aux jeunes Pokémon.\"",
+    "Mimiqui :\n\"Il vit dans les lieux sombres, à l'abri du soleil. Lorsqu'il se montre, il dissimule tout son corps sous un déguisement qui rappelle Pikachu.\"\n\"Il essaie de toutes ses forces de redresser son cou tordu devant un miroir, mais n'y parvenant pas, il finit par sangloter sous son déguisement.\""
+   ],
+   "tags": "Thématique, troll, Spécialisée, Expérimentale",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "mimiqui-x-manternel"
   }
  ]
 }
