@@ -27876,30 +27876,7 @@
    "msg": "Trouvaille de Narza : Frère Conducteur (ép. 440) porte exactement la vignette du contrôleur « blasé » des ballons du RTKS (même image aux ép. 13, 14, 104, 197, 200, 351, 375 et 440, vérifiée sur les planches des tomes). Ses apparitions de contrôleur sont ajoutées, avec ce qu'un collègue dit de lui à l'ép. 186 (neveu du Champion Jean-Marie). La fiche dit que le rapprochement repose sur la vignette.",
    "coll": "persos",
    "ref": "frere-conducteur",
-   "idx": null,
-   "avant": {
-    "nom": "Frère Conducteur",
-    "sous": "Adorateur des Ténèbres",
-    "cat": "Ennemis",
-    "bio": [
-     "{440} Nuit du 3 juillet : il fait partie des Adorateurs lancés contre le domaine de Célestin. Bilan après le combat : « Frère Conducteur : Grièvement blessé »"
-    ],
-    "equipe": [],
-    "lieu": "",
-    "img": "pp-frere-conducteur.webp",
-    "extras": "",
-    "relations": [],
-    "appart": [
-     "{440} Adorateurs des ténèbres | Frère"
-    ],
-    "id": "frere-conducteur",
-    "classe": "Cultiste",
-    "famille": "",
-    "recherche": "Frère Conducteur",
-    "images": [
-     "pp-frere-conducteur-2.webp | Sans la capuche"
-    ]
-   }
+   "idx": null
   },
   {
    "d": "2026-11-26T18:22:00.000Z",
@@ -28691,6 +28668,30 @@
     "img": "portraits/lanssoreine-jaune-mx1vf3hs.webp",
     "id": "lanssoreine"
    }
+  },
+  {
+   "d": "2026-11-29T13:56:50.653Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Carchracrok x Noacier",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "carchracrok-x-noacier",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -35153,6 +35154,26 @@
    "par": "Marlou'ent",
    "img": "portraits/lanssoreine-jaune-mx1vf3hs.webp",
    "id": "lanssoreine"
+  },
+  {
+   "nom": "Carchracrok x Noacier",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Carchacrok",
+   "b": "Noacier",
+   "types": "Dragon/Sol/Acier/Plante",
+   "talents": "Peau Dure / Voile-Sable / Epine-de-Fer / Anticipation",
+   "adn": "",
+   "desc": "Combinaison de talents épine-de-fer x Peau dure + objet casque brut.\n\nPokémon qui puni les attaques de contact + excellent type défensif Dragon/Acier.\n\nParvenir à lui rajouter le talent Point-Poison via entraînement COACH serait encore plus vicieux.",
+   "mega": "peut-etre",
+   "megaNote": "",
+   "expl": [],
+   "tags": "Strat, Thématique",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/364.299.png",
+   "id": "carchracrok-x-noacier"
   }
  ]
 }
