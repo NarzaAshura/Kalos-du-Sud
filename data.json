@@ -27841,8 +27841,7 @@
    "msg": "Hortense (Sœur Nuit) rejoint le groupe de Sam Deter, à la demande de MasskoDeter, auteur du spin-off (topic, 25 nov.) : Sam l'emmène, évanouie, depuis l'ép. 25 du spin-off. Biographie, images et rattachement aux Adorateurs repris de son ancienne fiche ; ses six Pokémon passent en cartes détaillées.",
    "coll": "groupe",
    "ref": "soeur-nuit",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-26T18:22:00.000Z",
@@ -28627,6 +28626,31 @@
     "img": "portraits/garchompxgreninja-helicopter-depardieu-mx11gnmu.webp",
     "id": "amphinobi-x-carchacrok"
    }
+  },
+  {
+   "d": "2026-11-29T13:26:47.496Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Lanssoreine",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "ADN mystère recensé",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "lanssoreine",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -35061,6 +35085,34 @@
    "par": "Marlou'ent",
    "img": "portraits/garchompxdragapult-fusion-mx11bufc.webp",
    "id": "lanssoreen-x-carchacrok"
+  },
+  {
+   "nom": "Lanssoreine",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Lanssorien",
+   "b": "Apireine",
+   "types": "Dragon/Spectre/Insecte/Vol",
+   "talents": "Infiltration / Corps Sain / Corps Maudit / Prestance royale / Pression / Tension",
+   "adn": "ADN mystère Apireine, non éprouvé, censé améliorer les attaques d'Appel d'Apireine ( Appel Soin, Appel attaque, etc ) : chapitre 424",
+   "desc": "",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Fusion thématique \"Lanssorien Mitrailleur\"",
+    "Apireine : \n\"Lorsqu'un danger le menace, les larves de son rayon de six alvéoles ripostent. Il n'y a qu'un seul Apireine par colonie.\"\n\"Son abdomen abrite ses petits, qu'il contrôle grâce à des phéromones.\"",
+    "Lanssorien :\n\"Il vit en compagnie de Fantyrm qui logent dans les trous de ses cornes. Quand il passe à l'attaque, il les propulse à la vitesse du son.\"",
+    "Apireine et Lanssorien abritent tous deux leurs progénitures à l'intérieur de petites alcôves qui jonchent leurs corps ; ils utilisent ensuite leurs enfants comme projectiles ( Appel Attaque et Draco-Flèches respectivement ).",
+    "Essentiellement : La partie Apireine génère et abrite un grand nombre de projectile-enfants, que le Lanssorien peut ensuite propulser à sa guise \n--> cela donne un Lanssorien mitrailleur qui génère ses propres munitions avec une cadence industrielle grâce à la partie Apireine, qui fait office de chargeur.",
+    "Capacité fusion Appel Attaque x Draco-Flèches, qui serait une sorte de capacité semblable à Prolifération de Famignol ?",
+    "Lanssorien + Apireine = Lanssoreine"
+   ],
+   "tags": "Thématique, Aéroporté, Expérimentale, Abomination",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "portraits/lanssoreine-jaune-mx1vf3hs.webp",
+   "id": "lanssoreine"
   }
  ]
 }
