@@ -28041,8 +28041,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "leuphorie-x-tomberro",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T12:16:00.000Z",
@@ -28092,8 +28091,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "leuphorie-x-exagide",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T16:00:48.692Z",
@@ -28115,8 +28113,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "leuphorie-x-tenefix",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T21:40:07.608Z",
@@ -28139,8 +28136,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "golemastoc-x-spiritomb",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T21:56:58.269Z",
@@ -28163,8 +28159,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "limonde-x-ohmassacre",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T22:41:39.293Z",
@@ -28187,8 +28182,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "luxray-x-bruyverne",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T22:57:25.342Z",
@@ -28201,31 +28195,7 @@
    "msg": "Modification : Tags",
    "coll": "propositions",
    "ref": "limonde-x-ohmassacre",
-   "idx": 59,
-   "avant": {
-    "nom": "Limonde x Ohmassacre",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Limonde",
-    "b": "Ohmassacre",
-    "types": "Sol/Électrik",
-    "talents": "Lévitation / Statik / échauffement / Voile-Sable",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Limonde via pokémon insurgence x Méga-Ohmassacre",
-    "expl": [
-     "Méga-Fusion aéroportée.",
-     "Peut apprendre la capacité camouflage, qui lui permet de se fondre dans le décor : propice à de l'infiltration.",
-     "D'un point de vue stratégie : Méga-Limonde ( pokémon insurgence ) octroie un talent coloforce spécial, tandis qu'Ohmassacre apporte lévitation + pseudo boost-chimère, plutôt solide."
-    ],
-    "tags": "Strat, Méga-fusion, Aéroporté, troll, Spécialisée",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "limonde-x-ohmassacre"
-   }
+   "idx": 59
   },
   {
    "d": "2026-11-27T23:14:46.561Z",
@@ -28247,8 +28217,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "corboss-x-froussardine",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T23:19:08.226Z",
@@ -28269,8 +28238,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "corboss-x-falinks",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T23:23:39.377Z",
@@ -28292,8 +28260,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "corboss-x-scalpereur",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T23:25:37.447Z",
@@ -28306,30 +28273,7 @@
    "msg": "Modification : Second Pokémon",
    "coll": "propositions",
    "ref": "corboss-x-falinks",
-   "idx": 62,
-   "avant": {
-    "nom": "Corboss x Falinks",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Corboss",
-    "b": "Falinks",
-    "types": "Ténèbres/Vol/Combat",
-    "talents": "Insomnie / Chanceux / Impudence / Acharné / Armurbaston",
-    "adn": "",
-    "desc": "",
-    "mega": "",
-    "megaNote": "",
-    "expl": [
-     "Même principe que la fusion Falinks x Scalpereur, ou Corboss x Froussardine.\nOn recréé la nuée de Cornèbres sensée accompagner le Corboss.",
-     "Talent impudence + omni-boost via la capacité signature de Falinks \"Ultime bastion\"."
-    ],
-    "tags": "Aéroporté, Stylax, Thématique",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "corboss-x-falinks"
-   }
+   "idx": 62
   },
   {
    "d": "2026-11-27T23:27:36.573Z",
@@ -28342,32 +28286,7 @@
    "msg": "Modification : Explications",
    "coll": "propositions",
    "ref": "corboss-x-froussardine",
-   "idx": 61,
-   "avant": {
-    "nom": "Corboss x Froussardine",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Corboss",
-    "b": "Froussardine",
-    "types": "Eau/Ténèbres/Vol",
-    "talents": "Insomnie / Chanceux / Impudence / Banc",
-    "adn": "",
-    "desc": "",
-    "mega": "non",
-    "megaNote": "",
-    "expl": [
-     "\"Il lui suffit d'un croassement pour que moult Cornèbre se rassemblent. Un voile noir semble alors se déployer dans le ciel, plongeant le monde dans les ténèbres.\"",
-     "\"D'un simple croassement, ce Pokémon nocturne peut rassembler une centaine de ses sbires, les Cornèbre.\"",
-     "\"Ce Pokémon nocturne est connu pour sa propension à se faire escorter d'une multitude de Cornèbre.\"",
-     "On donne le talent \"Banc\" à un Corboss afin de recréer la fameuse nuée de Cornèbres décrite dans les descriptions pokédex de Corboss."
-    ],
-    "tags": "Thématique, Expérimentale, Aéroporté",
-    "real": "",
-    "pour": "",
-    "par": "PijakoDeter",
-    "img": "",
-    "id": "corboss-x-froussardine"
-   }
+   "idx": 61
   },
   {
    "d": "2026-11-27T23:32:02.191Z",
@@ -28383,27 +28302,7 @@
    "msg": "Modification : Description brève, Potentiel méga, Tags, Image",
    "coll": "propositions",
    "ref": "exagide-magireve",
-   "idx": 11,
-   "avant": {
-    "id": "exagide-magireve",
-    "nom": "Exagide × Magirêve",
-    "kind": "",
-    "base": "Base Exagide",
-    "a": "Exagide",
-    "b": "Magirêve",
-    "types": "Spectre/Acier",
-    "talents": "Déclic Tactique / Lévitation",
-    "desc": "4 immunités.",
-    "mega": "",
-    "megaNote": "",
-    "expl": [],
-    "tags": "Strat",
-    "real": "",
-    "pour": "",
-    "par": "",
-    "img": "",
-    "adn": ""
-   }
+   "idx": 11
   },
   {
    "d": "2026-11-27T23:37:32.449Z",
@@ -28426,8 +28325,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "cizayox-x-scarhino",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-27T23:48:31.087Z",
@@ -28451,8 +28349,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "drattak-x-roitiflam",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-28T21:36:43.074Z",
@@ -28475,8 +28372,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "gurren-lagann-minotaupe-x-golemastoc-put",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-28T23:08:42.674Z",
@@ -28500,8 +28396,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "amphinobi-x-carchacrok",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-28T23:17:12.329Z",
@@ -28524,8 +28419,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "lanssoreen-x-carchacrok",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-28T23:22:10.181Z",
@@ -28538,32 +28432,7 @@
    "msg": "Modification : Image",
    "coll": "propositions",
    "ref": "lanssoreen-x-carchacrok",
-   "idx": 68,
-   "avant": {
-    "nom": "Lanssoréen x Carchacrok",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Lanssorien",
-    "b": "Carchacrok",
-    "types": "Dragon/Spectre/Sol",
-    "talents": "Infiltration / Corps Sain / Corps Maudit / Voile-Sable / Peau Dure",
-    "adn": "",
-    "desc": "",
-    "mega": "peut-etre",
-    "megaNote": "",
-    "expl": [
-     "Fusion thématique avion supersonique, idéal pour une monture volante.",
-     "Lanssorien :\n\"Lanssorien est inspiré d'un amphibien préhistorique, le Diplocaulus : un fossile complet de la queue de cet amphibien n'a jamais été découvert, ce qui pourrait être l'inspiration de sa queue fantomatique. Sa tête ressemble à un Northrop B-2 Spirit, un célèbre bombardier furtif.\"",
-     "Carchacrok : \n\"Quand il se recroqueville et étend ses ailes, on dirait un chasseur. Sa vitesse est supersonique.\"\n\"Il vole à la vitesse d'un avion à réaction et ne lâche jamais sa proie.\"",
-     "Son utilité en stratégie reste à démontrer ; cela dépendra fortement de ses ADN mystère."
-    ],
-    "tags": "Aéroporté, Spécialisée, Monture, Stylax, Expérimentale",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "https://www.noelshack.com/2026-48-7-1795907781-garchompxdragapult-fusion.jpeg",
-    "id": "lanssoreen-x-carchacrok"
-   }
+   "idx": 68
   },
   {
    "d": "2026-11-28T23:25:54.680Z",
@@ -28576,31 +28445,7 @@
    "msg": "Modification : Image",
    "coll": "propositions",
    "ref": "amphinobi-x-carchacrok",
-   "idx": 67,
-   "avant": {
-    "nom": "Amphinobi x Carchacrok",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Amphinobi",
-    "b": "Carchacrok",
-    "types": "Eau/Ténèbres/Dragon/Sol",
-    "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
-    "expl": [
-     "Fusion thématique hélicoptère",
-     "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
-     "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
-    ],
-    "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "https://www.noelshack.com/2026-48-7-1795907154-garchompxgreninja-helicopter-depardieu.jpg",
-    "id": "amphinobi-x-carchacrok"
-   }
+   "idx": 67
   },
   {
    "d": "2026-11-28T23:48:53.957Z",
@@ -28613,31 +28458,7 @@
    "msg": "Modification : Image",
    "coll": "propositions",
    "ref": "amphinobi-x-carchacrok",
-   "idx": 67,
-   "avant": {
-    "nom": "Amphinobi x Carchacrok",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Amphinobi",
-    "b": "Carchacrok",
-    "types": "Eau/Ténèbres/Dragon/Sol",
-    "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
-    "expl": [
-     "Fusion thématique hélicoptère",
-     "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
-     "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
-    ],
-    "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "portraits/garchompxgreninja-helicopter-depardieu-mx11gnmu.webp",
-    "id": "amphinobi-x-carchacrok"
-   }
+   "idx": 67
   },
   {
    "d": "2026-11-29T13:26:47.496Z",
@@ -28661,8 +28482,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "lanssoreine",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-29T13:32:38.198Z",
@@ -28675,35 +28495,7 @@
    "msg": "Modification : Explications",
    "coll": "propositions",
    "ref": "lanssoreine",
-   "idx": 69,
-   "avant": {
-    "nom": "Lanssoreine",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Lanssorien",
-    "b": "Apireine",
-    "types": "Dragon/Spectre/Insecte/Vol",
-    "talents": "Infiltration / Corps Sain / Corps Maudit / Prestance royale / Pression / Tension",
-    "adn": "ADN mystère Apireine, non éprouvé, censé améliorer les attaques d'Appel d'Apireine ( Appel Soin, Appel attaque, etc ) : chapitre 424",
-    "desc": "",
-    "mega": "non",
-    "megaNote": "",
-    "expl": [
-     "Fusion thématique \"Lanssorien Mitrailleur\"",
-     "Apireine : \n\"Lorsqu'un danger le menace, les larves de son rayon de six alvéoles ripostent. Il n'y a qu'un seul Apireine par colonie.\"\n\"Son abdomen abrite ses petits, qu'il contrôle grâce à des phéromones.\"",
-     "Lanssorien :\n\"Il vit en compagnie de Fantyrm qui logent dans les trous de ses cornes. Quand il passe à l'attaque, il les propulse à la vitesse du son.\"",
-     "Apireine et Lanssorien abritent tous deux leurs progénitures à l'intérieur de petites alcôves qui jonchent leurs corps ; ils utilisent ensuite leurs enfants comme projectiles ( Appel Attaque et Draco-Flèches respectivement ).",
-     "Essentiellement : La partie Apireine génère et abrite un grand nombre de projectile-enfants, que le Lanssorien peut ensuite propulser à sa guise \n--> cela donne un Lanssorien mitrailleur qui génère ses propres munitions avec une cadence industrielle grâce à la partie Apireine, qui fait office de chargeur.",
-     "Capacité fusion Appel Attaque x Draco-Flèches, qui serait une sorte de capacité semblable à Prolifération de Famignol ?",
-     "Lanssorien + Apireine = Lanssoreine"
-    ],
-    "tags": "Thématique, Aéroporté, Expérimentale, Abomination",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "portraits/lanssoreine-jaune-mx1vf3hs.webp",
-    "id": "lanssoreine"
-   }
+   "idx": 69
   },
   {
    "d": "2026-11-29T13:56:50.653Z",
@@ -29130,6 +28922,29 @@
    "coll": "persos",
    "ref": "frere-rapace",
    "idx": null
+  },
+  {
+   "d": "2026-11-29T19:01:28.393Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Dolman x Ceriflor",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Explications",
+    "Tags",
+    "Dresseurs",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "dolman-x-ceriflor",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -35679,6 +35494,32 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "angoliath-x-tomberro"
+  },
+  {
+   "nom": "Dolman x Ceriflor",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Dolman",
+   "b": "Ceriflor",
+   "types": "Roche/Plante",
+   "talents": "Cercle d’Énergie / Don Floral",
+   "adn": "",
+   "desc": "",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Fusion de soutien qui augmente considérablement les dégâts de TOUS les pokémons alliés adjacents, grâce à la combinaison de talents : Don Floral et Cercle d’Énergie.",
+    "Requiert la capacité Zénith pour activer Don floral. ( Ou apprentissage de sécheresse via entraînement intensif Coach )",
+    "Conviendrait bien à un chef d'escouade MNK doté de la compétence COACH, de part la possibilité d'envoyer plusieurs pokémons en même temps + le fait qu'un Minikeum se bat systématiquement en groupe ce qui lui permet de rentabiliser à fond le bonus de dégât.",
+    "Ceriflor peut être remplacé au choix par : \nUn pokémon avec le talent Garde ami ( Famignol, Prismillon aéroporté ou Mélofée évoluroc )\nUn pokémon avec le talent Batterie ( Chrysapile évoluroc )",
+    "à noter que Don Floral augmente l'attaque du pokémon ainsi que de tous les alliés adjacents à hauteur de 50% + une augmentation de la défense spéciale de 50% également."
+   ],
+   "tags": "Strat, Spécialisée, Climat, Soleil",
+   "real": "",
+   "pour": "Fusion pensée pour un chef d'escouade MNK doté de la compétence COACH",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "dolman-x-ceriflor"
   }
  ]
 }
