@@ -6500,7 +6500,9 @@
    "extras": "",
    "famille": "",
    "classe": "",
-   "appart": [],
+   "appart": [
+    "{241} CSE | Membre présumé {{Avav les donne pour membres du CSE ; le récit parle d'une « Suspicion forte », ép. 241}}"
+   ],
    "img": "portraits/meccheumguypp-mwigqz50.webp",
    "lieu": "bois-noir",
    "relations": [
@@ -6537,7 +6539,10 @@
     "Scout Caroline | cheffe du trio"
    ],
    "lieu": "bois-noir",
-   "recherche": "Emeric; Émeric"
+   "recherche": "Emeric; Émeric",
+   "appart": [
+    "{241} CSE | Membre présumé {{Avav les donne pour membres du CSE ; le récit parle d'une « Suspicion forte », ép. 241}}"
+   ]
   },
   {
    "id": "montagnard-laurent",
@@ -8602,7 +8607,10 @@
    "id": "annie",
    "famille": "",
    "recherche": "",
-   "images": []
+   "images": [],
+   "etat": [
+    "{385} Capturée"
+   ]
   },
   {
    "nom": "Arnaud",
@@ -9842,6 +9850,9 @@
    "images": [
     "{436} pp-modulo.webp | Sa première apparence, à l'ép. 436",
     "{436} pp-modulo-2.webp | Sa seconde apparence, à partir de la fin de l'ép. 436"
+   ],
+   "etat": [
+    "{440} Capturé"
    ]
   },
   {
@@ -9868,7 +9879,10 @@
    "id": "frere-maskass",
    "famille": "",
    "recherche": "Maskass",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Blessé, capturé"
+   ]
   },
   {
    "nom": "Frère Angelo",
@@ -10217,7 +10231,7 @@
   {
    "nom": "Frère Rapace",
    "sous": "Adorateur des Ténèbres au masque à long bec",
-   "cat": "Ennemis",
+   "cat": "Décédés",
    "bio": [
     "{433} Soir du 3 juillet, pendant l'attaque du domaine de Célestin. Avec Dark et Automne, il est l'une des trois toges sombres qui affrontent Célestin et Yumi à l'écart des ruines. Sa fusion, un Rapasdetomb qu'il appelle Malion, vise Célestin d'une Hypnose, que Victoria interrompt d'un coup de bec. Il ordonne : « Place-toi avec Puissance... Bien, bien... » Victoria, endormie, est frappée deux fois au même point par « L'attaque Représaille » et rappelée dans sa Poké Ball.",
     "{435} Il triomphe : « Vous savez pourquoi mon Oiseau a gagné face au votre? C'est la récolte des lauriers du travail méritant, j'ose le dire. » Aux attaques de Farfureur et de l'Altaria de Skye, il répond : « Effort dérisoire. Mon Rapasdetombe vous emmenera dans la votre. » Yumi le frappe alors à la poitrine : « Le masque à long bec tombe. L'homme, un petit cinquantenaire, hoquète de surprise. » Puis : « Yumi retire la lame, il tombe comme un paquet de linge sale. »",
@@ -10240,7 +10254,11 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Rapace; Rapasdetomb",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Mourant",
+    "{441} Mort {{indication de Narza, 29 nov. : mort après le vote qui clôt l'ép. 440 ; numéro d'épisode à confirmer}}"
+   ]
   },
   {
    "nom": "Frère Pierrot",
@@ -10261,7 +10279,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Pierrot",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Blessé, capturé"
+   ]
   },
   {
    "nom": "Frère Conducteur",
@@ -10296,6 +10317,9 @@
    "recherche": "Frère Conducteur; contrôleur blasé; contrôleur du RTKS",
    "images": [
     "pp-frere-conducteur-2.webp | Sans la capuche"
+   ],
+   "etat": [
+    "{440} Grièvement blessé, capturé"
    ]
   },
   {
@@ -10317,7 +10341,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Soeur Vouivre",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Grièvement blessée, capturée"
+   ]
   },
   {
    "nom": "Frère Jack",
@@ -10338,7 +10365,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Jack",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Grièvement blessé, capturé"
+   ]
   },
   {
    "nom": "Frère Pump",
@@ -10359,7 +10389,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Pump",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Grièvement blessé, capturé"
+   ]
   },
   {
    "nom": "Frère Dump",
@@ -10380,7 +10413,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Dump",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Grièvement blessé, capturé"
+   ]
   },
   {
    "nom": "Sœur Gardienne",
@@ -10401,7 +10437,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Soeur Gardienne",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Blessée, capturée"
+   ]
   },
   {
    "nom": "Frère Nasse",
@@ -10422,7 +10461,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Nasse",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Blessé, capturé"
+   ]
   },
   {
    "nom": "Frère Menu",
@@ -10443,7 +10485,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Menu",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Mort"
+   ]
   },
   {
    "nom": "Frère Bihainebi",
@@ -10464,12 +10509,15 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Bihainebi",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Mort"
+   ]
   },
   {
    "nom": "Sœur Ours",
    "sous": "Adoratrice des Ténèbres",
-   "cat": "Ennemis",
+   "cat": "Décédés",
    "bio": [
     "{440} Nuit du 3 juillet : elle fait partie des Adorateurs lancés contre le domaine de Célestin. Bilan après le combat : « Soeur Ours : Mourante » Le tome s'arrête sur un vote : la sauver, elle, Frère Dictateur ou Frère Rapace, tenter de sauver les trois, ou les laisser mourir. Le commentaire de fin d'épisode écrit au nom de Sœur Automne assure qu'elle « n'est pas une menace pour vous » : « Ses deux filles se sont fait emporter par leur père à Kalos-Nord, en la laissant seule avec le teddiursa de la famille. » Les Adorateurs lui offraient un moyen de les retrouver : « En échange de bons et loyaux services, elle aurait pu les revoir. »"
    ],
@@ -10489,12 +10537,16 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Soeur Ours",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Mourante",
+    "{441} Morte {{indication de Narza, 29 nov. : morte après le vote qui clôt l'ép. 440 ; numéro d'épisode à confirmer}}"
+   ]
   },
   {
    "nom": "Frère Dictateur",
    "sous": "Adorateur des Ténèbres",
-   "cat": "Ennemis",
+   "cat": "Décédés",
    "bio": [
     "{440} Nuit du 3 juillet : il fait partie des Adorateurs lancés contre le domaine de Célestin. Bilan après le combat : « Frère Dictateur : Mourant » Le tome s'arrête sur un vote : le sauver, lui, Sœur Ours ou Frère Rapace, tenter de sauver les trois, ou les laisser mourir. Le commentaire de fin d'épisode écrit au nom de Sœur Automne prévient : « Frère Dictateur, c'est quelqu'un d'important. Très important. » Si l'on apprend qu'il a été tué par des soldats de Kalos-Sud : « Vous allez passer un sale quart d'heure. »"
    ],
@@ -10510,7 +10562,11 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Dictateur",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Mourant",
+    "{441} Mort {{indication de Narza, 29 nov. : mort après le vote qui clôt l'ép. 440 ; numéro d'épisode à confirmer}}"
+   ]
   },
   {
    "nom": "Frère Junior",
@@ -10531,7 +10587,10 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Junior",
-   "images": []
+   "images": [],
+   "etat": [
+    "{440} Capturé après reddition"
+   ]
   }
  ],
  "lieux": [
@@ -12869,9 +12928,10 @@
    "rubrique": "Chronologie",
    "intro": "",
    "points": [
-    "L'anniversaire de Célestin est le 30 Juin. Sa mère lui donnera l'argent de la revente (au noir) de ses PokéBalls pour son anniversaire."
+    "L'anniversaire de Célestin est le 30 Juin. Sa mère lui donnera l'argent de la revente (au noir) de ses PokéBalls pour son anniversaire.",
+    "{426} Du 19 juin au 3 juillet, chaque date est placée à l'épisode où le récit l'annonce en tête de journée. Il n'y a pas de « 24 Juin » : le récit passe du « 23 Juin » (ép. 313) au « 25 Juin » (ép. 317)."
    ],
-   "table": "Épisode | Date | Événements\nDébut de la fic | Vous êtes le 12 Mai. la date clé Kalosienne des Saintes-Glaces, du 4 au 8 Mai, où peuvent tomber un metre de neige sur tout le territoire (pas le cas cette année) est passée - ce qui explique le choix de la date pour la remise des Pokémon aux dresseurs débutant. Les températures nocturnes descendront autour de 5° dans les montagnes de VolcanoPark, mais plutôt vers 10 ou 12° sur la route 8.\" | \nEpisode 70 | \"21 Mai. Journée pluvieuse.\" | \n | 22 mai | \n | 23 mai | \nEpisode 89 | 24 mai | Récupération post-Cotovol\nEpisode 90 | 25 mai | \nEpisode 92 | 26 mai | \nEpisode 96 | 27 mai | \nEpisode 98 | 28 mai | Retour à Belloco, passage chez les paysans et histoire de Purple.\nEpisode 106 | \"29 Mai Journée pluvieuse.\" | \nEpisode 108 | 30 mai | \nEpisode 111 | 31 mai | Captures à la passe d'Emile et aux ruines du Recours\nEpisode 121 | \"31 Mai. Journée pluvieuse.\" (Bis) | Combat contre Danny.\nEpisode 129 | 1er Juin | Discussion Blitz, début mission avec Skye + Danny\nEpisode 133 | 2 juin | Mission chez les enfants de Lumière\nEpisode 138 | 3 juin | Retrouvailles avec les copains + dossiers Blitz\nEpisode 141 | \"4 Juin. Temps dégagé.\" | \nEpisode 143 | \"5 Juin. Temps dégagé.\" | Perte de Gaillard\nEpisode 158 | \"6 Juin.\" | Mini-tournoi + récupération Gaillard\nEpisode 165 | 7 juin | \nEpisode 167 | \"8 Juin.\" | \nEpisode 178 | \"9 Juin. Journée ensoleillée.\" | Réunion de crise, départ pour les badges, combat contre le sidérurgiste et la bunny girl\nEpisode 187 | 10 juin | Oeuf de Taupiqueur et combat 6v5\nEpisode 197 | 11 juin | fusion, et départ pour Ajaxcité\nEpisode 202 | 12 juin | Capture Vorastérie et batifolage\nEpisode 210 | 13 juin | Entraînements\nEpisode 214 | 14 juin | Combat entraînement Jason, combat double Agnès-???\nEpisode 220 | 15 juin | Entraînements\nEpisode 224 | 16 juin | Epreuve arène Roche\nEpisode 240 | 17 juin | Covided\nEpisode 254 | 18 juin | Surf vers la métropole",
+   "table": "Épisode | Date | Événements\nDébut de la fic | Vous êtes le 12 Mai. la date clé Kalosienne des Saintes-Glaces, du 4 au 8 Mai, où peuvent tomber un metre de neige sur tout le territoire (pas le cas cette année) est passée - ce qui explique le choix de la date pour la remise des Pokémon aux dresseurs débutant. Les températures nocturnes descendront autour de 5° dans les montagnes de VolcanoPark, mais plutôt vers 10 ou 12° sur la route 8.\" | \nEpisode 70 | \"21 Mai. Journée pluvieuse.\" | \n | 22 mai | \n | 23 mai | \nEpisode 89 | 24 mai | Récupération post-Cotovol\nEpisode 90 | 25 mai | \nEpisode 92 | 26 mai | \nEpisode 96 | 27 mai | \nEpisode 98 | 28 mai | Retour à Belloco, passage chez les paysans et histoire de Purple.\nEpisode 106 | \"29 Mai Journée pluvieuse.\" | \nEpisode 108 | 30 mai | \nEpisode 111 | 31 mai | Captures à la passe d'Emile et aux ruines du Recours\nEpisode 121 | \"31 Mai. Journée pluvieuse.\" (Bis) | Combat contre Danny.\nEpisode 129 | 1er Juin | Discussion Blitz, début mission avec Skye + Danny\nEpisode 133 | 2 juin | Mission chez les enfants de Lumière\nEpisode 138 | 3 juin | Retrouvailles avec les copains + dossiers Blitz\nEpisode 141 | \"4 Juin. Temps dégagé.\" | \nEpisode 143 | \"5 Juin. Temps dégagé.\" | Perte de Gaillard\nEpisode 158 | \"6 Juin.\" | Mini-tournoi + récupération Gaillard\nEpisode 165 | 7 juin | \nEpisode 167 | \"8 Juin.\" | \nEpisode 178 | \"9 Juin. Journée ensoleillée.\" | Réunion de crise, départ pour les badges, combat contre le sidérurgiste et la bunny girl\nEpisode 187 | 10 juin | Oeuf de Taupiqueur et combat 6v5\nEpisode 197 | 11 juin | fusion, et départ pour Ajaxcité\nEpisode 202 | 12 juin | Capture Vorastérie et batifolage\nEpisode 210 | 13 juin | Entraînements\nEpisode 214 | 14 juin | Combat entraînement Jason, combat double Agnès-???\nEpisode 220 | 15 juin | Entraînements\nEpisode 224 | 16 juin | Epreuve arène Roche\nEpisode 240 | 17 juin | Covided\nEpisode 254 | 18 juin | Surf vers la métropole\n{296} Episode 296 | 19 juin | Cap sur Clair-Montfavre\n{299} Episode 299 | 20 juin | Vaccins, Nirondelle et bibliothèque\n{303} Episode 303 | 21 juin | Retour à Belloco\n{310} Episode 310 | 22 juin | Conseil familial à la ferme d'Yves\n{313} Episode 313 | 23 juin | Gaillard retrouve sa famille\n{317} Episode 317 | 25 juin | Assaut sur les EDL et l'usine\n{336} Episode 336 | 26 juin | Centrale Albert Lapierre et arrestation d'agents sinnohiens\n{341} Episode 341 | 27 juin | Vers Kyrseia et Ajaxcité\n{355} Episode 355 | 28 juin | Morpheus et la ville souterraine\n{367} Episode 367 | 29 juin | Opération Puyvic\n{375} Episode 375 | 30 juin | Anniversaire de Célestin\n{396} Episode 396 | 1er juillet | Salaire du KRIEG\n{409} Episode 409 | 2 juillet | Canicule : Ho-Oh, exercice du KRIEG et MNK\n{426} Episode 426 | 3 juillet | Canicule : les sacrificateurs approchent ; dans la nuit, l'attaque du domaine (ép. 431)",
    "texte": "",
    "images": [],
    "liens": ""
@@ -13069,19 +13129,53 @@
   {
    "titre": "Les mystères de la fic",
    "rubrique": "Vie de la fic",
-   "intro": "Les énigmes que le récit pose aux lecteurs : celles qui sont résolues, celles dont on a les indices sans la conclusion, celles qui restent entières. C'est une première liste, à compléter ; le « Bilan des mystères » tenu par Avav se lit en annexe des tomes.",
+   "intro": "Les énigmes que le récit pose aux lecteurs, rangées en trois états : résolues, partiellement résolues, non résolues. Le récit en dresse lui-même la liste à deux reprises — « Bilan des mystères » de l'ép. 106, « Rappel sur les mystères » de l'ép. 299 ; le bilan tenu par Avav se lit en annexe des tomes.",
    "points": [
     "# Résolus",
-    "{346} **L'imposteur de l'arène Roche** : la championne Kaloshka combat si mal que Célestin comprend — « La championne est fort probablement une Métamorphe » — et capture le Pokémon : on ne peut pas « laisser un imposteur à la tête de l'arène ». C'est aujourd'hui Morpheus. Reste à savoir pourquoi il la remplaçait.",
+    "{375} **Les origines de Yumi** : sa mémoire revenue, elle se nomme — « Je suis Yumi Hiwada. » C'est « le nom du Daimyo au Scarhino de l'empereur Meiji », son oncle. Son père : « Son jeune frère, marié à la sœur de Meiji, a réussi à fuir. Ils se sont cachés dans la région sous une fausse identité. » Puis la famille est prise : « Un soir, une foule d'encagoulés a attaqué, nous a capturés, emmenés dans les geôles souterraines. » Voir sa fiche.",
+    "{314} **Les origines de Gaillard** : la prise de sang écarte Yves — « Elle confirme que vous n'êtes pas le père. » — et une piste se dessine : « Dites moi, vous avez un Métamorph ? » (ép. 310). La réponse vient à l'ép. 313 ; Célestin la résume à Yumi : Gaillard est « le fils de la nièce d'Yves et d'un artiste martial itinérant ». Voir sa fiche.",
+    "{131} **Les origines de Skye** : le bilan de l'ép. 106 prévenait — « Skye - Une chose devrait vous interroger à son sujet ». Elle le dit elle-même : « Azad est mon père. » Voir sa fiche.",
+    "{264} **Adélaïde, amie ou adversaire ?** : « Adélaïde, Bertrand, Joanne - ??? », disait le bilan de l'ép. 106. Célestin lui doit sa première défaite (ép. 9-10) ; à Arescité, quand les QuillAnons rouent Willy de coups, elle entre dans la mêlée à ses côtés : « À toi, Tatin ! » Voir sa fiche.",
+    "{348} **Les sacs à dos bon marché** : « Les sacs sont piégés. Une poche dissimulée comporte une bombe qui se déclenche à partir d'un certain poids inséré. » (ép. 315). L'affaire a fait au moins une victime : le récit parle plus tard de « l'histoire des sacs explosifs » (ép. 348).",
+    "{412} **Un Spectre caché dans son ombre** : Célestin en fait sa garde rapprochée — « Napalm, Joker, cachez vous dans mon ombre ! Prévenez moi s'il y a quoi que ce soit autour ! » (ép. 311). D'autres font de même : à l'ép. 412, Sapeur tient un Lugulabre dissimulé dans la sienne.",
     "{381} **L'ADN mystère de Popol** : la séquence choisie à sa fusion (ép. 196) s'est exprimée à son évolution — « L'Adn de Famignol et de Kangourex semble s'être révélé sur son évolution ». Juan : « ça a marché parce qué Azumarill est oune troisième évolutione yé pense ».",
-    "# En cours : les indices sont là",
-    "{355} **Les Grodrives du RTKS** : boivent-ils l'âme des passagers ? Mise en garde à l'ép. 46, « drain » perçu sur une passagère à l'ép. 342, puis : « je crois bien que si... MAIS c'est pas systématique et en étant ouvert d'esprit on peut s'en protéger ». Le récit précise que Célestin a « toutes les infos » : il reste à tirer la conclusion. Le détail des indices est dans l'article RTKS.",
+    "# Partiellement résolus",
+    "{299} **Pommier : son passé, ses recherches, ce qui le retenait à Belloco** : « Pommier - de la préfiguration uniquement », dit le bilan de l'ép. 106. Juan et lui, « ces deux éminents scientifiques », « travaillent sur les Pokémon delta pour le premier » (ép. 108). Le rappel de l'ép. 299 demande : « Où est allé Pommier après la réunion dès qu'il a pu sortir de Belloco ». Voir sa fiche.",
+    "{299} **La légende des quatre chevaliers** : « Le poème de Granmur » figure au rappel de l'ép. 299. Ce que le récit a livré du texte est dans l'article Poème des Hérauts.",
+    "{382} **Les origines de Célestin** : « Maman - Cache-t-elle plus que cette histoire de Pokéball ? » (bilan de l'ép. 106). À l'ép. 382, une piste sur les Clanca : « des études d'incohérences de registres indiqueraient la survie d'une branche de bâtard, les Chancla. » Célestin réagit : « L'arbre généalogique... Odette Chancla... C'est mémé ! » Voir la page Grandes Familles.",
+    "{323} **La gelée à fusion** : le bilan de l'ép. 106 signale un « Trafic de gelée verte et orange » entre l'Élu Fabrice et Erol ; au plateau, le butin compte des « bocaux de gelée à fusions » (ép. 323). D'où elle vient, et ce qu'elle est au juste, reste à établir. Voir l'article Fusions.",
+    "{407} **L'origine des miracles d'Azad** : « L'origine des miracles chez les Edl » est au rappel de l'ép. 299. Le récit en éclaire un après coup : les dés et le choix des lecteurs ont « transformé le bullshit d'Azad en \"miracle\" » (ép. 407). Voir la fiche du Prophète Azad.",
+    "{382} **Les douze familles** : le récit évoque « la grande époque de la chevalerie et des douze familles » (ép. 382). Les noms et les Pokémon emblématiques connus à ce jour sont sur la page Grandes Familles.",
+    "{421} **Les liens entre sectes** : « les sectes semblent interconnectées » (ép. 337). Une piste : Erol, « avec qui les Quills sont pote » (ép. 421). Qui tire les ficelles d'une secte à l'autre reste à établir. Voir la page Sectes.",
+    "{106} **Ce que cache Noël Duval** : « Noël - ??? », dit le bilan de l'ép. 106. Voir sa fiche.",
+    "{382} **Les combines de Caroline** : « Caroline - Entre préfiguration et vraie piste » (bilan de l'ép. 106). Célestin la soupçonne, avec Guy et Émeric : « Suspicion forte qu'ils fassent partie de CasteliaStockExchangeBets. » (ép. 241). Le pseudo du forum est bien le sien — « dis-moi pas que c'est le Pseudo de Caroline ? » —, et c'est elle qui a mis à prix l'embuscade de Granmur : « Caroline a promis une sacrée somme à ceux qui pouvaient te casser la figure » (ép. 382). Voir sa fiche et la page Sectes.",
+    "{382} **Les secrets des ruines du Recours** : « Qu'est ce qu'il y a dans les ruines du Recours » (rappel de l'ép. 299). À l'ép. 382 : « c'était le palais royal ». Voir le lieu sur la carte.",
+    "{397} **Joker, le Nohface** : son espèce se nomme elle-même — « Nohface ! » (ép. 163). Son talent reste inconnu — « Talent : ??? » (ép. 347) — et une troisième capacité fusion lui échappe : « Pré-requis non rempli. Que manque-t-il ? C'est brumeux, nébuleux. »",
+    "{382} **Les motivations d'Alice Lagoshafan** : « L'héritière Lagoshafan » est au rappel de l'ép. 299. À l'ép. 382, elle accorde à Célestin quinze minutes de conversation, « Sans dérobade, ou faux-semblants. », et dit se tenir loin des Quills « pour des raisons que je tiens à ne pas partager ». Voir sa fiche.",
+    "{367} **Les Semewtes derrière le nom « Doe »** : « John Doe » et « Jane Doe » sont les noms que la loi leur donne et qui figurent sur leurs papiers (spin-off de Dark, ép. 7 ; spin-off de Sam Deter, ép. 16). Comment ils s'organisent aujourd'hui reste à découvrir. Voir les fiches de John Doe et d'Alice (Jane Doe).",
+    "{308} **Les mécaniques d'évolution** : « Les mécaniques d'évolutions et de pierres » (rappel de l'ép. 299). Sur la formation des pierres : « Aucune hypothèse décisive et satisfaisante n'existe à ce jour. » (ép. 308). Voir l'article Mécaniques de la fic.",
+    "{346} **L'imposteur de l'arène Roche** : la championne Kaloshka combat si mal que Célestin comprend — « La championne est fort probablement une Métamorphe » — et capture le Pokémon : on ne peut pas « laisser un imposteur à la tête de l'arène ». C'est aujourd'hui Morpheus. Reste à savoir pourquoi il la remplaçait.",
+    "{382} **Les projets du Front de Libération des Pokémon** : « rejoins le Front de Libération des Pokémons. » (ép. 354). Célestin se renseigne : « Rien non plus sur le Front de Libération Pokémon ? » (ép. 382).",
+    "{314} **Les Fouinette agressifs** : un Pokémon sauvage attaque avec une capacité de type Ténèbres — « Mais Fouinette n'apprend pas cette attaque. De plus, le Pokémon est supposément nerveux et prudent, pas aussi aggressif. C'est louche. »",
+    "{298} **Les talents additionnels** : Célestin interroge Juan — « J'ai entendu parler de Pilule Talent, tu connais ? » — « Ça est oune souper nom dé markétingue, mais c'est pas si simple qu'oune pilule... » Ce qui s'apprend, et jusqu'où, reste à cerner. Voir la page Capacités et talents.",
+    "{335} **La reproduction des deltas** : « est ce que les Deltas sont stériles ? » — « Non, mais leur reproduction est bien plus ardue. » Voir l'article Pokémon Delta.",
     "{335} **L'origine des Pokémon delta** : Célestin écarte l'idée de sacrifices redirigés vers des œufs — « vous sentez que ça ne colle pas » —, retient une constante, « l'exposition d'une espèce à un nouvel environnement », et perçoit en vol une énergie « diffus. Léger mais là. » Voir l'article Pokémon Delta.",
+    "{355} **Les Grodrives du RTKS** : boivent-ils l'âme des passagers ? Mise en garde à l'ép. 46, « drain » perçu sur une passagère à l'ép. 342, puis : « je crois bien que si... MAIS c'est pas systématique et en étant ouvert d'esprit on peut s'en protéger ». Le récit précise que Célestin a « toutes les infos » : il reste à tirer la conclusion. Le détail des indices est dans l'article RTKS.",
     "{425} **Ce qui rend un ADN mystère compatible** : la séquence de Lévitation « a marché avec Reptincel, mais pas avec Pikachu » ; rien pour la fusion Grahyena-Forgélina de l'Adepte Cyril (ép. 421) ni pour celle de Lana (ép. 424), séquences « présentes mais inhibées » pour celle de Gilles Gilbert (ép. 425). Voir l'article Fusions.",
     "{423} **La méga-évolution des fusions** : « Pour l'instant one n'a pas réoussi. » (ép. 381), puis une première fusion annoncée capable de méga-évoluer, celle de Jean-Raoul. À vérifier à l'éclosion ; et « ça se trouve où les méga-gemmes fusionnées? »",
     "# Non résolus",
-    "{318} (Spin-off de Sam Deter, ép. 9) **Le Conseil 4 et le Champion** : « on connaît ni ses membres, ni le champion ici » — « C'est normal, c'est confidentiel. »",
-    "{397} **Joker** : son talent reste inconnu — « Talent : ??? » (ép. 347) — et une troisième capacité fusion lui échappe : « Pré-requis non rempli. Que manque-t-il ? C'est brumeux, nébuleux. »"
+    "**Les fusions à base de Deoxys** : deux figurent au tableau de l'article Fusions.",
+    "{372} **Le corps de l'Élu Dominique** : « le corps de Dominique a trouvé le moyen de disparaître. » Voir sa fiche.",
+    "**Les origines de Cyber** : voir sa fiche.",
+    "{336} **Qui dirige les Adorateurs des Ténèbres ?** : « La secte des ténèbres » est au rappel de l'ép. 299. À l'ép. 336, on s'attend à les voir « \"révéler\" au monde que le \"Fauxpresseur Pommier\" est à leur tête ». Voir la page Sectes.",
+    "{382} **Le rôle et les moyens de M. Chance** : la mère de Célestin l'envoie vers lui — « Le tenancier s'appelle Larry Chance, et dis-lui que c'est Bernadette qui t'envoie. » (ép. 334). Pour Alice, il est « capable de trouver n'importe quoi » (ép. 382). Voir sa fiche.",
+    "{128} **Les trafics de Poké Balls et d'objets** : à l'ép. 128, un choix propose de « Confronter votre mère au sujet du trafic de Pokéball ». Qui organise ces trafics, et pour qui, reste à établir.",
+    "{335} **Ce qui chauffe la centrale** : « A la centrale Albert Lapierre ! » La question de Célestin reste sans réponse : « Mais professeur, comment cela marche ? Et ces deux grandes tours, à quoi servent elles ? »",
+    "{375} **L'identité du « Fauxpresseur Pommier »** : « quelqu'un qui ressemble trait pour trait au professeur - à la tête d'une escouade d'Adorateur des Ténèbres » (ép. 336). Au retour du raid : « on est repassés par le temple avec le Fauxpresseur Pommier, je lui ai mis un coup de Katana » (ép. 375). Voir sa fiche.",
+    "{384} **Les enfants liés à un Pokémon fabuleux** : « Je soupçonne les AdT de savoir des choses sur le lien entre certains enfants et certains pokémon fabuleux » (ép. 384). Voir les fiches de Samir et de Céline.",
+    "{339} **Ce que fait Élisabeth, la conteuse** : « Élisabeth, mais on m'appelle Babeth. Je suis conteuse. C'est bien toi qui a hérité des ruines de la Clanca ? » Voir sa fiche.",
+    "{375} **Les Pokémon fabuleux à Kalos-Sud** : des chapelles hébergent les cultes de Mew, Célébi, Jirachi, Shaymin, Victini, Meloetta et Diancie (ép. 92) ; dans les geôles, Yumi est sauvée par des « protecteurs » — « J'ai reconnu Célébi, le gardien d'Ubame. » (ép. 375). Leur rôle dans la région, et leur discrétion depuis, restent sans réponse.",
+    "{318} (Spin-off de Sam Deter, ép. 9) **Le Conseil 4 et le Champion** : « on connaît ni ses membres, ni le champion ici » — « C'est normal, c'est confidentiel. »"
    ],
    "table": "",
    "texte": "",
@@ -13115,7 +13209,8 @@
     "{124} Vémini : Poison/Dragon, capturé par Danny (Hari).",
     "{138} Les Ultra-Chimères ont attaqué Alola il y a 7-8 ans (Pommier).",
     "{295} Mouscoto (Sam Deter, « MachoMan ») : Combat/Insecte, talent Boost Chimère ; porte un Cristal Z ; Bracelet Z au poignet gauche de Sam.",
-    "{337} Bamboiselle : capturé par le champion Olivier."
+    "{337} Bamboiselle : capturé par le champion Olivier.",
+    "{337} **Ultra-brèches** : le récit y relie les Ultra-Chimères. À l'ép. 131, on en soupçonne une chez les Enfants de la Lumière — « on pense qu'il pourrait y avoir une ultra-brêche dans les terrains de capture de la secte ». Question posée à Sam : « ça a un lien avec les \"ultra-brèches\" je présume ? » (ép. 295). Et pour Bamboiselle : « C'est une Ultra-Chimère, c'est ça ? Ça, faut trouver une ultra brèche... » (ép. 337)."
    ],
    "table": "",
    "texte": "",
@@ -28705,6 +28800,336 @@
    "ref": "angoliath-x-tomberro",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Autres infos › Les mystères de la fic",
+   "champs": [
+    "Introduction",
+    "Points"
+   ],
+   "msg": "Retour d'Avav (Discord, 27 nov.) : la page suit sa liste et son classement en trois états (résolus, partiellement résolus, non résolus) — 32 nouvelles lignes, chacune adossée au récit (bilan de l'ép. 106, rappel de l'ép. 299, citations vérifiées). Les dix lignes existantes sont gardées ; l'imposteur de l'arène Roche (Morpheus) et Joker passent en « partiellement résolus ». Deux lignes sans citation renvoient à une fiche ou à un tableau du site (fusions à base de Deoxys, origines de Cyber) : le récit ne nomme pas Deoxys. Non écrits, faute de passage trouvé : les causes de l'état de Willy, l'émission d'énergie typée par individu, Pommier croisé avec du sang sur lui.",
+   "coll": "lore",
+   "ref": "mysteres",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Autres infos › Ultra-chimères",
+   "champs": [
+    "Points"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : ligne sur les ultra-brèches (ép. 131, 295, 337). Le récit ne dit pas si les Enfants de la Lumière en avaient réellement une : la ligne ne tranche pas.",
+   "coll": "lore",
+   "ref": "ultra-chimeres",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Autres infos › Calendrier",
+   "champs": [
+    "Points",
+    "Tableau"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : le calendrier s'arrêtait au 18 juin (ép. 254). 14 lignes ajoutées, du 19 juin (ép. 296) au 3 juillet (ép. 426), chacune à l'épisode où le récit annonce la date ; les événements reprennent les titres de la Chronologie du site. Le récit n'a pas d'en-tête « 24 Juin » : une ligne le signale.",
+   "coll": "lore",
+   "ref": "calendrier",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Mec Cheum Guy (Acolyte 1 de la Moche)",
+   "champs": [
+    "Appartenances"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : rattaché au CSE, comme Caroline. Le récit dit « Suspicion forte qu'ils fassent partie de CasteliaStockExchangeBets » (ép. 241) : le rôle affiché est « Membre présumé ».",
+   "coll": "persos",
+   "ref": "mec-cheum-guy-acolyte-1-de-la-moche",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Emeric (Acolyte 2 de la Moche)",
+   "champs": [
+    "Appartenances"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : rattaché au CSE, comme Caroline. Le récit dit « Suspicion forte qu'ils fassent partie de CasteliaStockExchangeBets » (ép. 241) : le rôle affiché est « Membre présumé ».",
+   "coll": "persos",
+   "ref": "emeric-acolyte-2-de-la-moche",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Pierrot",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-pierrot",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Conducteur",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Grièvement blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-conducteur",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Vouivre",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Grièvement blessée, capturée ».",
+   "coll": "persos",
+   "ref": "soeur-vouivre",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Jack",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Grièvement blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-jack",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Pump",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Grièvement blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-pump",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Dump",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Grièvement blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-dump",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Maskass",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-maskass",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Gardienne",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Blessée, capturée ».",
+   "coll": "persos",
+   "ref": "soeur-gardienne",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Nasse",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Blessé, capturé ».",
+   "coll": "persos",
+   "ref": "frere-nasse",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Menu",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Mort ».",
+   "coll": "persos",
+   "ref": "frere-menu",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Bihainebi",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Mort ».",
+   "coll": "persos",
+   "ref": "frere-bihainebi",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Ours",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Mourante ».",
+   "coll": "persos",
+   "ref": "soeur-ours",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Dictateur",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Mourant ».",
+   "coll": "persos",
+   "ref": "frere-dictateur",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Rapace",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Mourant ».",
+   "coll": "persos",
+   "ref": "frere-rapace",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Junior",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Capturé après reddition ».",
+   "coll": "persos",
+   "ref": "frere-junior",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Aimée (Modulo)",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : les morts et les capturés des sectes se distinguent maintenant sur leur carte. État repris du bilan de l'ép. 440 : « Capturé ».",
+   "coll": "persos",
+   "ref": "modulo",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:08:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Annie",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Retour d'Avav (Discord, 28 nov.) : état repris de sa fiche et de l'ép. 385 (« les soldats ont capturé Annie et moi »).",
+   "coll": "persos",
+   "ref": "annie",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:41:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Ours",
+   "champs": [
+    "État dans le récit",
+    "Relation avec le groupe"
+   ],
+   "msg": "Indication de Narza : « Mourante » au bilan de l'ép. 440, morte depuis. Ligne d'état ajoutée après l'ép. 440 (notée 441, numéro à confirmer) et fiche passée dans la catégorie « Décédés ». La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "soeur-ours",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:41:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Dictateur",
+   "champs": [
+    "État dans le récit",
+    "Relation avec le groupe"
+   ],
+   "msg": "Indication de Narza : « Mourant » au bilan de l'ép. 440, mort depuis. Ligne d'état ajoutée après l'ép. 440 (notée 441, numéro à confirmer) et fiche passée dans la catégorie « Décédés ». La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-dictateur",
+   "idx": null
+  },
+  {
+   "d": "2026-11-29T18:41:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Rapace",
+   "champs": [
+    "État dans le récit",
+    "Relation avec le groupe"
+   ],
+   "msg": "Indication de Narza : « Mourant » au bilan de l'ép. 440, mort depuis. Ligne d'état ajoutée après l'ép. 440 (notée 441, numéro à confirmer) et fiche passée dans la catégorie « Décédés ». La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-rapace",
+   "idx": null
   }
  ],
  "acces": {
