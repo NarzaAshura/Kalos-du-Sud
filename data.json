@@ -27859,8 +27859,7 @@
    "msg": "Nouvelle fiche, à la demande de MasskoDeter (topic, 25 nov.) et sur décision de Narza : Api, héroïne de son spin-off « La PIRE escouade de Kalos-Sud » (semi-canon), d'après les deux parties du chapitre 1. Classée « Non rencontrés » : elle n'a pas croisé le groupe. Première fiche tirée d'un spin-off qui n'est pas pleinement canon ; chaque ligne le rappelle.",
    "coll": "persos",
    "ref": "api",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-26T18:22:00.000Z",
@@ -28651,6 +28650,47 @@
    "ref": "lanssoreine",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-29T13:32:38.198Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Lanssoreine",
+   "champs": [
+    "Explications"
+   ],
+   "msg": "Modification : Explications",
+   "coll": "propositions",
+   "ref": "lanssoreine",
+   "idx": 69,
+   "avant": {
+    "nom": "Lanssoreine",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Lanssorien",
+    "b": "Apireine",
+    "types": "Dragon/Spectre/Insecte/Vol",
+    "talents": "Infiltration / Corps Sain / Corps Maudit / Prestance royale / Pression / Tension",
+    "adn": "ADN mystère Apireine, non éprouvé, censé améliorer les attaques d'Appel d'Apireine ( Appel Soin, Appel attaque, etc ) : chapitre 424",
+    "desc": "",
+    "mega": "non",
+    "megaNote": "",
+    "expl": [
+     "Fusion thématique \"Lanssorien Mitrailleur\"",
+     "Apireine : \n\"Lorsqu'un danger le menace, les larves de son rayon de six alvéoles ripostent. Il n'y a qu'un seul Apireine par colonie.\"\n\"Son abdomen abrite ses petits, qu'il contrôle grâce à des phéromones.\"",
+     "Lanssorien :\n\"Il vit en compagnie de Fantyrm qui logent dans les trous de ses cornes. Quand il passe à l'attaque, il les propulse à la vitesse du son.\"",
+     "Apireine et Lanssorien abritent tous deux leurs progénitures à l'intérieur de petites alcôves qui jonchent leurs corps ; ils utilisent ensuite leurs enfants comme projectiles ( Appel Attaque et Draco-Flèches respectivement ).",
+     "Essentiellement : La partie Apireine génère et abrite un grand nombre de projectile-enfants, que le Lanssorien peut ensuite propulser à sa guise \n--> cela donne un Lanssorien mitrailleur qui génère ses propres munitions avec une cadence industrielle grâce à la partie Apireine, qui fait office de chargeur.",
+     "Capacité fusion Appel Attaque x Draco-Flèches, qui serait une sorte de capacité semblable à Prolifération de Famignol ?",
+     "Lanssorien + Apireine = Lanssoreine"
+    ],
+    "tags": "Thématique, Aéroporté, Expérimentale, Abomination",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "portraits/lanssoreine-jaune-mx1vf3hs.webp",
+    "id": "lanssoreine"
+   }
   }
  ],
  "acces": {
@@ -35099,7 +35139,7 @@
    "mega": "non",
    "megaNote": "",
    "expl": [
-    "Fusion thématique \"Lanssorien Mitrailleur\"",
+    "Fusion thématique \"Lanssorien Mitrailleur / GATLING\"",
     "Apireine : \n\"Lorsqu'un danger le menace, les larves de son rayon de six alvéoles ripostent. Il n'y a qu'un seul Apireine par colonie.\"\n\"Son abdomen abrite ses petits, qu'il contrôle grâce à des phéromones.\"",
     "Lanssorien :\n\"Il vit en compagnie de Fantyrm qui logent dans les trous de ses cornes. Quand il passe à l'attaque, il les propulse à la vitesse du son.\"",
     "Apireine et Lanssorien abritent tous deux leurs progénitures à l'intérieur de petites alcôves qui jonchent leurs corps ; ils utilisent ensuite leurs enfants comme projectiles ( Appel Attaque et Draco-Flèches respectivement ).",
