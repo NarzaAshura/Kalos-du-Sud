@@ -28682,6 +28682,29 @@
    "ref": "drattak-x-metalosse",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-29T17:48:31.921Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Angoliath x Tomberro",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "angoliath-x-tomberro",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -35211,6 +35234,26 @@
    "par": "Marlou'ent",
    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/293.336.png",
    "id": "drattak-x-metalosse"
+  },
+  {
+   "nom": "Angoliath x Tomberro",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Angoliath",
+   "b": "Tomberro",
+   "types": "Ténèbres/Fée/Spectre",
+   "talents": "Farceur / Pickpocket / Fouille / Boule-de-Poils / Baigne-Sable",
+   "adn": "",
+   "desc": "Thématique \"chevelure agressive\" ( garantie 0% calvitie )\n\nAngoliath :\n\"Il enroule ses cheveux autour de son corps pour augmenter sa masse musculaire, ce qui lui donne assez de force pour enserrer un Mackogneur.\"\n\nTomberro :\nPokémon LUGUBRE avec une CHEVELURE très DENSE et résistante ( talent boule de poils qui double la défense du pokémon ).\n\nDouble type Ténèbres/Spectre avec deux faiblesses ( fée et feu le talent via boule de poils ).\n\nAccès à Hommage posthume et possiblement invocation du climat enténébré via Angoliath, à l'instar de celui de Marlone. ( Shadow dance au lieu de Baigne Sable sur Toutombe ? )",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [],
+   "tags": "Thématique, Stylax",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "angoliath-x-tomberro"
   }
  ]
 }
