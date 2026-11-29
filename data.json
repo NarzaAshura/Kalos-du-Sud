@@ -27903,39 +27903,7 @@
    "msg": "Deux montages de Scogolined postés sur le topic le 26 nov. : « Proposition pour l'église des deux Ho-Oh » et « Père VLT ». Les huit autres du même message, bâtis sur des photos de personnes réelles, ne sont pas repris (même règle que pour les images du tome 5).",
    "coll": "galerie",
    "ref": "creations-de-lecteurs",
-   "idx": null,
-   "avant": {
-    "id": "creations-de-lecteurs",
-    "titre": "Créations de lecteurs",
-    "intro": "",
-    "images": [
-     "t1-59-tombe-harem-road.webp | Tombe « Harem Road » (annexe du tome 1)",
-     "t1-60-jaquette-fan-made.webp | Jaquette fan-made (annexe du tome 1)",
-     "t1-61-jaquette-fan-made.webp | Jaquette fan-made (annexe du tome 1)",
-     "t1-62-image-sur-fond-sarcelle.webp | Image sur fond sarcelle (annexe du tome 1)",
-     "t1-63-chasseur-avec-trophee.webp | Chasseur avec trophée (annexe du tome 1)",
-     "t2-03-qu-ils-viennent-me-nanarder.webp | « Qu'ils viennent me nanarder » | Avav",
-     "t2-27-ho-oh-ca-brule.webp | « Ho-Oh, ça brûle » | Scogolined",
-     "t3-13-handicokar-cokar-en-fauteuil-roulant.webp | « Handicokar » : Cokar en fauteuil roulant",
-     "t4-42-pommier-ange-ou-demon.webp | « Pommier, ange ou démon ? » | Avav",
-     "t4-43-la-revelation-des-hyperboloides.webp | « La révélation des hyperboloïdes » | Scogolined",
-     "t4-44-pense-celestin-pense.webp | « Pense Célestin, pense ! » | Avav",
-     "t4-45-biochaos-returns.webp | « Biochaos returns » | Marlou",
-     "t4-46-le-bouquet-mystere.webp | « Le Bouquet mystère » | Avav",
-     "t4-49-lance-un-de.webp | « Lance. Un. Dé. » | Avav",
-     "t4-50-menu-ho-oh-au-kalosian-fried-combusken.webp | « Menu Ho-Oh au Kalosian Fried Combusken » | Marlou",
-     "t5-03-cimer-chef-putain.webp | « Cimer chef putain » | Avav",
-     "t5-50-sacre-de-popopol-1er.webp | « Sacre de Popopol 1er » | Avav",
-     "t5-53-carte-de-kalos-sud.webp | « Carte de Kalos-Sud » | Jules_Cigogne",
-     "t5-54-pommier-cherie.webp | « Pommier chérie » | Dark et Tenna",
-     "t5-58-demi-sur-victoria.webp | « Demi-sœur Victoria » | Tenna",
-     "t5-61-emma-road.webp | « Emma road » | Bourger",
-     "t5-62-nah-i-d-win.webp | « Nah, I'd win. » | Arawn",
-     "t5-63-keikaku.webp | « Keikaku » | Dark",
-     "t5-64-cokar-ultra-instinct.webp | « Cokar ultra-instinct » | Scogolined",
-     "lecture-t2-i09.webp | « Poképark en couple » | Avav"
-    ]
-   }
+   "idx": null
   },
   {
    "d": "2026-11-26T18:48:07.570Z",
@@ -28686,6 +28654,32 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "mimiqui-x-manternel",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-29T16:39:52.732Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Drattak x Métalosse",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Précision sur la méga-évolution",
+    "Tags",
+    "Réalisée dans le récit",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "drattak-x-metalosse",
    "idx": null,
    "avant": null
   }
@@ -35197,6 +35191,26 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "mimiqui-x-manternel"
+  },
+  {
+   "nom": "Drattak x Métalosse",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Drattak",
+   "b": "Métalosse",
+   "types": "Dragon/Vol/Acier/Psy",
+   "talents": "Impudence / Intimidation / Corps Sain / Heavy Metal",
+   "adn": "",
+   "desc": "Méga-fusion Drattak x Métalosse.\n\nDeux semi-légendaires. Excellent type Acier/Vol.\n\nIntimidation sur la forme de base, puis Peau Céleste x Griffe-Dure dans la forme méga-évoluée : Damoclès très ( très ) violent.\n\nSimple, mais diablement efficace. Prend du temps à faire évoluer : investissement long terme.\n\nLe sprite ne représente pas la forme méga-évoluée.",
+   "mega": "oui",
+   "megaNote": "Méga-Drattak x Méga-Métalosse",
+   "expl": [],
+   "tags": "Strat, Aéroporté, Stylax, Méga-fusion, Éprouvée",
+   "real": "Fusion appartenant à élu Fabrice ( dans sa variante non méga ), aperçue lors du point de vue de Cyril : Chapitre 372.3",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/293.336.png",
+   "id": "drattak-x-metalosse"
   }
  ]
 }
