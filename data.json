@@ -29152,6 +29152,39 @@
     "img": "",
     "id": "tyranocif-x-carchacrok"
    }
+  },
+  {
+   "d": "2026-11-30T22:28:43.113Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Drattak x Métalosse",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "drattak-x-metalosse",
+   "idx": 72,
+   "avant": {
+    "nom": "Drattak x Métalosse",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Drattak",
+    "b": "Métalosse",
+    "types": "Dragon/Vol/Acier/Psy",
+    "talents": "Impudence / Intimidation / Corps Sain / Heavy Metal",
+    "adn": "",
+    "desc": "Méga-fusion Drattak x Métalosse.\n\nDeux semi-légendaires. Excellent type Acier/Vol.\n\nIntimidation sur la forme de base, puis Peau Céleste x Griffe-Dure dans la forme méga-évoluée : Damoclès très ( très ) violent.\n\nSimple, mais diablement efficace. Prend du temps à faire évoluer : investissement long terme.\n\nLe sprite ne représente pas la forme méga-évoluée.",
+    "mega": "oui",
+    "megaNote": "Méga-Drattak x Méga-Métalosse",
+    "expl": [],
+    "tags": "Strat, Aéroporté, Stylax, Méga-fusion, Éprouvée",
+    "real": "Fusion appartenant à élu Fabrice ( dans sa variante non méga ), aperçue lors du point de vue de Cyril : Chapitre 372.3",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/293.336.png",
+    "id": "drattak-x-metalosse"
+   }
   }
  ],
  "acces": {
@@ -35665,7 +35698,7 @@
   {
    "nom": "Drattak x Métalosse",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Drattak",
    "b": "Métalosse",
    "types": "Dragon/Vol/Acier/Psy",
