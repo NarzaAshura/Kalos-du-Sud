@@ -29509,6 +29509,39 @@
     "img": "",
     "id": "dardargnan-x-brutapode"
    }
+  },
+  {
+   "d": "2026-11-30T22:57:22.685Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Blindépique x Galeking",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "blindepique-x-galeking",
+   "idx": 49,
+   "avant": {
+    "nom": "Blindépique x Galeking",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Blindépique",
+    "b": "Galeking",
+    "types": "Plante/Combat/Roche/Acier",
+    "talents": "Engrais / Pare-balles / Fermeté / Tête de Roc / Heavy Metal",
+    "adn": "",
+    "desc": "Méga-fusion thématique ARMURE VIVANTE.\n\nDouble type Acier/Plante à l'instar du célébrissime Noacier. \nUn méga-Galéking avec les capacités régénératives de Blindépique. \n\nFonctionnerait bien dans une équipe distorsion. Bonne synergie avec un Lugulabre ou Malvalame.\n\nIdéal pour protéger tout un groupe de tirs ennemis ( talent pare-balles + filtre + immense défense )",
+    "mega": "oui",
+    "megaNote": "Méga-Blindépique x Méga-Galeking",
+    "expl": [],
+    "tags": "Strat, Thématique, Stylax, Méga-fusion, Spécialisée, Défensif",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "blindepique-x-galeking"
+   }
   }
  ],
  "acces": {
@@ -35463,7 +35496,7 @@
   {
    "nom": "Blindépique x Galeking",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Blindépique",
    "b": "Galeking",
    "types": "Plante/Combat/Roche/Acier",
