@@ -29119,6 +29119,39 @@
    "ref": "mega-fusions",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-30T22:24:58.581Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Tyranocif x Carchacrok",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "tyranocif-x-carchacrok",
+   "idx": 79,
+   "avant": {
+    "nom": "Tyranocif x Carchacrok",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Tyranocif",
+    "b": "Carchacrok",
+    "types": "Roche/Ténèbres/Dragon/Sol",
+    "talents": "Sable Volant / Tension / Voile-Sable / Peau Dure",
+    "adn": "",
+    "desc": "Méga-fusion à base de semi-légendaires, adaptée au climat tempête de sable.\n\nTalent Voile-Sable sur la forme de base, auquel viennent s'ajouter Sable Volant et Force-Sable : très forte synergie entre ces trois talents.",
+    "mega": "oui",
+    "megaNote": "Méga-Tyranocif x Méga-Carchacrok",
+    "expl": [],
+    "tags": "Strat, Spécialisée, Climat, Sable",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "tyranocif-x-carchacrok"
+   }
   }
  ],
  "acces": {
@@ -35797,7 +35830,7 @@
   {
    "nom": "Tyranocif x Carchacrok",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Tyranocif",
    "b": "Carchacrok",
    "types": "Roche/Ténèbres/Dragon/Sol",
