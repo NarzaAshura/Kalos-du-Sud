@@ -28587,8 +28587,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "angoliath-x-tomberro",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-29T18:08:00.000Z",
@@ -29011,6 +29010,31 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "brouhabam-x-magireve",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-30T21:09:40.506Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Ékaïser x Ectoplasma",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "ADN mystère recensé",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "ekaiser-x-ectoplasma",
    "idx": null,
    "avant": null
   }
@@ -35661,6 +35685,31 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "brouhabam-x-magireve"
+  },
+  {
+   "nom": "Ékaïser x Ectoplasma",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Ékaïser",
+   "b": "Ectoplasma",
+   "types": "Dragon/Combat/Spectre/Poison",
+   "talents": "Anti-bruit / Pare-Balles / Envelocape / Corps Maudit",
+   "adn": "{421} : ADN mystère d'Ectoplasma, rappelant quelque chose de Flambusard ( talent Aile-Bourrasque ou bien une variante mais d'un autre type ? )",
+   "desc": "Fusion basée sur la stratégie du \"Perish Trap\"\n\nCombine le talent Anti-bruit d'Ekaiser, avec un pokémon ayant accès à Requiem.\nAnti-bruit immunise l'utilisateur des effets néfastes de son propre Requiem.\n\nPossibilité de piéger son adversaire avec Regard Noir, ou bien... avec le talent marque-ombre :",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Lors du chapitre 17.2 du spin-off de Sam Deter, Juan a suggéré qu'il était possible de transformer le talent Corps-Maudit d'Ectoplasma, en talent Marque-Ombre, grâce au procédé \"pilule talent\" -->",
+    "\"Pour les pokémons aux talents unique en revanche, on a pu aboutir à certaines choses. Ectoplasma qui n'a normalement que Corps Maudit a pu développer Lévitation et Marque Ombre, rien que ça\"",
+    "En clair, cela devrait être possible d'aboutir à un pokémon ayant à la fois : Anti-bruit, marque-ombre via \"pilule talent\", et Requiem.",
+    "Idéal pour du Perish Trap ( Piège-Requiem en Kalosien pour Willy )"
+   ],
+   "tags": "Strat, Spécialisée, Stylax, Expérimentale",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/94.473.png",
+   "id": "ekaiser-x-ectoplasma"
   }
  ]
 }
