@@ -28540,8 +28540,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "mimiqui-x-manternel",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-29T16:39:52.732Z",
@@ -28965,6 +28964,30 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "gamblast-x-guerilande",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-30T16:31:54.911Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Motisma x Porygon-Z",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "motisma-x-porygon-z",
    "idx": null,
    "avant": null
   }
@@ -35565,6 +35588,31 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "gamblast-x-guerilande"
+  },
+  {
+   "nom": "Motisma x Porygon-Z",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Motisma",
+   "b": "Porygon-Z",
+   "types": "Normal/Spectre/Électrik",
+   "talents": "Adaptabilité / Lévitation / Télécharge / Analyste",
+   "adn": "",
+   "desc": "",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Fusion Thématique : Piratage informatique.",
+    "Motisma peut s'introduire dans n'importe quel appareil, tandis que Porygon est basé sur un programme informatique.",
+    "Avantages : un double type normal/spectre pas dégueu, des bons talents comme adaptabilité ou téléchargement, peut changer de type avec conversion et conversion 2 , peut recycler les CTs avec recyclage, a accès à machination, etc...",
+    "Cyber utilisait des fusions similaires ( Triopikeur x Porygon-Z, Ectoplasma x Porygon, etc... ) donc ça devrait marcher."
+   ],
+   "tags": "Strat, Spécialisée, Thématique",
+   "real": "",
+   "pour": "",
+   "par": "Bizzaroident",
+   "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/275.358.png",
+   "id": "motisma-x-porygon-z"
   }
  ]
 }
