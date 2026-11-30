@@ -29641,6 +29641,39 @@
     "img": "",
     "id": "sepiatroce-x-trioxhydre"
    }
+  },
+  {
+   "d": "2026-11-30T23:02:26.274Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Trioxhydre x Kravarech",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "trioxhydre-x-kravarech",
+   "idx": 28,
+   "avant": {
+    "nom": "Trioxhydre x Kravarech",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Trioxhydre",
+    "b": "Kravarech",
+    "types": "Dragon/Poison/Ténèbres",
+    "talents": "Lévitation / Adaptabilité / Point Poison / Toxitouche",
+    "adn": "",
+    "desc": "Trioxhydre et Kravarech se complètent à merveille ; Accès au type poison/ténèbres + lévitation qui ne comporte aucune faiblesse ; potentiel méga + accès à d'excellents talents de manière générale.",
+    "mega": "oui",
+    "megaNote": "Méga-Trioxhydre x Méga-Kravarech",
+    "expl": [],
+    "tags": "Aéroporté, Strat, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "trioxhydre-x-kravarech"
+   }
   }
  ],
  "acces": {
@@ -35175,7 +35208,7 @@
   {
    "nom": "Trioxhydre x Kravarech",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Trioxhydre",
    "b": "Kravarech",
    "types": "Dragon/Poison/Ténèbres",
