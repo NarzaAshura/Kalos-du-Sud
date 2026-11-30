@@ -29608,6 +29608,39 @@
     "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/437.300.png",
     "id": "sharpedo-x-mysdibule"
    }
+  },
+  {
+   "d": "2026-11-30T23:00:59.360Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Sépiatroce x Trioxhydre",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "sepiatroce-x-trioxhydre",
+   "idx": 26,
+   "avant": {
+    "nom": "Sépiatroce x Trioxhydre",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Sépiatroce",
+    "b": "Trioxhydre",
+    "types": "Psy/Ténèbres/Dragon",
+    "talents": "Contestation / Lévitation",
+    "adn": "",
+    "desc": "Méga-fusion qui cumule les talents contestation + lernean : le spam de draco-météor va faire très mal.\nEssentiellement un trioxhydre sous stéroïde, thématique fusion super-méchante.",
+    "mega": "oui",
+    "megaNote": "Méga-Sépiatroce x Méga-Trioxhydre",
+    "expl": [],
+    "tags": "Aéroporté, Thématique, Strat, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "sepiatroce-x-trioxhydre"
+   }
   }
  ],
  "acces": {
@@ -35102,7 +35135,7 @@
   {
    "nom": "Sépiatroce x Trioxhydre",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Sépiatroce",
    "b": "Trioxhydre",
    "types": "Psy/Ténèbres/Dragon",
