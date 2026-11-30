@@ -29225,6 +29225,43 @@
     "img": "",
     "id": "gurren-lagann-minotaupe-x-golemastoc-put"
    }
+  },
+  {
+   "d": "2026-11-30T22:39:19.305Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Amphinobi x Carchacrok",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "amphinobi-x-carchacrok",
+   "idx": 67,
+   "avant": {
+    "nom": "Amphinobi x Carchacrok",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Amphinobi",
+    "b": "Carchacrok",
+    "types": "Eau/Ténèbres/Dragon/Sol",
+    "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
+    "adn": "",
+    "desc": "",
+    "mega": "oui",
+    "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
+    "expl": [
+     "Fusion thématique hélicoptère",
+     "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
+     "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
+    ],
+    "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "portraits/garchompxgreninja-helicopter-depardieu2-mx12a8ko.webp",
+    "id": "amphinobi-x-carchacrok"
+   }
   }
  ],
  "acces": {
@@ -35614,7 +35651,7 @@
   {
    "nom": "Amphinobi x Carchacrok",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Amphinobi",
    "b": "Carchacrok",
    "types": "Eau/Ténèbres/Dragon/Sol",
