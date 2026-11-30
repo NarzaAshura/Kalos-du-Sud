@@ -29262,6 +29262,40 @@
     "img": "portraits/garchompxgreninja-helicopter-depardieu2-mx12a8ko.webp",
     "id": "amphinobi-x-carchacrok"
    }
+  },
+  {
+   "d": "2026-11-30T22:42:31.695Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Blizzaroi x Ectoplasma",
+   "champs": [
+    "Famille d'idées",
+    "Description brève"
+   ],
+   "msg": "Modification : Famille d'idées, Description brève",
+   "coll": "propositions",
+   "ref": "blizzaroi-x-ectoplasma",
+   "idx": 31,
+   "avant": {
+    "nom": "Blizzaroi x Ectoplasma",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Blizzaroi",
+    "b": "Ectoplasma",
+    "types": "Plante/Glace/Spectre/Poison",
+    "talents": "Anti-bruit / Alerte Neige / Corps maudit",
+    "adn": "",
+    "desc": "Méga-fusion spécialisée dans la stratégie du \"Perish Trap\". \n( Stratégie consistant à utiliser la capacité Requiem, et empêcher l'adversaire de pivoter )\n\nLa forme de base apporte le talent Anti-bruit qui - en théorie - devrait immuniser l'utilisateur à son propre Requiem.\n\nà noter qu'une variante non-méga Brouhabam x Ectoplasma pourrait être viable ( et d'autant plus thématique ) si tant est que la forme de base d'Ectoplasma soit en mesure de posséder le talent Marque-Ombre sans recourir à la méga-évolution.",
+    "mega": "oui",
+    "megaNote": "Méga-Blizzaroi x Méga-Ectoplasma",
+    "expl": [],
+    "tags": "Spécialisée, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "blizzaroi-x-ectoplasma"
+   }
   }
  ],
  "acces": {
@@ -34856,13 +34890,13 @@
   {
    "nom": "Blizzaroi x Ectoplasma",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Blizzaroi",
    "b": "Ectoplasma",
    "types": "Plante/Glace/Spectre/Poison",
    "talents": "Anti-bruit / Alerte Neige / Corps maudit",
    "adn": "",
-   "desc": "Méga-fusion spécialisée dans la stratégie du \"Perish Trap\". \n( Stratégie consistant à utiliser la capacité Requiem, et empêcher l'adversaire de pivoter )\n\nLa forme de base apporte le talent Anti-bruit qui - en théorie - devrait immuniser l'utilisateur à son propre Requiem.\n\nà noter qu'une variante non-méga Brouhabam x Ectoplasma pourrait être viable ( et d'autant plus thématique ) si tant est que la forme de base d'Ectoplasma soit en mesure de posséder le talent Marque-Ombre sans recourir à la méga-évolution.",
+   "desc": "Méga-fusion spécialisée dans la stratégie du \"Perish Trap\". \n( Stratégie consistant à utiliser la capacité Requiem, et empêcher l'adversaire de pivoter )\n\nLa forme de base apporte le talent Anti-bruit qui immunise l'utilisateur à son propre Requiem.",
    "mega": "oui",
    "megaNote": "Méga-Blizzaroi x Méga-Ectoplasma",
    "expl": [],
