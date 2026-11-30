@@ -29100,6 +29100,25 @@
    "ref": "tyranocif-x-carchacrok",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-30T22:22:37.890Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Méga-Fusions",
+   "champs": [
+    "Nom de la fiche",
+    "Nature",
+    "Famille d'idées",
+    "Description brève",
+    "Explications",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "mega-fusions",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -35794,6 +35813,28 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "tyranocif-x-carchacrok"
+  },
+  {
+   "nom": "Méga-Fusions",
+   "kind": "base",
+   "base": "Méga-Fusions",
+   "a": "",
+   "b": "",
+   "types": "",
+   "talents": "",
+   "adn": "",
+   "desc": "Catégorie qui recense toutes les fusions susceptibles de méga-évoluer.",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Fusion susceptible de méga-évoluer : Fusion basée sur deux pokémons capables de méga-évoluer."
+   ],
+   "tags": "",
+   "real": "",
+   "pour": "",
+   "par": "",
+   "img": "portraits/clipart1954727-mx3tue7t.webp",
+   "id": "mega-fusions"
   }
  ]
 }
