@@ -29542,6 +29542,39 @@
     "img": "",
     "id": "blindepique-x-galeking"
    }
+  },
+  {
+   "d": "2026-11-30T22:58:36.771Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Tyranocif x Steelix",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "tyranocif-x-steelix",
+   "idx": 47,
+   "avant": {
+    "nom": "Tyranocif x Steelix",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Tyranocif",
+    "b": "Steelix",
+    "types": "Roche/Acier/Sol/Ténèbres",
+    "talents": "Sable Volant / Tension / Fermeté / Tête de Roc / Sans Limite",
+    "adn": "",
+    "desc": "Méga-Fusion Sable Volant x Force Sable dans la forme méga + type roche pour bénéficier du bonus de défense spécial lors de la tempête sable, octroyé aux pokémons de type roche.\n\nFusion semblable à celle de l'élu Gérard, mais cette fois-ci en version méga.\nà noter que la partie Steelix peut être remplacée par un Méga-Carchacrok Force Sable.",
+    "mega": "oui",
+    "megaNote": "Méga-Tyranocif x Méga-Steelix",
+    "expl": [],
+    "tags": "Strat, Stylax, Climat, Sable, Méga-fusion",
+    "real": "Fusion de l'élu Gérard ( il est MORT )",
+    "pour": "Gérard ( MORT )",
+    "par": "Marlou'ent",
+    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/208.248.png",
+    "id": "tyranocif-x-steelix"
+   }
   }
  ],
  "acces": {
@@ -35456,7 +35489,7 @@
   {
    "nom": "Tyranocif x Steelix",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Tyranocif",
    "b": "Steelix",
    "types": "Roche/Acier/Sol/Ténèbres",
