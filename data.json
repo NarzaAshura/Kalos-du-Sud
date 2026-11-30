@@ -29674,6 +29674,40 @@
     "img": "",
     "id": "trioxhydre-x-kravarech"
    }
+  },
+  {
+   "d": "2026-11-30T23:03:47.483Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Zoroark x Pijako",
+   "champs": [
+    "Famille d'idées",
+    "Tags"
+   ],
+   "msg": "Modification : Famille d'idées, Tags",
+   "coll": "propositions",
+   "ref": "zoroark-x-pijako",
+   "idx": 42,
+   "avant": {
+    "nom": "Zoroark x Pijako",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Zoroark",
+    "b": "Pijako",
+    "types": "Ténèbres/Vol/Normal/Spectre",
+    "talents": "Illusion / Regard Vif / Pieds confus / Cœur de Coq",
+    "adn": "",
+    "desc": "Fusion spécialisée dans l'infiltration : cumule l'illusion de Zoroark pour passer inaperçu, et la capacité Babil de Pijako pour créer des illusions auditives à destination de ses victimes.\n\nEn prime, la fusion se targue d'être Aéroporté, ce qui ajoute de l'utilité supplémentaire.\n\nIdéal pour un personnage doté de la compétence Infiltration.",
+    "mega": "oui",
+    "megaNote": "Méga-Zoroark et Méga-Pijako de pokémon insurgence",
+    "expl": [],
+    "tags": "Thématique, Spécialisée, Infiltration, Aéroporté",
+    "real": "",
+    "pour": "",
+    "par": "PijakoDeter",
+    "img": "",
+    "id": "zoroark-x-pijako"
+   }
   }
  ],
  "acces": {
@@ -35488,7 +35522,7 @@
   {
    "nom": "Zoroark x Pijako",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Zoroark",
    "b": "Pijako",
    "types": "Ténèbres/Vol/Normal/Spectre",
@@ -35498,7 +35532,7 @@
    "mega": "oui",
    "megaNote": "Méga-Zoroark et Méga-Pijako de pokémon insurgence",
    "expl": [],
-   "tags": "Thématique, Spécialisée, Infiltration, Aéroporté",
+   "tags": "Thématique, Spécialisée, Infiltration, Aéroporté, Méga-fusion",
    "real": "",
    "pour": "",
    "par": "PijakoDeter",
