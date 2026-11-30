@@ -29037,6 +29037,45 @@
    "ref": "ekaiser-x-ectoplasma",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-30T21:12:42.000Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Brouhabam x Magirêve",
+   "champs": [
+    "Explications",
+    "Tags"
+   ],
+   "msg": "Modification : Explications, Tags",
+   "coll": "propositions",
+   "ref": "brouhabam-x-magireve",
+   "idx": 77,
+   "avant": {
+    "nom": "Brouhabam x Magirêve",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Brouhabam",
+    "b": "Magirêve",
+    "types": "Normal/Spectre",
+    "talents": "Anti-bruit / Querelleur / Lévitation",
+    "adn": "",
+    "desc": "Fusion thématique \"CRI MAUDIT\"\nBasée sur la tactique du \"Perish Trap\" : Utiliser Requiem + piéger le pokémon adverse.\n\nBrouhabam peut pousser des hurlements qui s'entendent jusqu'à 10 kilomètres à la ronde... \nTandis que le cri de magirêve, semblable à une incantation, engendre de TERRIFIANTES HALLUCINATIONS ( ainsi que des maux de têtes ).\n\nOn combine les deux pour avoir un Requiem maudit qui s'entend à des kilomètres à la ronde.",
+    "mega": "non",
+    "megaNote": "",
+    "expl": [
+     "Brouhabam :\n\"Son hurlement s'entend à 10 km à la ronde. Les orifices sur tout son corps émettent plusieurs sortes de bruits.\"\n\"Brouhabam peut déclencher des tremblements de terre grâce aux vibrations de son hurlement.\"",
+     "Magirêve :\n\"Il susurre des malédictions pour tourmenter ses ennemis et leur infliger de terribles migraines ou des hallucinations terrifiantes.\"\n\"Ce Pokémon tourmente ses ennemis avec son cri semblable à une incantation. Il apparaît toujours là où l'on s'y attend le moins.\"",
+     "à noter toutefois que cette fusion est une variante purement thématique de la tactique du Perish Trap :",
+     "La Méga-fusion Blizzaroi x Ectoplasma a un potentiel bien meilleur en stratégie."
+    ],
+    "tags": "Spécialisée, Thématique",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "brouhabam-x-magireve"
+   }
   }
  ],
  "acces": {
@@ -35677,9 +35716,10 @@
     "Brouhabam :\n\"Son hurlement s'entend à 10 km à la ronde. Les orifices sur tout son corps émettent plusieurs sortes de bruits.\"\n\"Brouhabam peut déclencher des tremblements de terre grâce aux vibrations de son hurlement.\"",
     "Magirêve :\n\"Il susurre des malédictions pour tourmenter ses ennemis et leur infliger de terribles migraines ou des hallucinations terrifiantes.\"\n\"Ce Pokémon tourmente ses ennemis avec son cri semblable à une incantation. Il apparaît toujours là où l'on s'y attend le moins.\"",
     "à noter toutefois que cette fusion est une variante purement thématique de la tactique du Perish Trap :",
-    "La Méga-fusion Blizzaroi x Ectoplasma a un potentiel bien meilleur en stratégie."
+    "La Méga-fusion Blizzaroi x Ectoplasma a un potentiel bien meilleur en stratégie.",
+    "Je soupçonne que le procédé de Pilule talent pourrait permettre au Magibam de tronquer son talent unique Lévitation en talent \"Garde Magik\", lui octroyant la possibilité de balancer des malédictions sans perdre de point de vie, à l'instar de Joker. Mais rien n'est moins sûr."
    ],
-   "tags": "Spécialisée, Thématique",
+   "tags": "Spécialisée, Thématique, Expérimentale, Abomination",
    "real": "",
    "pour": "",
    "par": "Marlou'ent",
