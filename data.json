@@ -29767,6 +29767,30 @@
    "ref": "mysdibule-x-momartik",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-11-30T23:36:20.801Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Amphinobi x Limaspeed",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "amphinobi-x-limaspeed",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -36508,6 +36532,30 @@
    "par": "Marlou'ent",
    "img": "portraits/mysdibule-momartik-mx3wbwb4.webp",
    "id": "mysdibule-x-momartik"
+  },
+  {
+   "nom": "Amphinobi x Limaspeed",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Amphinobi",
+   "b": "Limaspeed",
+   "types": "Eau/Ténèbres/Insecte",
+   "talents": "Torrent / Protéen / Délestage / Glu / Hydratation",
+   "adn": "",
+   "desc": "Fusion thématique NINJA",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Fusion dont le potentiel stratégique dépend fortement de ses ADN mystère.",
+    "Fusion non recommandée : Limaspeed n'apporte pas suffisamment de valeur ajoutée à Amphinobi pour que la fusion s'en retrouve justifiée.",
+    "Le combo Protéen + Délestage x dégommage boule fumée ( façon disparition ninja ) est plutôt drôle nonobstant."
+   ],
+   "tags": "Thématique, Expérimentale, troll, Spécialisée, Infiltration",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "portraits/accelgor-x-greninja-mx3wpp4y.webp",
+   "id": "amphinobi-x-limaspeed"
   }
  ]
 }
