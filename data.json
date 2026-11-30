@@ -28518,8 +28518,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "carchracrok-x-noacier",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-29T15:49:32.455Z",
@@ -28943,6 +28942,29 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "dolman-x-ceriflor",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-30T16:25:32.800Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Gamblast x Guérilande",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "gamblast-x-guerilande",
    "idx": null,
    "avant": null
   }
@@ -35520,6 +35542,29 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "dolman-x-ceriflor"
+  },
+  {
+   "nom": "Gamblast x Guérilande",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Gamblast",
+   "b": "Guérilande",
+   "types": "Eau/Fée",
+   "talents": "Méga Blaster / Prio-Guérison / Flora-Voile / Médic Nature",
+   "adn": "",
+   "desc": "",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Le talent Méga Blaster de Gamblast augmente l'efficacité de la capacité \"Vibra-soin\" de 50% ;\nPrio-Guérison permet ensuite de rendre le soin prioritaire.",
+    "Simple, efficace."
+   ],
+   "tags": "Strat, Spécialisée, Soin",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "gamblast-x-guerilande"
   }
  ]
 }
