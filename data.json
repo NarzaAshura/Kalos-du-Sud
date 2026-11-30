@@ -29741,6 +29741,32 @@
     "img": "",
     "id": "blindepique-x-galeking"
    }
+  },
+  {
+   "d": "2026-11-30T23:28:47.328Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Mysdibule x Momartik",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Précision sur la méga-évolution",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "mysdibule-x-momartik",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -36457,6 +36483,31 @@
    "par": "",
    "img": "portraits/clipart1954727-mx3tue7t.webp",
    "id": "mega-fusions"
+  },
+  {
+   "nom": "Mysdibule x Momartik",
+   "kind": "",
+   "base": "Méga-Fusions",
+   "a": "Mysdibule",
+   "b": "Momartik",
+   "types": "Acier/Fée/Glace/Spectre",
+   "talents": "Sans Limite / Hyper cutter / Intimidation / Corps Maudit /",
+   "adn": "",
+   "desc": "Méga-fusion entièrement thématique, basée sur deux yôkais féminins.\n\nLe yôkai Futakuchi-onna pour Mysdibule, et le yôkai Yuki-onna pour Momartik.",
+   "mega": "oui",
+   "megaNote": "Méga-Mysdibule x Méga-Momartik",
+   "expl": [
+    "Fusion avec un potentiel stratégique malheureusement médiocre ; Momartik et Mysdibule ne synergisent pas très bien ensemble.",
+    "Uniquement pour le style. La fusion est probablement une Yandere.",
+    "L'évolution en momartik dépend du genre de la fusion, ce qui fait que l'on peut se retrouver accidentellement avec une fusion Mysdibule Oniglali à la place. ( Fusion qui serait bien bien plus puissante ceci-dit )",
+    "Fusion pas recommandée."
+   ],
+   "tags": "Thématique, Stylax",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "portraits/mysdibule-momartik-mx3wbwb4.webp",
+   "id": "mysdibule-x-momartik"
   }
  ]
 }
