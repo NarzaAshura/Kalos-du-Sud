@@ -28565,8 +28565,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "drattak-x-metalosse",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-29T17:48:31.921Z",
@@ -28988,6 +28987,30 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "motisma-x-porygon-z",
+   "idx": null,
+   "avant": null
+  },
+  {
+   "d": "2026-11-30T20:42:02.360Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Brouhabam x Magirêve",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "brouhabam-x-magireve",
    "idx": null,
    "avant": null
   }
@@ -35613,6 +35636,31 @@
    "par": "Bizzaroident",
    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/275.358.png",
    "id": "motisma-x-porygon-z"
+  },
+  {
+   "nom": "Brouhabam x Magirêve",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Brouhabam",
+   "b": "Magirêve",
+   "types": "Normal/Spectre",
+   "talents": "Anti-bruit / Querelleur / Lévitation",
+   "adn": "",
+   "desc": "Fusion thématique \"CRI MAUDIT\"\nBasée sur la tactique du \"Perish Trap\" : Utiliser Requiem + piéger le pokémon adverse.\n\nBrouhabam peut pousser des hurlements qui s'entendent jusqu'à 10 kilomètres à la ronde... \nTandis que le cri de magirêve, semblable à une incantation, engendre de TERRIFIANTES HALLUCINATIONS ( ainsi que des maux de têtes ).\n\nOn combine les deux pour avoir un Requiem maudit qui s'entend à des kilomètres à la ronde.",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Brouhabam :\n\"Son hurlement s'entend à 10 km à la ronde. Les orifices sur tout son corps émettent plusieurs sortes de bruits.\"\n\"Brouhabam peut déclencher des tremblements de terre grâce aux vibrations de son hurlement.\"",
+    "Magirêve :\n\"Il susurre des malédictions pour tourmenter ses ennemis et leur infliger de terribles migraines ou des hallucinations terrifiantes.\"\n\"Ce Pokémon tourmente ses ennemis avec son cri semblable à une incantation. Il apparaît toujours là où l'on s'y attend le moins.\"",
+    "à noter toutefois que cette fusion est une variante purement thématique de la tactique du Perish Trap :",
+    "La Méga-fusion Blizzaroi x Ectoplasma a un potentiel bien meilleur en stratégie."
+   ],
+   "tags": "Spécialisée, Thématique",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "brouhabam-x-magireve"
   }
  ]
 }
