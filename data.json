@@ -29185,6 +29185,46 @@
     "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/293.336.png",
     "id": "drattak-x-metalosse"
    }
+  },
+  {
+   "d": "2026-11-30T22:34:27.992Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Gurren Lagann ( Minotaupe x Golemastoc [PUTAIN] )",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "gurren-lagann-minotaupe-x-golemastoc-put",
+   "idx": 66,
+   "avant": {
+    "nom": "Gurren Lagann ( Minotaupe x Golemastoc [PUTAIN] )",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Minotaupe",
+    "b": "Golemastoc",
+    "types": "Sol/Acier/Spectre",
+    "talents": "Poing-de-Fer / Annule Garde / Maladresse / Force-Sable / Voile-Sable / Brise-Moule",
+    "adn": "",
+    "desc": "",
+    "mega": "oui",
+    "megaNote": "Méga-Minotaupe x Méga-Golemastoc",
+    "expl": [
+     "Combo Annule-Garde ( via Golemastoc ) x Attaque qui TUE en un coup ( Empal'Korne / Fissure via Minotaupe )",
+     "Peut méga-évoluer, combine deux talents qui permettent d'outrepasser les capacités de protection comme Abri. ( Poing invisible x Perceuse x annule garde x Empal'Korne ??? )",
+     "La méga-évolution peut transformer ses POINGS PERCEUSES en MISSILES.",
+     "Fusion MECHA thématique Gurren Lagann giga perceuse [PUTAIN]",
+     "Peut voler grâce à Golemastoc",
+     "PUTAIN"
+    ],
+    "tags": "Strat, Aéroporté, Stylax, Thématique, troll, Monture, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "gurren-lagann-minotaupe-x-golemastoc-put"
+   }
   }
  ],
  "acces": {
@@ -35547,7 +35587,7 @@
   {
    "nom": "Gurren Lagann ( Minotaupe x Golemastoc [PUTAIN] )",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Minotaupe",
    "b": "Golemastoc",
    "types": "Sol/Acier/Spectre",
