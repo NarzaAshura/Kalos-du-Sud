@@ -29443,6 +29443,39 @@
     "img": "",
     "id": "nemelios-x-dracaufeu"
    }
+  },
+  {
+   "d": "2026-11-30T22:52:43.149Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Blindépique x Glaivodo",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "blindepique-x-glaivodo",
+   "idx": 52,
+   "avant": {
+    "nom": "Blindépique x Glaivodo",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Blindépique",
+    "b": "Glaivodo",
+    "types": "Plante/Combat/Dragon/Glace",
+    "talents": "Engrais / Pare-balles / Corps Gel / Thermodynamique",
+    "adn": "",
+    "desc": "Méga-Fusion thématique roi Arthur / Excalibur\n\nMéga-Blindépique a une couronne et une cape de monarque.\nGlaivodo s'appelle \"Baxcalibur\" en Galarien ( Excalibur, toussa toussa )\n\nVoilà, c'est tout.\n\nType combat/glace excellentissime offensivement parlant.",
+    "mega": "oui",
+    "megaNote": "Méga-Blindépique x Méga-Glaivodo",
+    "expl": [],
+    "tags": "Thématique, Méga-fusion, Expérimentale, Stylax",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "blindepique-x-glaivodo"
+   }
   }
  ],
  "acces": {
@@ -35461,7 +35494,7 @@
   {
    "nom": "Blindépique x Glaivodo",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Blindépique",
    "b": "Glaivodo",
    "types": "Plante/Combat/Dragon/Glace",
