@@ -29368,6 +29368,48 @@
     "img": "",
     "id": "limonde-x-ohmassacre"
    }
+  },
+  {
+   "d": "2026-11-30T22:48:58.631Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Golemastoc x Spiritomb",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "golemastoc-x-spiritomb",
+   "idx": 58,
+   "avant": {
+    "nom": "Golemastoc x Spiritomb",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Golemastoc",
+    "b": "Spiritomb",
+    "types": "Sol/Spectre/Ténèbres",
+    "talents": "Poing-de-Fer / Annule Garde / Maladresse / Infiltration / Pression",
+    "adn": "",
+    "desc": "",
+    "mega": "oui",
+    "megaNote": "Méga-Golemastoc x Méga-Spiritomb ( via pokémon insurgence )",
+    "expl": [
+     "Fusion thématique énergie scellée.",
+     "Golemastoc = énergie scellée à l'intérieur d'un golem.\nSpiritomb = âmes scellées à l'intérieur d'une clé de voûte.",
+     "Fusion des deux = On scelle le Spiritomb non pas à l'intérieur d'une clé de voûte, mais à l'intérieur d'un Golemastoc.",
+     "Méga-Golemastoc = Libération de l'énergie scellée.",
+     "Méga-Golemastoc x Méga-Spiritomb = Libération de l'énergie et des âmes scellées.",
+     "Golemastoc étant apte à voler à la manière d'une fusée, on peut envisager que la fusion en sera elle aussi capable, à moins que la partie clé de voûte du Spiritomb ne la cloue au sol : à voir.",
+     "D'un point de vue stratégie : Talent Poing-de-Fer sur la forme de base, auquel s'ajoutent Poing invisible et Griffe dure lors de la méga-évolution.",
+     "Des poings spectraux qui tapent FORTS, et qui outre-passent toute forme de protection ( abri, etc )"
+    ],
+    "tags": "Strat, Thématique, Aéroporté, Méga-fusion, Stylax, troll",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "golemastoc-x-spiritomb"
+   }
   }
  ],
  "acces": {
@@ -35531,7 +35573,7 @@
   {
    "nom": "Golemastoc x Spiritomb",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Golemastoc",
    "b": "Spiritomb",
    "types": "Sol/Spectre/Ténèbres",
