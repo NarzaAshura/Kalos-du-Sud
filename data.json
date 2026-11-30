@@ -29331,6 +29331,43 @@
     "img": "",
     "id": "cizayox-x-scarhino"
    }
+  },
+  {
+   "d": "2026-11-30T22:47:12.436Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Limonde x Ohmassacre",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "limonde-x-ohmassacre",
+   "idx": 59,
+   "avant": {
+    "nom": "Limonde x Ohmassacre",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Limonde",
+    "b": "Ohmassacre",
+    "types": "Sol/Électrik",
+    "talents": "Lévitation / Statik / échauffement / Voile-Sable",
+    "adn": "",
+    "desc": "",
+    "mega": "oui",
+    "megaNote": "Méga-Limonde via pokémon insurgence x Méga-Ohmassacre",
+    "expl": [
+     "Méga-Fusion aéroportée.",
+     "Peut apprendre la capacité camouflage, qui lui permet de se fondre dans le décor : propice à de l'infiltration.",
+     "D'un point de vue stratégie : Méga-Limonde ( pokémon insurgence ) octroie un talent coloforce spécial, tandis qu'Ohmassacre apporte lévitation + pseudo boost-chimère, plutôt solide."
+    ],
+    "tags": "Strat, Méga-fusion, Aéroporté, troll, Spécialisée, Infiltration",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "limonde-x-ohmassacre"
+   }
   }
  ],
  "acces": {
@@ -35523,7 +35560,7 @@
   {
    "nom": "Limonde x Ohmassacre",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Limonde",
    "b": "Ohmassacre",
    "types": "Sol/Électrik",
