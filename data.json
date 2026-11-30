@@ -29476,6 +29476,39 @@
     "img": "",
     "id": "blindepique-x-glaivodo"
    }
+  },
+  {
+   "d": "2026-11-30T22:54:15.089Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Dardargnan x Brutapode",
+   "champs": [
+    "Famille d'idées"
+   ],
+   "msg": "Modification : Famille d'idées",
+   "coll": "propositions",
+   "ref": "dardargnan-x-brutapode",
+   "idx": 50,
+   "avant": {
+    "nom": "Dardargnan x Brutapode",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Dardargnan",
+    "b": "Brutapode",
+    "types": "Insecte/Poison",
+    "talents": "Essaim / Sniper / Turbo / Point Poison",
+    "adn": "",
+    "desc": "Méga-Fusion expérimentale, reposant sur la possibilité théorique que Méga-Brutapode puisse posséder le talent \"Cruauté\", qui permettrait alors l'élaboration d'une très grande synergie avec Dardargnan.\n\nMéga-Brutapode : \"Son poison virulent émet une faible lueur. Celui-ci a influencé son comportement et l'a rendu encore plus agressif.\"\n\nSa description pokédex rend le talent \"cruauté\" tout indiqué pour ce pokémon qui semble enivré par le poison.\nCruauté : \"Lorsque le Pokémon attaque un adversaire empoisonné, le coup est forcément critique.\"\n\n-----------------\nTalent Sniper sur la forme de base, auquel viendraient s'ajouter les talents Cruauté et Adaptabilité lors de la méga-évolution.\n\nSniper augmente les dégâts des coup-critiques, tandis que Cruauté assure les coup-critiques sur les cibles empoisonnées... Adaptabilité vient couronner le tout, en augmentant les dégâts des attaques poisons et insectes.",
+    "mega": "oui",
+    "megaNote": "Méga-Dardargnan x Méga-Brutapode",
+    "expl": [],
+    "tags": "Strat, Stylax, Expérimentale, Méga-fusion",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "dardargnan-x-brutapode"
+   }
   }
  ],
  "acces": {
@@ -35450,7 +35483,7 @@
   {
    "nom": "Dardargnan x Brutapode",
    "kind": "",
-   "base": "Autres possibilités",
+   "base": "Méga-Fusions",
    "a": "Dardargnan",
    "b": "Brutapode",
    "types": "Insecte/Poison",
