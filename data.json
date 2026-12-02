@@ -9281,7 +9281,10 @@
    "id": "daniel-racaille",
    "famille": "Racaille",
    "recherche": "Daniel Racaille",
-   "images": []
+   "images": [],
+   "etat": [
+    "{410} Arrêté"
+   ]
   },
   {
    "id": "janna",
@@ -30707,6 +30710,19 @@
    "msg": "Demande de Narza : même traitement que les autres Adorateurs. Le portrait sans masque, déjà dans les images de la fiche, devient le portrait principal ; le portrait casqué passe en « tenue de secte » et reste celui de la page Sectes. Pas d'épisode de démasquage : le portrait sans masque était déjà visible de tous dans la fiche.",
    "coll": "persos",
    "ref": "tristan-darcenne",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T14:07:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Daniel",
+   "champs": [
+    "État dans le récit"
+   ],
+   "msg": "Accord de Narza : état « Arrêté », d'après le spin-off de Sam Deter (ép. 24) — battu à Ajaxcité, il concède et Sam le remet aux autorités. Le spin-off ne dit pas s'il reste détenu (« à mon avis il sort dans une heure », pense Sam).",
+   "coll": "persos",
+   "ref": "daniel-racaille",
    "idx": null
   }
  ],
