@@ -10287,7 +10287,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-conducteur.webp",
+   "img": "pp-frere-conducteur-2.webp",
    "extras": "",
    "relations": [
     "Jean-Marie | oncle (ép. 186 : « C'est le neveu du Champion Jean-Marie »)"
@@ -10305,7 +10305,9 @@
    ],
    "etat": [
     "{440} Grièvement blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-conducteur.webp",
+   "demasque": "441"
   },
   {
    "nom": "Sœur Vouivre",
@@ -10420,7 +10422,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-soeur-gardienne.webp",
+   "img": "pp-soeur-gardienne-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10433,7 +10435,9 @@
    "images": [],
    "etat": [
     "{440} Blessée, capturée"
-   ]
+   ],
+   "imgSecte": "pp-soeur-gardienne.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Nasse",
@@ -10702,14 +10706,16 @@
    "nom": "Sœur Pie",
    "sous": "Adoratrice des Ténèbres",
    "cat": "Ennemis",
-   "bio": [],
+   "bio": [
+    "{440} Nuit du 3 juillet : après le combat du domaine de Célestin, le bilan compte « Deux ennemis capturés après reddition » : « deux petites silhouettes assises sous la surveillance de Msé, privées de leurs sac et pokéball ». Elle est l'une d'elles, avec Frère Junior. {{indication de Narza, 2 déc. : le récit ne la nomme pas}}"
+   ],
    "equipe": [],
    "lieu": "",
    "img": "pp-soeur-pie-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
-    "{441} Adorateurs des ténèbres | Sœur"
+    "{440} Adorateurs des ténèbres | Sœur"
    ],
    "classe": "Cultiste",
    "famille": "",
@@ -10717,7 +10723,7 @@
    "images": [],
    "demasque": "441",
    "etat": [
-    "{441} Prisonnière"
+    "{440} Capturée après reddition"
    ],
    "imgSecte": "pp-soeur-pie.webp"
   },
@@ -10745,6 +10751,66 @@
    "images": [],
    "etat": [
     "{440} Capturé"
+   ]
+  },
+  {
+   "id": "agente-de-sinnoh",
+   "nom": "Agente de Sinnoh",
+   "sous": "Agente sinnohienne, sous couverture de géologue",
+   "cat": "Ennemis",
+   "bio": [
+    "{336} Arrivée à Arescité avec un collègue : « ce matin, deux Sinnohiens sont arrivé à Arescité. » Blitz projette leurs visages — « Leur couverture : des géologues venus étudier les particularité de Puyvic ; tamponné par ce très cher Erol. »",
+    "{336} Blitz les attendait sur un RTKS pour Clair-Montfavre : « Et ils m'ont surpris en allant sur Montcornèbre, et cap plein Nord - vers notre position actuelle. » Ils ont rejoint l'homme que Yumi a combattu chez les Enfants de la Lumière. Les soldats du KRIEG leur imputent « l'attentat de l'acierie » ; Blitz tempère : « pour l'intérêt commun, ils ont bien plus de valeur vivant et en pleine santé ».",
+    "{336} La nuit, l'assaut du KRIEG surprend le trio autour d'un feu de camp. Sous les rafales, « la femme, nimbée d'une aura bleu et noire, bougeant a une vitesse impossible, attrape au vol les tirs lui étant destinés ». Elle envoie son Tyranocif — « Vperyod, Tiranitar. » —, un colosse : « Grand, épais, de nombreuses marques témoins des innombrables batailles du titan. »",
+    "{336} Pris au piège par Célestin et Yumi (Popol, Anjo), face à Blitz, Pommier et Welt, les deux agents entendent Blitz — « Vous êtes en infériorité numérique, balistique et tactique. Je vous suggère de vous rendre. » — et cèdent : « On se rend ». Le récit note : « La femme a une belle voix, dans laquelle vous entendez les notes légères, presque indiscernable de son accent Sinnohien. » Pokémon rappelés, « Ceintures à Pokéball et sacs remis aux agents du KRIEG. » ; « Les adversaires ont les yeux bandés ».",
+    "{348} Le récit nomme les deux agents à propos de « l'histoire des sacs explosifs » : « Conséquences des ingérences des agents Sinnohiens Black et Marin ». À l'ép. 336, un jet raté est attribué à l'un d'eux : « Test de Naturalisme d'Agent Marin pour voir ce qui lui fait face : Roll 1 - Échec Critique ». {{qui est Black, qui est Marin : à confirmer — la réplique qui suit le jet de « Agent Marin » porte la vignette de l'homme}}"
+   ],
+   "equipe": [
+    {
+     "raw": "{336} Tyranocif"
+    }
+   ],
+   "lieu": "",
+   "img": "pp-agente-de-sinnoh.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [],
+   "classe": "",
+   "famille": "",
+   "recherche": "Agente de Sinnoh géologue Sinnoh sinnohien Black Marin Tyranocif",
+   "images": [],
+   "etat": [
+    "{336} Capturée"
+   ]
+  },
+  {
+   "id": "agent-de-sinnoh",
+   "nom": "Agent de Sinnoh",
+   "sous": "Agent sinnohien, sous couverture de géologue",
+   "cat": "Ennemis",
+   "bio": [
+    "{336} Arrivé à Arescité avec une collègue : « ce matin, deux Sinnohiens sont arrivé à Arescité. » Blitz projette leurs visages — « Leur couverture : des géologues venus étudier les particularité de Puyvic ; tamponné par ce très cher Erol. »",
+    "{336} Blitz les attendait sur un RTKS pour Clair-Montfavre : « Et ils m'ont surpris en allant sur Montcornèbre, et cap plein Nord - vers notre position actuelle. » Ils ont rejoint l'homme que Yumi a combattu chez les Enfants de la Lumière. Les soldats du KRIEG leur imputent « l'attentat de l'acierie » ; Blitz tempère : « pour l'intérêt commun, ils ont bien plus de valeur vivant et en pleine santé ».",
+    "{336} La nuit, l'assaut du KRIEG surprend le trio autour d'un feu de camp. Il envoie son Torterra — « Tvoy vykhod, Torterra. » —, « deux fois plus large » que le Tyranocif de sa collègue.",
+    "{336} Pris au piège par Célestin et Yumi (Popol, Anjo), face à Blitz, Pommier et Welt, les deux agents entendent Blitz — « Vous êtes en infériorité numérique, balistique et tactique. Je vous suggère de vous rendre. » — et cèdent : « On se rend ». Le récit note : « La femme a une belle voix, dans laquelle vous entendez les notes légères, presque indiscernable de son accent Sinnohien. » Pokémon rappelés, « Ceintures à Pokéball et sacs remis aux agents du KRIEG. » ; « Les adversaires ont les yeux bandés ».",
+    "{348} Le récit nomme les deux agents à propos de « l'histoire des sacs explosifs » : « Conséquences des ingérences des agents Sinnohiens Black et Marin ». À l'ép. 336, un jet raté est attribué à l'un d'eux : « Test de Naturalisme d'Agent Marin pour voir ce qui lui fait face : Roll 1 - Échec Critique ». {{qui est Black, qui est Marin : à confirmer — la réplique qui suit le jet de « Agent Marin » porte la vignette de l'homme}}"
+   ],
+   "equipe": [
+    {
+     "raw": "{336} Torterra"
+    }
+   ],
+   "lieu": "",
+   "img": "pp-agent-de-sinnoh.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [],
+   "classe": "",
+   "famille": "",
+   "recherche": "Agent de Sinnoh géologue Sinnoh sinnohien Black Marin Torterra",
+   "images": [],
+   "etat": [
+    "{336} Capturé"
    ]
   }
  ],
@@ -30481,6 +30547,91 @@
    "msg": "Demande de Narza : le portrait à capuche, déjà dans les images de la fiche, devient le portrait de la page Sectes. Le portrait principal ne change pas.",
    "coll": "groupe",
    "ref": "soeur-nuit",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:15:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Pie",
+   "champs": [
+    "État dans le récit",
+    "Biographie",
+    "Appartenances"
+   ],
+   "msg": "Précision de Narza : comme Frère Junior, elle est l'un des « Deux ennemis capturés après reddition » du bilan de l'ép. 440 (le récit ne la nomme pas). État « Capturée après reddition » à la place de « Prisonnière », ligne de biographie avec les deux citations du bilan, repère ramené à l'ép. 440.",
+   "coll": "persos",
+   "ref": "soeur-pie",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:18:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Gardienne",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait civil fourni par Narza : démasquée après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Démasquage noté 441 (à confirmer).",
+   "coll": "persos",
+   "ref": "soeur-gardienne",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:18:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Conducteur",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Demande de Narza : le portrait civil, déjà dans les images de la fiche (« Sans la capuche »), devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Démasquage noté 441 (à confirmer). Les images de la fiche ne changent pas.",
+   "coll": "persos",
+   "ref": "frere-conducteur",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:40:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Agente de Sinnoh",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Portrait",
+    "Biographie",
+    "Équipe Pokémon",
+    "État dans le récit",
+    "Mots-clés de recherche"
+   ],
+   "msg": "Nouvelle fiche, à la demande de Narza (portrait fourni) : l'un des deux agents de Sinnoh déguisés en géologues, capturés par le KRIEG à l'ép. 336. Tout vient du récit (ép. 336 et 348), citations vérifiées ; le Pokémon est attribué d'après la vignette de la réplique (901 la femme, 902 l'homme). Le récit donne deux noms, « Black et Marin », sans dire clairement qui est qui : la fiche garde un titre neutre en attendant confirmation.",
+   "coll": "persos",
+   "ref": "agente-de-sinnoh",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:40:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Agent de Sinnoh",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Portrait",
+    "Biographie",
+    "Équipe Pokémon",
+    "État dans le récit",
+    "Mots-clés de recherche"
+   ],
+   "msg": "Nouvelle fiche, à la demande de Narza (portrait fourni) : l'un des deux agents de Sinnoh déguisés en géologues, capturés par le KRIEG à l'ép. 336. Tout vient du récit (ép. 336 et 348), citations vérifiées ; le Pokémon est attribué d'après la vignette de la réplique (901 la femme, 902 l'homme). Le récit donne deux noms, « Black et Marin », sans dire clairement qui est qui : la fiche garde un titre neutre en attendant confirmation.",
+   "coll": "persos",
+   "ref": "agent-de-sinnoh",
    "idx": null
   }
  ],
