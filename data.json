@@ -9867,7 +9867,7 @@
    ],
    "equipe": [],
    "lieu": "corresone",
-   "img": "pp-frere-maskass.webp",
+   "img": "pp-frere-maskass-visage.webp",
    "extras": "",
    "relations": [
     "Tristan Darcenne (Frère Dark Morholt) | l'Évêque qu'il accompagne en patrouille"
@@ -9882,7 +9882,9 @@
    "images": [],
    "etat": [
     "{440} Blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-maskass.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Angelo",
@@ -10221,7 +10223,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-pierrot.webp",
+   "img": "pp-frere-pierrot-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10234,7 +10236,9 @@
    "images": [],
    "etat": [
     "{440} Blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-pierrot.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Conducteur",
@@ -10283,7 +10287,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-soeur-vouivre.webp",
+   "img": "pp-soeur-vouivre-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10296,7 +10300,9 @@
    "images": [],
    "etat": [
     "{440} Grièvement blessée, capturée"
-   ]
+   ],
+   "imgSecte": "pp-soeur-vouivre.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Jack",
@@ -10307,7 +10313,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-jack.webp",
+   "img": "pp-frere-jack-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10320,7 +10326,9 @@
    "images": [],
    "etat": [
     "{440} Grièvement blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-jack.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Pump",
@@ -10331,7 +10339,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-pump.webp",
+   "img": "pp-frere-pump-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10344,7 +10352,9 @@
    "images": [],
    "etat": [
     "{440} Grièvement blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-pump.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Dump",
@@ -10355,7 +10365,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-dump.webp",
+   "img": "pp-frere-dump-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10368,7 +10378,9 @@
    "images": [],
    "etat": [
     "{440} Grièvement blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-dump.webp",
+   "demasque": "441"
   },
   {
    "nom": "Sœur Gardienne",
@@ -10403,7 +10415,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-nasse.webp",
+   "img": "pp-frere-nasse-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10416,7 +10428,9 @@
    "images": [],
    "etat": [
     "{440} Blessé, capturé"
-   ]
+   ],
+   "imgSecte": "pp-frere-nasse.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Menu",
@@ -10451,7 +10465,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-bihainebi.webp",
+   "img": "pp-frere-bihainebi-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10464,7 +10478,9 @@
    "images": [],
    "etat": [
     "{440} Mort"
-   ]
+   ],
+   "imgSecte": "pp-frere-bihainebi.webp",
+   "demasque": "441"
   },
   {
    "nom": "Sœur Ours",
@@ -10479,7 +10495,7 @@
     }
    ],
    "lieu": "",
-   "img": "pp-soeur-ours.webp",
+   "img": "pp-soeur-ours-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10493,7 +10509,9 @@
    "etat": [
     "{440} Mourante",
     "{441} Morte {{indication de Narza, 29 nov. : morte après le vote qui clôt l'ép. 440 ; numéro d'épisode à confirmer}}"
-   ]
+   ],
+   "imgSecte": "pp-soeur-ours.webp",
+   "demasque": "441"
   },
   {
    "nom": "Frère Dictateur",
@@ -10529,7 +10547,7 @@
    ],
    "equipe": [],
    "lieu": "",
-   "img": "pp-frere-junior.webp",
+   "img": "pp-frere-junior-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10542,7 +10560,125 @@
    "images": [],
    "etat": [
     "{440} Capturé après reddition"
+   ],
+   "imgSecte": "pp-frere-junior.webp",
+   "demasque": "441"
+  },
+  {
+   "id": "frere-boule",
+   "nom": "Frère Boule",
+   "sous": "Adorateur des Ténèbres",
+   "cat": "Ennemis",
+   "bio": [
+    "{441} Battu hors champ. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
+   ],
+   "equipe": [],
+   "lieu": "",
+   "img": "pp-frere-boule-visage.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [
+    "{441} Adorateurs des ténèbres | Frère"
+   ],
+   "classe": "Cultiste",
+   "famille": "",
+   "recherche": "Frère Boule",
+   "images": [],
+   "demasque": "441"
+  },
+  {
+   "id": "frere-passe",
+   "nom": "Frère Passe",
+   "sous": "Adorateur des Ténèbres",
+   "cat": "Ennemis",
+   "bio": [
+    "{441} Battu hors champ, puis fait prisonnier. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
+   ],
+   "equipe": [],
+   "lieu": "",
+   "img": "pp-frere-passe-visage.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [
+    "{441} Adorateurs des ténèbres | Frère"
+   ],
+   "classe": "Cultiste",
+   "famille": "",
+   "recherche": "Frère Passe",
+   "images": [],
+   "demasque": "441",
+   "etat": [
+    "{441} Prisonnier"
    ]
+  },
+  {
+   "id": "frere-tigre",
+   "nom": "Frère Tigre",
+   "sous": "Adorateur des Ténèbres",
+   "cat": "Ennemis",
+   "bio": [
+    "{441} Battu hors champ, puis fait prisonnier. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
+   ],
+   "equipe": [],
+   "lieu": "",
+   "img": "pp-frere-tigre-visage.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [
+    "{441} Adorateurs des ténèbres | Frère"
+   ],
+   "classe": "Cultiste",
+   "famille": "",
+   "recherche": "Frère Tigre",
+   "images": [],
+   "demasque": "441",
+   "etat": [
+    "{441} Prisonnier"
+   ]
+  },
+  {
+   "id": "soeur-dame-blanche",
+   "nom": "Sœur Dame Blanche",
+   "sous": "Adoratrice des Ténèbres",
+   "cat": "Ennemis",
+   "bio": [],
+   "equipe": [],
+   "lieu": "",
+   "img": "pp-soeur-dame-blanche-visage.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [
+    "{441} Adorateurs des ténèbres | Sœur"
+   ],
+   "classe": "Cultiste",
+   "famille": "",
+   "recherche": "Soeur Dame Blanche",
+   "images": [],
+   "demasque": "441"
+  },
+  {
+   "id": "soeur-pie",
+   "nom": "Sœur Pie",
+   "sous": "Adoratrice des Ténèbres",
+   "cat": "Ennemis",
+   "bio": [],
+   "equipe": [],
+   "lieu": "",
+   "img": "pp-soeur-pie-visage.webp",
+   "extras": "",
+   "relations": [],
+   "appart": [
+    "{441} Adorateurs des ténèbres | Sœur"
+   ],
+   "classe": "Cultiste",
+   "famille": "",
+   "recherche": "Soeur Pie",
+   "images": [],
+   "demasque": "441",
+   "etat": [
+    "{441} Prisonnière"
+   ],
+   "imgSecte": "pp-soeur-pie.webp"
   }
  ],
  "lieux": [
@@ -29802,6 +29938,270 @@
      "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Dans la bibliothèque, elle flaire un passage secret derrière un mur nu. Croyant envoyer Cailloux, elle libère Kaboum, son Pierroteknik, qui explose : le mur tombe, la bibliothèque prend feu, et les deux femmes s'engouffrent dans les sous-sols. Dans une grande salle, un colosse endetté, Balt, poursuivi par trois dresseurs, leur demande de l'aide. Le récit s'arrête là : « À suivre... »"
     ]
    }
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Dump",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-dump",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Jack",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-jack",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Junior",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-junior",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Maskass",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-maskass",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Nasse",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-nasse",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Ours",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "soeur-ours",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Pierrot",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-pierrot",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Pump",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "frere-pump",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:25:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Vouivre",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré. La biographie n'est pas touchée : le passage n'est pas encore dans les tomes.",
+   "coll": "persos",
+   "ref": "soeur-vouivre",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:31:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Bihainebi",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Portrait fourni par Narza : démasqué après la défaite de l'ép. 440. Le visage devient le portrait principal ; l'ancien portrait passe en « tenue de secte » et reste celui de la page Sectes. Avant le démasquage (noté 441, numéro d'épisode à confirmer), seul le portrait en tenue est montré.",
+   "coll": "persos",
+   "ref": "frere-bihainebi",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:36:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Frère Boule",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Classe de Dresseur",
+    "Portrait",
+    "Appartenances",
+    "Démasqué à l'épisode",
+    "Biographie"
+   ],
+   "msg": "Fiche courte, à la demande de Narza : nom de secte, rang et portrait donnés par lui. Le personnage n'apparaît pas dans les tomes ; rien d'autre n'est écrit (ni équipe, ni compétences). Tout est daté d'après l'ép. 440 (noté 441, numéro à confirmer) : avant, aucun portrait n'est montré.",
+   "coll": "persos",
+   "ref": "frere-boule",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:36:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Frère Passe",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Classe de Dresseur",
+    "Portrait",
+    "Appartenances",
+    "Démasqué à l'épisode",
+    "Biographie",
+    "État dans le récit"
+   ],
+   "msg": "Fiche courte, à la demande de Narza : nom de secte, rang et portrait donnés par lui. Le personnage n'apparaît pas dans les tomes ; rien d'autre n'est écrit (ni équipe, ni compétences). Tout est daté d'après l'ép. 440 (noté 441, numéro à confirmer) : avant, aucun portrait n'est montré.",
+   "coll": "persos",
+   "ref": "frere-passe",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:36:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Frère Tigre",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Classe de Dresseur",
+    "Portrait",
+    "Appartenances",
+    "Démasqué à l'épisode",
+    "Biographie",
+    "État dans le récit"
+   ],
+   "msg": "Fiche courte, à la demande de Narza : nom de secte, rang et portrait donnés par lui. Le personnage n'apparaît pas dans les tomes ; rien d'autre n'est écrit (ni équipe, ni compétences). Tout est daté d'après l'ép. 440 (noté 441, numéro à confirmer) : avant, aucun portrait n'est montré.",
+   "coll": "persos",
+   "ref": "frere-tigre",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:36:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Sœur Dame Blanche",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Classe de Dresseur",
+    "Portrait",
+    "Appartenances",
+    "Démasqué à l'épisode"
+   ],
+   "msg": "Fiche courte, à la demande de Narza : nom de secte, rang et portrait donnés par lui. Le personnage n'apparaît pas dans les tomes ; rien d'autre n'est écrit (ni équipe, ni compétences). Tout est daté d'après l'ép. 440 (noté 441, numéro à confirmer) : avant, aucun portrait n'est montré.",
+   "coll": "persos",
+   "ref": "soeur-dame-blanche",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:41:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Sœur Pie",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Classe de Dresseur",
+    "Portrait",
+    "Appartenances",
+    "Démasqué à l'épisode",
+    "État dans le récit"
+   ],
+   "msg": "Fiche courte, à la demande de Narza : nom de secte, rang, état et portrait donnés par lui. Le personnage n'apparaît pas dans les tomes ; rien d'autre n'est écrit (ni équipe, ni compétences). Tout est daté d'après l'ép. 440 (noté 441, numéro à confirmer) : avant, aucun portrait n'est montré.",
+   "coll": "persos",
+   "ref": "soeur-pie",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T12:45:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Pie",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Portrait masqué fourni par Narza : c'est lui qui s'affiche sur la page Sectes, et partout ailleurs pour le lecteur qui n'a pas dépassé l'ép. 440.",
+   "coll": "persos",
+   "ref": "soeur-pie",
+   "idx": null
   }
  ],
  "acces": {
