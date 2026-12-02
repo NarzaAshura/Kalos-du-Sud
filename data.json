@@ -10030,54 +10030,6 @@
    "images": []
   },
   {
-   "id": "api",
-   "nom": "Api",
-   "famille": "",
-   "classe": "",
-   "sous": "Agente des services intérieurs de Kalos-Nord, nom de code Absol Chromatique",
-   "cat": "Non rencontrés",
-   "lieu": "volcanopark",
-   "img": "",
-   "images": [],
-   "extras": "",
-   "relations": [],
-   "appart": [
-    "{418} Gouvernement Kalos-Nord | Agente des services intérieurs, nom de code Absol Chromatique"
-   ],
-   "recherche": "Api; Absol Chromatique; PIRE escouade",
-   "equipe": [
-    {
-     "raw": "{418} Engloutyran (Bouftou), niveau 50"
-    },
-    {
-     "raw": "{418} Câblifère (Câblifère), niveau 50"
-    },
-    {
-     "raw": "{418} Ama-Ama (Cailloux), niveau 50"
-    },
-    {
-     "raw": "{418} Pierroteknik (Kaboum), niveau 50"
-    },
-    {
-     "raw": "{418} Zéroïd (Câlinou), niveau 50"
-    },
-    {
-     "raw": "{418} Katagami (Couptou), niveau 50"
-    }
-   ],
-   "bio": [
-    "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Son profil : « Nom : Api. Âge : 24 ans. Anniversaire : 30 octobre. Statut : agente des services intérieurs de Kalos-Nord. Nom de code : Absol Chromatique. » Elle est « Certifiée équivalent quatre badges ».",
-    "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Ses compétences : « Chuchoteur - +4. Survivalisme - +3. Instinct - +3 », l'Instinct étant un « mélange entre Observation, Psychologue et Ésotérisme », puis « Cuisine - +2. Stratégie - Malus -2. »",
-    "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) À l'aise dans la nature, mais avec un « sens de l'orientation complètement à la ramasse » : partie pour « la réserve de Toitiers », à Kalos-Nord, elle se retrouve au Volcanopark. Son Engloutyran lui ouvre un passage en dévorant la forêt, et un ranger veut l'arrêter « pour avoir illégalement franchi la frontière ».",
-    "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Le ranger lance son Caninos : Cailloux, l'Ama-Ama d'Api, l'écrase, puis enferme le ranger « à l'intérieur de son corps creux ». Elle repart assise sur son Pokémon : « On y va, tu recraches l'autre quand t'as envie. »",
-    "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) À la nuit, elle demande l'hospitalité au domaine d'Élie Desplanques, un manoir isolé « à une quinzaine de kilomètres de la frontière vers Kalos-Nord ». Il l'héberge contre un service : assurer la sécurité face au « Bateleur Cruel », un voleur qui en aurait après sa vie. Elle se présente : « Api, juste Api. Comme la pomme de rainette, sauf que c'est la pomme d'Api. C'est pour ça que j'ai les cheveux rouges. »",
-    "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Le lendemain, elle veut repasser la frontière ; le majordome lui apprend qu'elle est « déjà inscrite » au « grand tournoi de dresseurs dans les larges sous-sols » du domaine. Elle tombe alors sur Florence De La Nuvelle, qui l'entraîne avec elle.",
-    "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Duel d'échauffement dans les jardins : Couptou, son Katagami, perd contre Bellune, la Roserade Delta de Florence, et réduit les haies en pétales. Api avoue : « Je pige rien à la stratégie, d'habitude j'envoie un pokémon au hasard et ça fait le taf. » Ce qu'elle veut : « un salaire et un coin tranquille où vivre ».",
-    "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Elle dit avoir fait un virement à son « copain », hospitalisé : « L'acteur Unysien super méga populaire, le vrai Brad Snubb », qui « avait juste besoin de 20 000 pokédollars ».",
-    "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Dans la bibliothèque, elle flaire un passage secret derrière un mur nu. Croyant envoyer Cailloux, elle libère Kaboum, son Pierroteknik, qui explose : le mur tombe, la bibliothèque prend feu, et les deux femmes s'engouffrent dans les sous-sols. Dans une grande salle, un colosse endetté, Balt, poursuivi par trois dresseurs, leur demande de l'aide. Le récit s'arrête là : « À suivre... »"
-   ]
-  },
-  {
    "nom": "Sœur Aquila",
    "sous": "Adoratrice des Ténèbres, à la tête du groupe lancé contre Sam Deter",
    "cat": "Ennemis",
@@ -29791,6 +29743,65 @@
    "ref": "amphinobi-x-limaspeed",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-02T12:10:54.358Z",
+   "par": "NarzaAshura",
+   "action": "suppr",
+   "cible": "Personnages › Api",
+   "champs": [],
+   "msg": "Suppression",
+   "coll": "persos",
+   "ref": "api",
+   "idx": 145,
+   "avant": {
+    "id": "api",
+    "nom": "Api",
+    "famille": "",
+    "classe": "",
+    "sous": "Agente des services intérieurs de Kalos-Nord, nom de code Absol Chromatique",
+    "cat": "Non rencontrés",
+    "lieu": "volcanopark",
+    "img": "",
+    "images": [],
+    "extras": "",
+    "relations": [],
+    "appart": [
+     "{418} Gouvernement Kalos-Nord | Agente des services intérieurs, nom de code Absol Chromatique"
+    ],
+    "recherche": "Api; Absol Chromatique; PIRE escouade",
+    "equipe": [
+     {
+      "raw": "{418} Engloutyran (Bouftou), niveau 50"
+     },
+     {
+      "raw": "{418} Câblifère (Câblifère), niveau 50"
+     },
+     {
+      "raw": "{418} Ama-Ama (Cailloux), niveau 50"
+     },
+     {
+      "raw": "{418} Pierroteknik (Kaboum), niveau 50"
+     },
+     {
+      "raw": "{418} Zéroïd (Câlinou), niveau 50"
+     },
+     {
+      "raw": "{418} Katagami (Couptou), niveau 50"
+     }
+    ],
+    "bio": [
+     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Son profil : « Nom : Api. Âge : 24 ans. Anniversaire : 30 octobre. Statut : agente des services intérieurs de Kalos-Nord. Nom de code : Absol Chromatique. » Elle est « Certifiée équivalent quatre badges ».",
+     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Ses compétences : « Chuchoteur - +4. Survivalisme - +3. Instinct - +3 », l'Instinct étant un « mélange entre Observation, Psychologue et Ésotérisme », puis « Cuisine - +2. Stratégie - Malus -2. »",
+     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) À l'aise dans la nature, mais avec un « sens de l'orientation complètement à la ramasse » : partie pour « la réserve de Toitiers », à Kalos-Nord, elle se retrouve au Volcanopark. Son Engloutyran lui ouvre un passage en dévorant la forêt, et un ranger veut l'arrêter « pour avoir illégalement franchi la frontière ».",
+     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Le ranger lance son Caninos : Cailloux, l'Ama-Ama d'Api, l'écrase, puis enferme le ranger « à l'intérieur de son corps creux ». Elle repart assise sur son Pokémon : « On y va, tu recraches l'autre quand t'as envie. »",
+     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) À la nuit, elle demande l'hospitalité au domaine d'Élie Desplanques, un manoir isolé « à une quinzaine de kilomètres de la frontière vers Kalos-Nord ». Il l'héberge contre un service : assurer la sécurité face au « Bateleur Cruel », un voleur qui en aurait après sa vie. Elle se présente : « Api, juste Api. Comme la pomme de rainette, sauf que c'est la pomme d'Api. C'est pour ça que j'ai les cheveux rouges. »",
+     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Le lendemain, elle veut repasser la frontière ; le majordome lui apprend qu'elle est « déjà inscrite » au « grand tournoi de dresseurs dans les larges sous-sols » du domaine. Elle tombe alors sur Florence De La Nuvelle, qui l'entraîne avec elle.",
+     "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Duel d'échauffement dans les jardins : Couptou, son Katagami, perd contre Bellune, la Roserade Delta de Florence, et réduit les haies en pétales. Api avoue : « Je pige rien à la stratégie, d'habitude j'envoie un pokémon au hasard et ça fait le taf. » Ce qu'elle veut : « un salaire et un coin tranquille où vivre ».",
+     "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Elle dit avoir fait un virement à son « copain », hospitalisé : « L'acteur Unysien super méga populaire, le vrai Brad Snubb », qui « avait juste besoin de 20 000 pokédollars ».",
+     "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Dans la bibliothèque, elle flaire un passage secret derrière un mur nu. Croyant envoyer Cailloux, elle libère Kaboum, son Pierroteknik, qui explose : le mur tombe, la bibliothèque prend feu, et les deux femmes s'engouffrent dans les sous-sols. Dans une grande salle, un colosse endetté, Balt, poursuivi par trois dresseurs, leur demande de l'aide. Le récit s'arrête là : « À suivre... »"
+    ]
+   }
   }
  ],
  "acces": {
