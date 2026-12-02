@@ -3904,7 +3904,8 @@
    "recherche": "Sœur Nuit; Hortense; Nuvelle",
    "images": [
     "pp-adt-nuit.webp | En toge des Adorateurs des Ténèbres, sous le nom de Sœur Nuit"
-   ]
+   ],
+   "imgSecte": "pp-adt-nuit.webp"
   },
   {
    "id": "sergent-coco",
@@ -7823,7 +7824,8 @@
    "recherche": "Yumeko; Yuméko; Éviscère",
    "images": [
     "pp-adt-yumeko.webp | En tenue des Adorateurs des Ténèbres"
-   ]
+   ],
+   "imgSecte": "pp-adt-yumeko.webp"
   },
   {
    "nom": "Louis (Frère Marlou)",
@@ -7871,7 +7873,8 @@
    "recherche": "Louis Marlone",
    "images": [
     "pp-adt-marlou.webp | En tenue des Adorateurs des Ténèbres, sous le nom de Frère Marlou"
-   ]
+   ],
+   "imgSecte": "pp-adt-marlou.webp"
   },
   {
    "nom": "Jane Doe (Sœur Blizzard Infernal)",
@@ -7897,7 +7900,8 @@
    "recherche": "Djadja; Jane Doe; Blizzard Infernal",
    "images": [
     "pp-adt-blizzard.webp | En tenue des Adorateurs des Ténèbres"
-   ]
+   ],
+   "imgSecte": "pp-adt-blizzard.webp"
   },
   {
    "nom": "Prophète Azad",
@@ -9754,7 +9758,8 @@
    "recherche": "Psykos",
    "images": [
     "pp-soeur-psykos.webp | En tenue des Adorateurs des Ténèbres"
-   ]
+   ],
+   "imgSecte": "pp-soeur-psykos.webp"
   },
   {
    "nom": "Sœur Automne",
@@ -10039,7 +10044,8 @@
     "{410} (Spin-off de Sam Deter, ép. 25) Blonde à lunettes, elle mène les cinq Adorateurs en toge noire qui suivent la piste de Sam et de Phaonce dans la montagne, au nord de Kyrseia, à six heures d'Ajaxcité. Tombée dans leur embuscade, elle lance : « Abandonne, Sam Deter d'Alola. C'était une bonne idée, mais nous sommes trop nombreux pour vous. »",
     "{410} (Spin-off de Sam Deter, ép. 25) Quand Sœur Nuit refuse de se battre, elle ordonne : « Sœur Nuit. Activation du Protocole Eclipse, maintenant. » Sam y voit un contrôle mental.",
     "{410} (Spin-off de Sam Deter, ép. 25) Sam la juge bien au-dessus des trois autres — « Aquila est redoutable. Peut-être même, en tant que stratège, meilleure que moi » — et lui prête six Pokémon, presque tous de type Vol. Elle fait méga-évoluer son Étouraptor grâce au bracelet caché sous sa toge ; son Nosferalto, qui tient un Évoluroc, met Zoroark K.-O.",
-    "{410} (Spin-off de Sam Deter, ép. 25) Acculée — « Je refuse de perdre contre un agent de seconde zone comme toi ! » —, elle lance à Piqueux : « débarrasse-toi du gosse ». Son dernier Pokémon, un Rapasdepic, tombe sous les griffes de Sarmuraï ; elle « est la dernière à s'évanouir »."
+    "{410} (Spin-off de Sam Deter, ép. 25) Acculée — « Je refuse de perdre contre un agent de seconde zone comme toi ! » —, elle lance à Piqueux : « débarrasse-toi du gosse ». Son dernier Pokémon, un Rapasdepic, tombe sous les griffes de Sarmuraï ; elle « est la dernière à s'évanouir ».",
+    "{410} (Spin-off de Sam Deter, ép. 25) Vaincue comme les trois autres. Sam a appelé les rangers d'Ajaxcité et compte les leur laisser ; il craint seulement que « les affreux trouvent une combine avec la justice pour sortir du poste ranger »."
    ],
    "equipe": [
     {
@@ -10062,7 +10068,7 @@
     }
    ],
    "lieu": "",
-   "img": "pp-soeur-aquila.webp",
+   "img": "pp-soeur-aquila-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10072,7 +10078,12 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Aquila",
-   "images": []
+   "images": [],
+   "imgSecte": "pp-soeur-aquila.webp",
+   "demasque": "441",
+   "etat": [
+    "{410} Capturée {{indication de Narza, 2 déc. ; le spin-off de Sam Deter (ép. 25) s'arrête à l'attente des rangers}}"
+   ]
   },
   {
    "nom": "Frère Heaume",
@@ -10080,7 +10091,8 @@
    "cat": "Ennemis",
    "bio": [
     "{410} (Spin-off de Sam Deter, ép. 25) L'un des cinq Adorateurs en toge noire qui affrontent Sam et Phaonce dans la montagne, au nord de Kyrseia. Il se présente : « Nous sommes tous des fidèles convaincus. Frère Heaume est mon nom. »",
-    "{410} (Spin-off de Sam Deter, ép. 25) Pour Sam, il est « un cran en-dessous » d'Aquila, avec cinq Pokémon. Son Airmure est battu par le Zarbi de Phaonce et son Scalpereur par All Might ; il lance « un défumigène » qui neutralise les Pièges de Roc de Groboom. Son dernier Pokémon, un Dimoclès, tombe sous un Tunnel de Jungko."
+    "{410} (Spin-off de Sam Deter, ép. 25) Pour Sam, il est « un cran en-dessous » d'Aquila, avec cinq Pokémon. Son Airmure est battu par le Zarbi de Phaonce et son Scalpereur par All Might ; il lance « un défumigène » qui neutralise les Pièges de Roc de Groboom. Son dernier Pokémon, un Dimoclès, tombe sous un Tunnel de Jungko.",
+    "{410} (Spin-off de Sam Deter, ép. 25) Vaincu comme les trois autres. Sam a appelé les rangers d'Ajaxcité et compte les leur laisser ; il craint seulement que « les affreux trouvent une combine avec la justice pour sortir du poste ranger »."
    ],
    "equipe": [
     {
@@ -10100,7 +10112,7 @@
     }
    ],
    "lieu": "",
-   "img": "pp-frere-heaume.webp",
+   "img": "pp-frere-heaume-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10110,7 +10122,12 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Heaume",
-   "images": []
+   "images": [],
+   "imgSecte": "pp-frere-heaume.webp",
+   "demasque": "441",
+   "etat": [
+    "{410} Capturé {{indication de Narza, 2 déc. ; le spin-off de Sam Deter (ép. 25) s'arrête à l'attente des rangers}}"
+   ]
   },
   {
    "nom": "Frère Piqueux",
@@ -10118,7 +10135,8 @@
    "cat": "Ennemis",
    "bio": [
     "{410} (Spin-off de Sam Deter, ép. 25) L'un des cinq Adorateurs en toge noire qui affrontent Sam et Phaonce dans la montagne, au nord de Kyrseia. Il se présente : « Le Pape Sombre nous apportera gloire et salvation. Frère Piqueux se battra sans relâche. »",
-    "{410} (Spin-off de Sam Deter, ép. 25) Sam lui prête quatre Pokémon, comme à Miasme, et doute que l'un ou l'autre puisse battre seul Phaonce. Son Lougaroc harcèle Jungko. Quand Aquila lui ordonne de s'en prendre à Phaonce, il hésite — « Quoi ? Mais- » — avant d'obéir. Son dernier Pokémon est un Malosse ; le duel perdu, il s'effondre."
+    "{410} (Spin-off de Sam Deter, ép. 25) Sam lui prête quatre Pokémon, comme à Miasme, et doute que l'un ou l'autre puisse battre seul Phaonce. Son Lougaroc harcèle Jungko. Quand Aquila lui ordonne de s'en prendre à Phaonce, il hésite — « Quoi ? Mais- » — avant d'obéir. Son dernier Pokémon est un Malosse ; le duel perdu, il s'effondre.",
+    "{410} (Spin-off de Sam Deter, ép. 25) Vaincu comme les trois autres. Sam a appelé les rangers d'Ajaxcité et compte les leur laisser ; il craint seulement que « les affreux trouvent une combine avec la justice pour sortir du poste ranger »."
    ],
    "equipe": [
     {
@@ -10135,7 +10153,7 @@
     }
    ],
    "lieu": "",
-   "img": "pp-frere-piqueux.webp",
+   "img": "pp-frere-piqueux-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10145,7 +10163,12 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Piqueux",
-   "images": []
+   "images": [],
+   "imgSecte": "pp-frere-piqueux.webp",
+   "demasque": "441",
+   "etat": [
+    "{410} Capturé {{indication de Narza, 2 déc. ; le spin-off de Sam Deter (ép. 25) s'arrête à l'attente des rangers}}"
+   ]
   },
   {
    "nom": "Frère Miasme",
@@ -10153,7 +10176,8 @@
    "cat": "Ennemis",
    "bio": [
     "{410} (Spin-off de Sam Deter, ép. 25) L'un des cinq Adorateurs en toge noire qui affrontent Sam et Phaonce dans la montagne, au nord de Kyrseia. Masqué, il promet à Sam : « Ça me désole d'avoir à abattre un camarade du pays, mais ce qui doit être fait doit être fait. Tu mourras dans l'acide de Frère Miasme. »",
-    "{410} (Spin-off de Sam Deter, ép. 25) Sam lui prête quatre Pokémon. Son Smogogo de Galar répand un Gaz Inhibiteur qui gêne aussi le Grahyena de son camp, puis tombe face au Zarbi de Phaonce ; il s'agace : « Sœur Aquila, c'était censé être une mission facile ! Qu'est-ce qui se passe, là ?! » Son dernier Pokémon, un Arbok, est envoyé au tapis par le Sinistrail de Phaonce, « comme son dresseur, incapable de rester debout »."
+    "{410} (Spin-off de Sam Deter, ép. 25) Sam lui prête quatre Pokémon. Son Smogogo de Galar répand un Gaz Inhibiteur qui gêne aussi le Grahyena de son camp, puis tombe face au Zarbi de Phaonce ; il s'agace : « Sœur Aquila, c'était censé être une mission facile ! Qu'est-ce qui se passe, là ?! » Son dernier Pokémon, un Arbok, est envoyé au tapis par le Sinistrail de Phaonce, « comme son dresseur, incapable de rester debout ».",
+    "{410} (Spin-off de Sam Deter, ép. 25) Vaincu comme les trois autres. Sam a appelé les rangers d'Ajaxcité et compte les leur laisser ; il craint seulement que « les affreux trouvent une combine avec la justice pour sortir du poste ranger »."
    ],
    "equipe": [
     {
@@ -10170,7 +10194,7 @@
     }
    ],
    "lieu": "",
-   "img": "pp-frere-miasme.webp",
+   "img": "pp-frere-miasme-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
@@ -10180,7 +10204,12 @@
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Miasme",
-   "images": []
+   "images": [],
+   "imgSecte": "pp-frere-miasme.webp",
+   "demasque": "441",
+   "etat": [
+    "{410} Capturé {{indication de Narza, 2 déc. ; le spin-off de Sam Deter (ép. 25) s'arrête à l'attente des rangers}}"
+   ]
   },
   {
    "nom": "Frère Rapace",
@@ -10570,7 +10599,7 @@
    "sous": "Adorateur des Ténèbres",
    "cat": "Ennemis",
    "bio": [
-    "{441} Battu hors champ. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
+    "{440} Capturé pendant le combat du domaine de Célestin, hors champ. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
    ],
    "equipe": [],
    "lieu": "",
@@ -10578,13 +10607,17 @@
    "extras": "",
    "relations": [],
    "appart": [
-    "{441} Adorateurs des ténèbres | Frère"
+    "{440} Adorateurs des ténèbres | Frère"
    ],
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Frère Boule",
    "images": [],
-   "demasque": "441"
+   "demasque": "441",
+   "imgSecte": "pp-frere-boule.webp",
+   "etat": [
+    "{440} Capturé"
+   ]
   },
   {
    "id": "frere-passe",
@@ -10609,7 +10642,8 @@
    "demasque": "441",
    "etat": [
     "{441} Prisonnier"
-   ]
+   ],
+   "imgSecte": "pp-frere-passe.webp"
   },
   {
    "id": "frere-tigre",
@@ -10634,27 +10668,34 @@
    "demasque": "441",
    "etat": [
     "{441} Prisonnier"
-   ]
+   ],
+   "imgSecte": "pp-frere-tigre.webp"
   },
   {
    "id": "soeur-dame-blanche",
    "nom": "Sœur Dame Blanche",
    "sous": "Adoratrice des Ténèbres",
    "cat": "Ennemis",
-   "bio": [],
+   "bio": [
+    "{440} Capturée pendant le combat du domaine de Célestin, hors champ. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
+   ],
    "equipe": [],
    "lieu": "",
    "img": "pp-soeur-dame-blanche-visage.webp",
    "extras": "",
    "relations": [],
    "appart": [
-    "{441} Adorateurs des ténèbres | Sœur"
+    "{440} Adorateurs des ténèbres | Sœur"
    ],
    "classe": "Cultiste",
    "famille": "",
    "recherche": "Soeur Dame Blanche",
    "images": [],
-   "demasque": "441"
+   "demasque": "441",
+   "imgSecte": "pp-soeur-dame-blanche.webp",
+   "etat": [
+    "{440} Capturée"
+   ]
   },
   {
    "id": "soeur-pie",
@@ -10679,6 +10720,32 @@
     "{441} Prisonnière"
    ],
    "imgSecte": "pp-soeur-pie.webp"
+  },
+  {
+   "id": "frere-fouras",
+   "nom": "Frère Fouras",
+   "sous": "Adorateur des Ténèbres",
+   "cat": "Ennemis",
+   "bio": [
+    "{440} Capturé pendant le combat du domaine de Célestin, hors champ. {{indication de Narza, 2 déc. ; passage absent des tomes}}"
+   ],
+   "equipe": [],
+   "lieu": "",
+   "img": "pp-frere-fouras-visage.webp",
+   "imgSecte": "pp-frere-fouras.webp",
+   "demasque": "441",
+   "extras": "",
+   "relations": [],
+   "appart": [
+    "{440} Adorateurs des ténèbres | Frère"
+   ],
+   "classe": "Cultiste",
+   "famille": "",
+   "recherche": "Frère Fouras",
+   "images": [],
+   "etat": [
+    "{440} Capturé"
+   ]
   }
  ],
  "lieux": [
@@ -30201,6 +30268,219 @@
    "msg": "Portrait masqué fourni par Narza : c'est lui qui s'affiche sur la page Sectes, et partout ailleurs pour le lecteur qui n'a pas dépassé l'ép. 440.",
    "coll": "persos",
    "ref": "soeur-pie",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Aquila",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode",
+    "État dans le récit",
+    "Biographie"
+   ],
+   "msg": "Précisions et portrait de Narza : vaincu dans le spin-off de Sam Deter (ép. 25), capturé, puis démasqué. Le visage devient le portrait principal, l'ancien portrait reste celui de la page Sectes ; ligne de biographie tirée de la fin de l'ép. 25 (les rangers). La capture elle-même n'est pas dans la partie du spin-off dont je dispose : elle est notée comme indication de Narza. Démasquage noté 441 (à confirmer).",
+   "coll": "persos",
+   "ref": "soeur-aquila",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Heaume",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode",
+    "État dans le récit",
+    "Biographie"
+   ],
+   "msg": "Précisions et portrait de Narza : vaincu dans le spin-off de Sam Deter (ép. 25), capturé, puis démasqué. Le visage devient le portrait principal, l'ancien portrait reste celui de la page Sectes ; ligne de biographie tirée de la fin de l'ép. 25 (les rangers). La capture elle-même n'est pas dans la partie du spin-off dont je dispose : elle est notée comme indication de Narza. Démasquage noté 441 (à confirmer).",
+   "coll": "persos",
+   "ref": "frere-heaume",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Miasme",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode",
+    "État dans le récit",
+    "Biographie"
+   ],
+   "msg": "Précisions et portrait de Narza : vaincu dans le spin-off de Sam Deter (ép. 25), capturé, puis démasqué. Le visage devient le portrait principal, l'ancien portrait reste celui de la page Sectes ; ligne de biographie tirée de la fin de l'ép. 25 (les rangers). La capture elle-même n'est pas dans la partie du spin-off dont je dispose : elle est notée comme indication de Narza. Démasquage noté 441 (à confirmer).",
+   "coll": "persos",
+   "ref": "frere-miasme",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Piqueux",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode",
+    "État dans le récit",
+    "Biographie"
+   ],
+   "msg": "Précisions et portrait de Narza : vaincu dans le spin-off de Sam Deter (ép. 25), capturé, puis démasqué. Le visage devient le portrait principal, l'ancien portrait reste celui de la page Sectes ; ligne de biographie tirée de la fin de l'ép. 25 (les rangers). La capture elle-même n'est pas dans la partie du spin-off dont je dispose : elle est notée comme indication de Narza. Démasquage noté 441 (à confirmer).",
+   "coll": "persos",
+   "ref": "frere-piqueux",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Boule",
+   "champs": [
+    "Portrait en tenue de secte",
+    "État dans le récit",
+    "Biographie",
+    "Appartenances"
+   ],
+   "msg": "Précisions et portrait de Narza : portrait à capuche pour la page Sectes ; capturé pendant le combat du domaine de Célestin (hors champ, absent des tomes), d'où l'état et le repère de l'ép. 440.",
+   "coll": "persos",
+   "ref": "frere-boule",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Dame Blanche",
+   "champs": [
+    "Portrait en tenue de secte",
+    "État dans le récit",
+    "Biographie",
+    "Appartenances"
+   ],
+   "msg": "Précisions et portrait de Narza : portrait à capuche pour la page Sectes ; capturé pendant le combat du domaine de Célestin (hors champ, absent des tomes), d'où l'état et le repère de l'ép. 440.",
+   "coll": "persos",
+   "ref": "soeur-dame-blanche",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Passe",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Portrait à capuche fourni par Narza, pour la page Sectes.",
+   "coll": "persos",
+   "ref": "frere-passe",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Frère Tigre",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Portrait à capuche fourni par Narza, pour la page Sectes.",
+   "coll": "persos",
+   "ref": "frere-tigre",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "ajout",
+   "cible": "Personnages › Frère Fouras",
+   "champs": [
+    "Nom",
+    "Sous-titre (âge, badges…)",
+    "Catégorie",
+    "Classe de Dresseur",
+    "Portrait",
+    "Portrait en tenue de secte",
+    "Démasqué à l'épisode",
+    "Appartenances",
+    "Biographie",
+    "État dans le récit"
+   ],
+   "msg": "Fiche courte, à la demande de Narza : nom de secte, rang, deux portraits (visage et capuche) et capture au domaine de Célestin donnés par lui. Le personnage n'apparaît pas dans les tomes ; rien d'autre n'est écrit. Démasquage noté 441 (à confirmer).",
+   "coll": "persos",
+   "ref": "frere-fouras",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Sœur Psykos",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Demande de Narza : le portrait à capuche, déjà dans les images de la fiche, devient le portrait de la page Sectes. Le portrait principal ne change pas.",
+   "coll": "persos",
+   "ref": "s-ur-psykos",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Yuméko (Sœur Éviscère)",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Demande de Narza : le portrait à capuche, déjà dans les images de la fiche, devient le portrait de la page Sectes. Le portrait principal ne change pas.",
+   "coll": "persos",
+   "ref": "yumeko",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Louis (Frère Marlou)",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Demande de Narza : le portrait à capuche, déjà dans les images de la fiche, devient le portrait de la page Sectes. Le portrait principal ne change pas.",
+   "coll": "persos",
+   "ref": "louis-marlone",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Jane Doe (Sœur Blizzard Infernal)",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Demande de Narza : le portrait à capuche, déjà dans les images de la fiche, devient le portrait de la page Sectes. Le portrait principal ne change pas.",
+   "coll": "persos",
+   "ref": "jane-doe-blizzard",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:06:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Groupe › Hortense (Sœur Nuit)",
+   "champs": [
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Demande de Narza : le portrait à capuche, déjà dans les images de la fiche, devient le portrait de la page Sectes. Le portrait principal ne change pas.",
+   "coll": "groupe",
+   "ref": "soeur-nuit",
    "idx": null
   }
  ],
