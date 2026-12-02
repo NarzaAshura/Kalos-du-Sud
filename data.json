@@ -7616,7 +7616,7 @@
     }
    ],
    "lieu": "corresone",
-   "img": "pp-dark-morholt.webp",
+   "img": "pp-tristan-darcenne.webp",
    "extras": "",
    "relations": [
     "{367} Gauvain Darcenne (Lévy) | frère"
@@ -7631,7 +7631,8 @@
    ],
    "classe": "Cultiste",
    "famille": "Darcenne",
-   "recherche": "Tristan; Dark Morholt; Frère Dark"
+   "recherche": "Tristan; Dark Morholt; Frère Dark",
+   "imgSecte": "pp-dark-morholt.webp"
   },
   {
    "nom": "Samir",
@@ -10755,15 +10756,15 @@
   },
   {
    "id": "agente-de-sinnoh",
-   "nom": "Agente de Sinnoh",
+   "nom": "Agente Black",
    "sous": "Agente sinnohienne, sous couverture de géologue",
    "cat": "Ennemis",
    "bio": [
-    "{336} Arrivée à Arescité avec un collègue : « ce matin, deux Sinnohiens sont arrivé à Arescité. » Blitz projette leurs visages — « Leur couverture : des géologues venus étudier les particularité de Puyvic ; tamponné par ce très cher Erol. »",
+    "{336} Arrivée à Arescité avec l'agent Marin : « ce matin, deux Sinnohiens sont arrivé à Arescité. » Blitz projette leurs visages — « Leur couverture : des géologues venus étudier les particularité de Puyvic ; tamponné par ce très cher Erol. »",
     "{336} Blitz les attendait sur un RTKS pour Clair-Montfavre : « Et ils m'ont surpris en allant sur Montcornèbre, et cap plein Nord - vers notre position actuelle. » Ils ont rejoint l'homme que Yumi a combattu chez les Enfants de la Lumière. Les soldats du KRIEG leur imputent « l'attentat de l'acierie » ; Blitz tempère : « pour l'intérêt commun, ils ont bien plus de valeur vivant et en pleine santé ».",
     "{336} La nuit, l'assaut du KRIEG surprend le trio autour d'un feu de camp. Sous les rafales, « la femme, nimbée d'une aura bleu et noire, bougeant a une vitesse impossible, attrape au vol les tirs lui étant destinés ». Elle envoie son Tyranocif — « Vperyod, Tiranitar. » —, un colosse : « Grand, épais, de nombreuses marques témoins des innombrables batailles du titan. »",
     "{336} Pris au piège par Célestin et Yumi (Popol, Anjo), face à Blitz, Pommier et Welt, les deux agents entendent Blitz — « Vous êtes en infériorité numérique, balistique et tactique. Je vous suggère de vous rendre. » — et cèdent : « On se rend ». Le récit note : « La femme a une belle voix, dans laquelle vous entendez les notes légères, presque indiscernable de son accent Sinnohien. » Pokémon rappelés, « Ceintures à Pokéball et sacs remis aux agents du KRIEG. » ; « Les adversaires ont les yeux bandés ».",
-    "{348} Le récit nomme les deux agents à propos de « l'histoire des sacs explosifs » : « Conséquences des ingérences des agents Sinnohiens Black et Marin ». À l'ép. 336, un jet raté est attribué à l'un d'eux : « Test de Naturalisme d'Agent Marin pour voir ce qui lui fait face : Roll 1 - Échec Critique ». {{qui est Black, qui est Marin : à confirmer — la réplique qui suit le jet de « Agent Marin » porte la vignette de l'homme}}"
+    "{348} Le récit la nomme avec son collègue, à propos de « l'histoire des sacs explosifs » : « Conséquences des ingérences des agents Sinnohiens Black et Marin ». Black, c'est elle. {{confirmation de VLT, 2 déc.}}"
    ],
    "equipe": [
     {
@@ -10774,10 +10775,12 @@
    "img": "pp-agente-de-sinnoh.webp",
    "extras": "",
    "relations": [],
-   "appart": [],
+   "appart": [
+    "{336} Sinnoh | Agente, sous couverture de géologue"
+   ],
    "classe": "",
    "famille": "",
-   "recherche": "Agente de Sinnoh géologue Sinnoh sinnohien Black Marin Tyranocif",
+   "recherche": "Agente Black Agente de Sinnoh géologue Sinnoh sinnohienne Tyranocif",
    "images": [],
    "etat": [
     "{336} Capturée"
@@ -10785,15 +10788,15 @@
   },
   {
    "id": "agent-de-sinnoh",
-   "nom": "Agent de Sinnoh",
+   "nom": "Agent Marin",
    "sous": "Agent sinnohien, sous couverture de géologue",
    "cat": "Ennemis",
    "bio": [
-    "{336} Arrivé à Arescité avec une collègue : « ce matin, deux Sinnohiens sont arrivé à Arescité. » Blitz projette leurs visages — « Leur couverture : des géologues venus étudier les particularité de Puyvic ; tamponné par ce très cher Erol. »",
+    "{336} Arrivé à Arescité avec l'agente Black : « ce matin, deux Sinnohiens sont arrivé à Arescité. » Blitz projette leurs visages — « Leur couverture : des géologues venus étudier les particularité de Puyvic ; tamponné par ce très cher Erol. »",
     "{336} Blitz les attendait sur un RTKS pour Clair-Montfavre : « Et ils m'ont surpris en allant sur Montcornèbre, et cap plein Nord - vers notre position actuelle. » Ils ont rejoint l'homme que Yumi a combattu chez les Enfants de la Lumière. Les soldats du KRIEG leur imputent « l'attentat de l'acierie » ; Blitz tempère : « pour l'intérêt commun, ils ont bien plus de valeur vivant et en pleine santé ».",
-    "{336} La nuit, l'assaut du KRIEG surprend le trio autour d'un feu de camp. Il envoie son Torterra — « Tvoy vykhod, Torterra. » —, « deux fois plus large » que le Tyranocif de sa collègue.",
+    "{336} La nuit, l'assaut du KRIEG surprend le trio autour d'un feu de camp. Il envoie son Torterra — « Tvoy vykhod, Torterra. » —, « deux fois plus large » que le Tyranocif de Black.",
     "{336} Pris au piège par Célestin et Yumi (Popol, Anjo), face à Blitz, Pommier et Welt, les deux agents entendent Blitz — « Vous êtes en infériorité numérique, balistique et tactique. Je vous suggère de vous rendre. » — et cèdent : « On se rend ». Le récit note : « La femme a une belle voix, dans laquelle vous entendez les notes légères, presque indiscernable de son accent Sinnohien. » Pokémon rappelés, « Ceintures à Pokéball et sacs remis aux agents du KRIEG. » ; « Les adversaires ont les yeux bandés ».",
-    "{348} Le récit nomme les deux agents à propos de « l'histoire des sacs explosifs » : « Conséquences des ingérences des agents Sinnohiens Black et Marin ». À l'ép. 336, un jet raté est attribué à l'un d'eux : « Test de Naturalisme d'Agent Marin pour voir ce qui lui fait face : Roll 1 - Échec Critique ». {{qui est Black, qui est Marin : à confirmer — la réplique qui suit le jet de « Agent Marin » porte la vignette de l'homme}}"
+    "{348} Le récit le nomme avec sa collègue, à propos de « l'histoire des sacs explosifs » : « Conséquences des ingérences des agents Sinnohiens Black et Marin ». Marin, c'est lui : à l'ép. 336, le jet de Naturalisme raté est le sien — « Test de Naturalisme d'Agent Marin pour voir ce qui lui fait face : Roll 1 - Échec Critique ». {{confirmation de VLT, 2 déc.}}"
    ],
    "equipe": [
     {
@@ -10804,10 +10807,12 @@
    "img": "pp-agent-de-sinnoh.webp",
    "extras": "",
    "relations": [],
-   "appart": [],
+   "appart": [
+    "{336} Sinnoh | Agent, sous couverture de géologue"
+   ],
    "classe": "",
    "famille": "",
-   "recherche": "Agent de Sinnoh géologue Sinnoh sinnohien Black Marin Torterra",
+   "recherche": "Agent Marin Agent de Sinnoh géologue Sinnoh sinnohien Torterra",
    "images": [],
    "etat": [
     "{336} Capturé"
@@ -30632,6 +30637,76 @@
    "msg": "Nouvelle fiche, à la demande de Narza (portrait fourni) : l'un des deux agents de Sinnoh déguisés en géologues, capturés par le KRIEG à l'ép. 336. Tout vient du récit (ép. 336 et 348), citations vérifiées ; le Pokémon est attribué d'après la vignette de la réplique (901 la femme, 902 l'homme). Le récit donne deux noms, « Black et Marin », sans dire clairement qui est qui : la fiche garde un titre neutre en attendant confirmation.",
    "coll": "persos",
    "ref": "agent-de-sinnoh",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:51:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Agente de Sinnoh",
+   "champs": [
+    "Appartenances"
+   ],
+   "msg": "Demande de Narza : rattaché à l'organisme Sinnoh (page Organismes), où il apparaît maintenant parmi les membres.",
+   "coll": "persos",
+   "ref": "agente-de-sinnoh",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:51:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Agent de Sinnoh",
+   "champs": [
+    "Appartenances"
+   ],
+   "msg": "Demande de Narza : rattaché à l'organisme Sinnoh (page Organismes), où il apparaît maintenant parmi les membres.",
+   "coll": "persos",
+   "ref": "agent-de-sinnoh",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:56:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Agente Black",
+   "champs": [
+    "Nom",
+    "Biographie",
+    "Mots-clés de recherche"
+   ],
+   "msg": "Confirmation de VLT (Discord, 2 déc., relayée par Narza) : des deux agents « Black et Marin » de l'ép. 348, la femme est Black et l'homme est Marin. La fiche « Agente de Sinnoh » est renommée et sa dernière ligne le dit ; la recherche trouve toujours l'ancien titre.",
+   "coll": "persos",
+   "ref": "agente-de-sinnoh",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:56:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Agent Marin",
+   "champs": [
+    "Nom",
+    "Biographie",
+    "Mots-clés de recherche"
+   ],
+   "msg": "Confirmation de VLT (Discord, 2 déc., relayée par Narza) : des deux agents « Black et Marin » de l'ép. 348, la femme est Black et l'homme est Marin. La fiche « Agent de Sinnoh » est renommée et sa dernière ligne le dit ; la recherche trouve toujours l'ancien titre.",
+   "coll": "persos",
+   "ref": "agent-de-sinnoh",
+   "idx": null
+  },
+  {
+   "d": "2026-12-02T13:56:00.000Z",
+   "par": "NarzaAshura",
+   "action": "modif",
+   "cible": "Personnages › Tristan (Frère Dark Morholt)",
+   "champs": [
+    "Portrait",
+    "Portrait en tenue de secte"
+   ],
+   "msg": "Demande de Narza : même traitement que les autres Adorateurs. Le portrait sans masque, déjà dans les images de la fiche, devient le portrait principal ; le portrait casqué passe en « tenue de secte » et reste celui de la page Sectes. Pas d'épisode de démasquage : le portrait sans masque était déjà visible de tous dans la fiche.",
+   "coll": "persos",
+   "ref": "tristan-darcenne",
    "idx": null
   }
  ],
