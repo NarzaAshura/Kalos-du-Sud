@@ -30453,6 +30453,31 @@
    "ref": "astronelle-x-neitram",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-03T09:08:54.934Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Malamandre x Apireine",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "ADN mystère recensé",
+    "Description brève",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "malamandre-x-apireine",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37354,6 +37379,32 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "astronelle-x-neitram"
+  },
+  {
+   "nom": "Malamandre x Apireine",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Malamandre",
+   "b": "Apireine",
+   "types": "Poison/Feu/Insecte/Vol",
+   "talents": "Corrosion / Benêt / Pression / Tension / Prestance Royale",
+   "adn": "ADN mystère Apireine, non éprouvé, censé améliorer les attaques d'Appel d'Apireine ( Appel Soin, Appel attaque, etc ) : chapitre 424",
+   "desc": "Fusion phéromoneMAXXING",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Malamandre : \"Il n'existe que des spécimens femelles. Elles envoûtent les Tritox mâles grâce à leurs nuages de phéromones.\"",
+    "Apireine : \"Plus la quantité de phéromones qu'il libère est élevée, plus le nombre d'Apitrini qu'il peut diriger est grand.\"\n\"Ce Pokémon se sert de ses phéromones pour donner des instructions aux Apitrini. À le voir faire, on dirait un vrai chef d'orchestre !\"",
+    "---------------------",
+    "Il faut que la fusion soit une femelle pour qu'elle puisse atteindre sa forme finale ; requiert de trouver une solution pour prédéterminer le genre avant l'éclosion.",
+    "Injection de phéromones dans l'œuf pour influencer le genre ?"
+   ],
+   "tags": "Thématique, troll, Aéroporté",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "malamandre-x-apireine"
   }
  ]
 }
