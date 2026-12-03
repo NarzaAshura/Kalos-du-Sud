@@ -30478,6 +30478,30 @@
    "ref": "malamandre-x-apireine",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-03T09:36:49.378Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Voiture Tesla",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "voiture-tesla",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37405,6 +37429,36 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "malamandre-x-apireine"
+  },
+  {
+   "nom": "Voiture Tesla",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Motisma",
+   "b": "Vrombotor",
+   "types": "Acier/Poison/Électrik/Spectre",
+   "talents": "Filtre / Envelocape / Lévitation",
+   "adn": "",
+   "desc": "Une sorte de Motisma spécialisé dans la prise de contrôle de véhicules ?\n\nAccessoirement une voiture volante de poche.",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Triple type Acier/Poison/Électrik x lévitation",
+    "5 résistances.",
+    "5 double résistances.",
+    "2 immunités.",
+    "1 faiblesse.",
+    "---------------------",
+    "Nonobstant : Pokémons pas très compatibles ensemble, en terme de statistiques offensives + on regrette l'absence de capacité de soin.",
+    "Pas de combinaison de talent intéressant outre mesure. Franchement très bof en combat ; dépend de ses ADN mystères, c'est pas bon.",
+    "Vendue neuve, 0 kilomètre au compteur."
+   ],
+   "tags": "Thématique, troll, Aéroporté, Spécialisée, Monture",
+   "real": "",
+   "pour": "",
+   "par": "Elon Musk",
+   "img": "portraits/tesla-mx7czy4j.webp",
+   "id": "voiture-tesla"
   }
  ]
 }
