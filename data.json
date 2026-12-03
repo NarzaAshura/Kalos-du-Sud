@@ -30430,6 +30430,29 @@
    "ref": "gouroutan-x-apireine",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-03T08:59:09.716Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Astronelle x Neitram",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "astronelle-x-neitram",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37300,6 +37323,37 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "gouroutan-x-apireine"
+  },
+  {
+   "nom": "Astronelle x Neitram",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Astronelle",
+   "b": "Neitram",
+   "types": "Insecte/Psy",
+   "talents": "Essaim / Fouille / Télépathie / Analyste / Synchro",
+   "adn": "",
+   "desc": "Fusion thématique \"Ovni + hypnose et altération de la mémoire\"",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Neitram : \"Ses pouvoirs psychiques sont redoutables. Il peut contrôler ses adversaires et modifier leurs souvenirs grâce à ses doigts tricolores.\"",
+    "\"On en a vu collaborer avec des Golemastoc pour protéger l'intérieur des ruines. Ils leur donnaient des ordres en faisant clignoter leurs doigts, mais il est difficile pour nous de déchiffrer ce langage.\"",
+    "- Il serait judicieux de donner une fusion basée sur Neitram, à un Minikeum pourvu d'une fusion golemastoc.",
+    "------------------------------------",
+    "Astronelle est inspiré de la coccinelle à sept points. Il est également inspiré de l'hypnose et du lavage de cerveau.",
+    "Astronelle : \"Il est renommé pour son intelligence. Son gros cerveau est un indicateur de la puissance de ses pouvoirs psychiques.\"",
+    "\"If it were to utilize every last bit of its power, it could control the minds of every living being in its vicinity.\" ( Description pokédex de sa forme Gigamax )",
+    "------------------------------------",
+    "Possiblement un pokémon \"Lieutenant autonome\" de part sa grande intelligence, son accès à télépathe, et son aptitude innée à hypnotiser : https://www.jeuxvideo.com/forums/message/1298123295",
+    "Fusion absolument NULLISSIME en duel, à moins que ses ADN mystères ne soient excellents."
+   ],
+   "tags": "Thématique, troll, Spécialisée",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "astronelle-x-neitram"
   }
  ]
 }
