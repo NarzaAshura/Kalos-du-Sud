@@ -30341,6 +30341,29 @@
     "img": "",
     "id": "astronelle-x-lucanon"
    }
+  },
+  {
+   "d": "2026-12-03T03:55:20.865Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Astronelle x Exagide",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "astronelle-x-exagide",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37156,6 +37179,34 @@
    "par": "Pifou",
    "img": "",
    "id": "astronelle-x-lucanon"
+  },
+  {
+   "nom": "Astronelle x Exagide",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Astronelle",
+   "b": "Exagide",
+   "types": "Insecte/Psy/Acier/Spectre",
+   "talents": "Essaim / Fouille / Télépathie / Déclic Tactique",
+   "adn": "",
+   "desc": "Drone de reconnaissance polyvalent, Insecte/Acier.\n\nLe bouclier d'Exagide devient la soucoupe volante / L'épée devient l'insecte.",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "En forme défensive, l'insecte est logé dans sa soucoupe volante, à l'abri.",
+    "En forme offensive, l'insecte sort de sa soucoupe volante et s'expose pour TAPER.",
+    "-------------------------",
+    "Exagide et Astronelle ont des statistiques similaires, ce qui assure le bon fonctionnement du talent Déclic Tactique.",
+    "La fusion a un excellent recueil de capacités plutôt complémentaires :",
+    "Grosso modo il s'agit d'un Exagide avec accès à soin ; plénitude pour se placer sur le spécial \n( mais peut tout aussi bien taper sur le physique grâce à Déclic Tactique ) ; accès à la toile gluante et autres joyeusetés telles que distorsion, interversion, hypnose, onde folie, échange...",
+    "Bonne fusion pour tenter de découvrir l'ADN mystère d'Astronelle ( si l'ADN mystère échoue, la fusion restera plutôt correcte grâce à son excellent type, recueil de capacité, et talent Déclic tactique )"
+   ],
+   "tags": "Thématique, troll, Expérimentale, Stylax",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "astronelle-x-exagide"
   }
  ]
 }
