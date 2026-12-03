@@ -29168,8 +29168,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "dolman-x-ceriflor",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T16:25:32.800Z",
@@ -29191,8 +29190,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "gamblast-x-guerilande",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T16:31:54.911Z",
@@ -29215,8 +29213,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "motisma-x-porygon-z",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T20:42:02.360Z",
@@ -29239,8 +29236,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "brouhabam-x-magireve",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T21:09:40.506Z",
@@ -29264,8 +29260,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "ekaiser-x-ectoplasma",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T21:12:42.000Z",
@@ -29279,32 +29274,7 @@
    "msg": "Modification : Explications, Tags",
    "coll": "propositions",
    "ref": "brouhabam-x-magireve",
-   "idx": 77,
-   "avant": {
-    "nom": "Brouhabam x Magirêve",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Brouhabam",
-    "b": "Magirêve",
-    "types": "Normal/Spectre",
-    "talents": "Anti-bruit / Querelleur / Lévitation",
-    "adn": "",
-    "desc": "Fusion thématique \"CRI MAUDIT\"\nBasée sur la tactique du \"Perish Trap\" : Utiliser Requiem + piéger le pokémon adverse.\n\nBrouhabam peut pousser des hurlements qui s'entendent jusqu'à 10 kilomètres à la ronde... \nTandis que le cri de magirêve, semblable à une incantation, engendre de TERRIFIANTES HALLUCINATIONS ( ainsi que des maux de têtes ).\n\nOn combine les deux pour avoir un Requiem maudit qui s'entend à des kilomètres à la ronde.",
-    "mega": "non",
-    "megaNote": "",
-    "expl": [
-     "Brouhabam :\n\"Son hurlement s'entend à 10 km à la ronde. Les orifices sur tout son corps émettent plusieurs sortes de bruits.\"\n\"Brouhabam peut déclencher des tremblements de terre grâce aux vibrations de son hurlement.\"",
-     "Magirêve :\n\"Il susurre des malédictions pour tourmenter ses ennemis et leur infliger de terribles migraines ou des hallucinations terrifiantes.\"\n\"Ce Pokémon tourmente ses ennemis avec son cri semblable à une incantation. Il apparaît toujours là où l'on s'y attend le moins.\"",
-     "à noter toutefois que cette fusion est une variante purement thématique de la tactique du Perish Trap :",
-     "La Méga-fusion Blizzaroi x Ectoplasma a un potentiel bien meilleur en stratégie."
-    ],
-    "tags": "Spécialisée, Thématique",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "brouhabam-x-magireve"
-   }
+   "idx": 77
   },
   {
    "d": "2026-11-30T22:12:43.606Z",
@@ -29327,8 +29297,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "tyranocif-x-carchacrok",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T22:22:37.890Z",
@@ -29346,8 +29315,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "mega-fusions",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T22:24:58.581Z",
@@ -29360,27 +29328,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "tyranocif-x-carchacrok",
-   "idx": 79,
-   "avant": {
-    "nom": "Tyranocif x Carchacrok",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Tyranocif",
-    "b": "Carchacrok",
-    "types": "Roche/Ténèbres/Dragon/Sol",
-    "talents": "Sable Volant / Tension / Voile-Sable / Peau Dure",
-    "adn": "",
-    "desc": "Méga-fusion à base de semi-légendaires, adaptée au climat tempête de sable.\n\nTalent Voile-Sable sur la forme de base, auquel viennent s'ajouter Sable Volant et Force-Sable : très forte synergie entre ces trois talents.",
-    "mega": "oui",
-    "megaNote": "Méga-Tyranocif x Méga-Carchacrok",
-    "expl": [],
-    "tags": "Strat, Spécialisée, Climat, Sable",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "tyranocif-x-carchacrok"
-   }
+   "idx": 79
   },
   {
    "d": "2026-11-30T22:28:43.113Z",
@@ -29393,27 +29341,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "drattak-x-metalosse",
-   "idx": 72,
-   "avant": {
-    "nom": "Drattak x Métalosse",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Drattak",
-    "b": "Métalosse",
-    "types": "Dragon/Vol/Acier/Psy",
-    "talents": "Impudence / Intimidation / Corps Sain / Heavy Metal",
-    "adn": "",
-    "desc": "Méga-fusion Drattak x Métalosse.\n\nDeux semi-légendaires. Excellent type Acier/Vol.\n\nIntimidation sur la forme de base, puis Peau Céleste x Griffe-Dure dans la forme méga-évoluée : Damoclès très ( très ) violent.\n\nSimple, mais diablement efficace. Prend du temps à faire évoluer : investissement long terme.\n\nLe sprite ne représente pas la forme méga-évoluée.",
-    "mega": "oui",
-    "megaNote": "Méga-Drattak x Méga-Métalosse",
-    "expl": [],
-    "tags": "Strat, Aéroporté, Stylax, Méga-fusion, Éprouvée",
-    "real": "Fusion appartenant à élu Fabrice ( dans sa variante non méga ), aperçue lors du point de vue de Cyril : Chapitre 372.3",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/293.336.png",
-    "id": "drattak-x-metalosse"
-   }
+   "idx": 72
   },
   {
    "d": "2026-11-30T22:34:27.992Z",
@@ -29426,34 +29354,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "gurren-lagann-minotaupe-x-golemastoc-put",
-   "idx": 66,
-   "avant": {
-    "nom": "Gurren Lagann ( Minotaupe x Golemastoc [PUTAIN] )",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Minotaupe",
-    "b": "Golemastoc",
-    "types": "Sol/Acier/Spectre",
-    "talents": "Poing-de-Fer / Annule Garde / Maladresse / Force-Sable / Voile-Sable / Brise-Moule",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Minotaupe x Méga-Golemastoc",
-    "expl": [
-     "Combo Annule-Garde ( via Golemastoc ) x Attaque qui TUE en un coup ( Empal'Korne / Fissure via Minotaupe )",
-     "Peut méga-évoluer, combine deux talents qui permettent d'outrepasser les capacités de protection comme Abri. ( Poing invisible x Perceuse x annule garde x Empal'Korne ??? )",
-     "La méga-évolution peut transformer ses POINGS PERCEUSES en MISSILES.",
-     "Fusion MECHA thématique Gurren Lagann giga perceuse [PUTAIN]",
-     "Peut voler grâce à Golemastoc",
-     "PUTAIN"
-    ],
-    "tags": "Strat, Aéroporté, Stylax, Thématique, troll, Monture, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "gurren-lagann-minotaupe-x-golemastoc-put"
-   }
+   "idx": 66
   },
   {
    "d": "2026-11-30T22:39:19.305Z",
@@ -29466,31 +29367,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "amphinobi-x-carchacrok",
-   "idx": 67,
-   "avant": {
-    "nom": "Amphinobi x Carchacrok",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Amphinobi",
-    "b": "Carchacrok",
-    "types": "Eau/Ténèbres/Dragon/Sol",
-    "talents": "Protéen / Torrent / Peau Dure / Voile-Sable",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Amphinobi x Méga-Carchacrok Z",
-    "expl": [
-     "Fusion thématique hélicoptère",
-     "Méga-Amphinobi pour fournir l'hélice\nMéga-Carchacrok Z pour fournir lévitation + fuselage aérodynamique",
-     "100% troll, ne pas essayer chez soit, risque de finir malencontreusement décapité par l'hélice lors du vol"
-    ],
-    "tags": "Aéroporté, Spécialisée, Monture, troll, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "portraits/garchompxgreninja-helicopter-depardieu2-mx12a8ko.webp",
-    "id": "amphinobi-x-carchacrok"
-   }
+   "idx": 67
   },
   {
    "d": "2026-11-30T22:42:31.695Z",
@@ -29504,27 +29381,7 @@
    "msg": "Modification : Famille d'idées, Description brève",
    "coll": "propositions",
    "ref": "blizzaroi-x-ectoplasma",
-   "idx": 31,
-   "avant": {
-    "nom": "Blizzaroi x Ectoplasma",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Blizzaroi",
-    "b": "Ectoplasma",
-    "types": "Plante/Glace/Spectre/Poison",
-    "talents": "Anti-bruit / Alerte Neige / Corps maudit",
-    "adn": "",
-    "desc": "Méga-fusion spécialisée dans la stratégie du \"Perish Trap\". \n( Stratégie consistant à utiliser la capacité Requiem, et empêcher l'adversaire de pivoter )\n\nLa forme de base apporte le talent Anti-bruit qui - en théorie - devrait immuniser l'utilisateur à son propre Requiem.\n\nà noter qu'une variante non-méga Brouhabam x Ectoplasma pourrait être viable ( et d'autant plus thématique ) si tant est que la forme de base d'Ectoplasma soit en mesure de posséder le talent Marque-Ombre sans recourir à la méga-évolution.",
-    "mega": "oui",
-    "megaNote": "Méga-Blizzaroi x Méga-Ectoplasma",
-    "expl": [],
-    "tags": "Spécialisée, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "blizzaroi-x-ectoplasma"
-   }
+   "idx": 31
   },
   {
    "d": "2026-11-30T22:44:26.244Z",
@@ -29537,29 +29394,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "cizayox-x-scarhino",
-   "idx": 64,
-   "avant": {
-    "nom": "Cizayox x Scarhino",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Cizayox",
-    "b": "Scarhino",
-    "types": "Insecte/Acier/Combat",
-    "talents": "Cran / Technicien / Impudence / Light metal / Essaim",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Scarhino x Méga-Cizayox",
-    "expl": [
-     "Méga-fusion qui combine les talents Technicien et Multi-coups. Dard-nuée MAXXING"
-    ],
-    "tags": "Strat, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "cizayox-x-scarhino"
-   }
+   "idx": 64
   },
   {
    "d": "2026-11-30T22:47:12.436Z",
@@ -29572,31 +29407,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "limonde-x-ohmassacre",
-   "idx": 59,
-   "avant": {
-    "nom": "Limonde x Ohmassacre",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Limonde",
-    "b": "Ohmassacre",
-    "types": "Sol/Électrik",
-    "talents": "Lévitation / Statik / échauffement / Voile-Sable",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Limonde via pokémon insurgence x Méga-Ohmassacre",
-    "expl": [
-     "Méga-Fusion aéroportée.",
-     "Peut apprendre la capacité camouflage, qui lui permet de se fondre dans le décor : propice à de l'infiltration.",
-     "D'un point de vue stratégie : Méga-Limonde ( pokémon insurgence ) octroie un talent coloforce spécial, tandis qu'Ohmassacre apporte lévitation + pseudo boost-chimère, plutôt solide."
-    ],
-    "tags": "Strat, Méga-fusion, Aéroporté, troll, Spécialisée, Infiltration",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "limonde-x-ohmassacre"
-   }
+   "idx": 59
   },
   {
    "d": "2026-11-30T22:48:58.631Z",
@@ -29609,36 +29420,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "golemastoc-x-spiritomb",
-   "idx": 58,
-   "avant": {
-    "nom": "Golemastoc x Spiritomb",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Golemastoc",
-    "b": "Spiritomb",
-    "types": "Sol/Spectre/Ténèbres",
-    "talents": "Poing-de-Fer / Annule Garde / Maladresse / Infiltration / Pression",
-    "adn": "",
-    "desc": "",
-    "mega": "oui",
-    "megaNote": "Méga-Golemastoc x Méga-Spiritomb ( via pokémon insurgence )",
-    "expl": [
-     "Fusion thématique énergie scellée.",
-     "Golemastoc = énergie scellée à l'intérieur d'un golem.\nSpiritomb = âmes scellées à l'intérieur d'une clé de voûte.",
-     "Fusion des deux = On scelle le Spiritomb non pas à l'intérieur d'une clé de voûte, mais à l'intérieur d'un Golemastoc.",
-     "Méga-Golemastoc = Libération de l'énergie scellée.",
-     "Méga-Golemastoc x Méga-Spiritomb = Libération de l'énergie et des âmes scellées.",
-     "Golemastoc étant apte à voler à la manière d'une fusée, on peut envisager que la fusion en sera elle aussi capable, à moins que la partie clé de voûte du Spiritomb ne la cloue au sol : à voir.",
-     "D'un point de vue stratégie : Talent Poing-de-Fer sur la forme de base, auquel s'ajoutent Poing invisible et Griffe dure lors de la méga-évolution.",
-     "Des poings spectraux qui tapent FORTS, et qui outre-passent toute forme de protection ( abri, etc )"
-    ],
-    "tags": "Strat, Thématique, Aéroporté, Méga-fusion, Stylax, troll",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "golemastoc-x-spiritomb"
-   }
+   "idx": 58
   },
   {
    "d": "2026-11-30T22:50:41.798Z",
@@ -29651,27 +29433,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "nemelios-x-dracaufeu",
-   "idx": 48,
-   "avant": {
-    "nom": "Némélios x Dracaufeu",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Némélios",
-    "b": "Dracaufeu",
-    "types": "Feu/Normal/Vol",
-    "talents": "Rivalité / Tension / Impudence / Brasier / Force Soleil",
-    "adn": "",
-    "desc": "Méga-Fusion thématique Griffon + Attaques FEU surpuissantes.\n\nTalent Force Soleil dans la forme de base, auquel viennent s'ajouter Sécheresse et Crinière de Feu lors de la méga.\n\nSécheresse invoque le climat ensoleillé qui augmente les dégâts FEU de 50%, tout en activant le talent Force Soleil qui augmente l'attaque spéciale du pokémon de 50%, tandis que Crinière de Feu octroie un boost supplémentaire de 50% de dégâts sur les attaques feu.\n\nManquerait plus que le talent Adaptabilité tient...",
-    "mega": "oui",
-    "megaNote": "Méga-Némélios x Méga-Dracaufeu Y",
-    "expl": [],
-    "tags": "Strat, Thématique, Méga-fusion, Climat, Soleil, Stylax",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "nemelios-x-dracaufeu"
-   }
+   "idx": 48
   },
   {
    "d": "2026-11-30T22:52:43.149Z",
@@ -29684,27 +29446,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "blindepique-x-glaivodo",
-   "idx": 52,
-   "avant": {
-    "nom": "Blindépique x Glaivodo",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Blindépique",
-    "b": "Glaivodo",
-    "types": "Plante/Combat/Dragon/Glace",
-    "talents": "Engrais / Pare-balles / Corps Gel / Thermodynamique",
-    "adn": "",
-    "desc": "Méga-Fusion thématique roi Arthur / Excalibur\n\nMéga-Blindépique a une couronne et une cape de monarque.\nGlaivodo s'appelle \"Baxcalibur\" en Galarien ( Excalibur, toussa toussa )\n\nVoilà, c'est tout.\n\nType combat/glace excellentissime offensivement parlant.",
-    "mega": "oui",
-    "megaNote": "Méga-Blindépique x Méga-Glaivodo",
-    "expl": [],
-    "tags": "Thématique, Méga-fusion, Expérimentale, Stylax",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "blindepique-x-glaivodo"
-   }
+   "idx": 52
   },
   {
    "d": "2026-11-30T22:54:15.089Z",
@@ -29717,27 +29459,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "dardargnan-x-brutapode",
-   "idx": 50,
-   "avant": {
-    "nom": "Dardargnan x Brutapode",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Dardargnan",
-    "b": "Brutapode",
-    "types": "Insecte/Poison",
-    "talents": "Essaim / Sniper / Turbo / Point Poison",
-    "adn": "",
-    "desc": "Méga-Fusion expérimentale, reposant sur la possibilité théorique que Méga-Brutapode puisse posséder le talent \"Cruauté\", qui permettrait alors l'élaboration d'une très grande synergie avec Dardargnan.\n\nMéga-Brutapode : \"Son poison virulent émet une faible lueur. Celui-ci a influencé son comportement et l'a rendu encore plus agressif.\"\n\nSa description pokédex rend le talent \"cruauté\" tout indiqué pour ce pokémon qui semble enivré par le poison.\nCruauté : \"Lorsque le Pokémon attaque un adversaire empoisonné, le coup est forcément critique.\"\n\n-----------------\nTalent Sniper sur la forme de base, auquel viendraient s'ajouter les talents Cruauté et Adaptabilité lors de la méga-évolution.\n\nSniper augmente les dégâts des coup-critiques, tandis que Cruauté assure les coup-critiques sur les cibles empoisonnées... Adaptabilité vient couronner le tout, en augmentant les dégâts des attaques poisons et insectes.",
-    "mega": "oui",
-    "megaNote": "Méga-Dardargnan x Méga-Brutapode",
-    "expl": [],
-    "tags": "Strat, Stylax, Expérimentale, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "dardargnan-x-brutapode"
-   }
+   "idx": 50
   },
   {
    "d": "2026-11-30T22:57:22.685Z",
@@ -29750,27 +29472,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "blindepique-x-galeking",
-   "idx": 49,
-   "avant": {
-    "nom": "Blindépique x Galeking",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Blindépique",
-    "b": "Galeking",
-    "types": "Plante/Combat/Roche/Acier",
-    "talents": "Engrais / Pare-balles / Fermeté / Tête de Roc / Heavy Metal",
-    "adn": "",
-    "desc": "Méga-fusion thématique ARMURE VIVANTE.\n\nDouble type Acier/Plante à l'instar du célébrissime Noacier. \nUn méga-Galéking avec les capacités régénératives de Blindépique. \n\nFonctionnerait bien dans une équipe distorsion. Bonne synergie avec un Lugulabre ou Malvalame.\n\nIdéal pour protéger tout un groupe de tirs ennemis ( talent pare-balles + filtre + immense défense )",
-    "mega": "oui",
-    "megaNote": "Méga-Blindépique x Méga-Galeking",
-    "expl": [],
-    "tags": "Strat, Thématique, Stylax, Méga-fusion, Spécialisée, Défensif",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "blindepique-x-galeking"
-   }
+   "idx": 49
   },
   {
    "d": "2026-11-30T22:58:36.771Z",
@@ -29783,27 +29485,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "tyranocif-x-steelix",
-   "idx": 47,
-   "avant": {
-    "nom": "Tyranocif x Steelix",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Tyranocif",
-    "b": "Steelix",
-    "types": "Roche/Acier/Sol/Ténèbres",
-    "talents": "Sable Volant / Tension / Fermeté / Tête de Roc / Sans Limite",
-    "adn": "",
-    "desc": "Méga-Fusion Sable Volant x Force Sable dans la forme méga + type roche pour bénéficier du bonus de défense spécial lors de la tempête sable, octroyé aux pokémons de type roche.\n\nFusion semblable à celle de l'élu Gérard, mais cette fois-ci en version méga.\nà noter que la partie Steelix peut être remplacée par un Méga-Carchacrok Force Sable.",
-    "mega": "oui",
-    "megaNote": "Méga-Tyranocif x Méga-Steelix",
-    "expl": [],
-    "tags": "Strat, Stylax, Climat, Sable, Méga-fusion",
-    "real": "Fusion de l'élu Gérard ( il est MORT )",
-    "pour": "Gérard ( MORT )",
-    "par": "Marlou'ent",
-    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/208.248.png",
-    "id": "tyranocif-x-steelix"
-   }
+   "idx": 47
   },
   {
    "d": "2026-11-30T22:59:52.812Z",
@@ -29816,27 +29498,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "sharpedo-x-mysdibule",
-   "idx": 32,
-   "avant": {
-    "nom": "Sharpedo x Mysdibule",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Sharpedo",
-    "b": "Mysdibule",
-    "types": "Eau/Ténèbres/Acier/Fée",
-    "talents": "Turbo / Peau dure / Sans Limite / Intimidation / Hyper Cutter",
-    "adn": "",
-    "desc": "Méga-fusion \"dent de la mer\" morsure ultime.\nOn cumule le talent Sans Limite de la forme de base, aux talents Prognathe et Coloforce octroyés par la méga-évolution.",
-    "mega": "oui",
-    "megaNote": "Méga-Sharpedo x Méga-Mysdibule",
-    "expl": [],
-    "tags": "Strat, Thématique, Stylax, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "https://ifd-spaces.sfo2.cdn.digitaloceanspaces.com/custom/437.300.png",
-    "id": "sharpedo-x-mysdibule"
-   }
+   "idx": 32
   },
   {
    "d": "2026-11-30T23:00:59.360Z",
@@ -29849,27 +29511,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "sepiatroce-x-trioxhydre",
-   "idx": 26,
-   "avant": {
-    "nom": "Sépiatroce x Trioxhydre",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Sépiatroce",
-    "b": "Trioxhydre",
-    "types": "Psy/Ténèbres/Dragon",
-    "talents": "Contestation / Lévitation",
-    "adn": "",
-    "desc": "Méga-fusion qui cumule les talents contestation + lernean : le spam de draco-météor va faire très mal.\nEssentiellement un trioxhydre sous stéroïde, thématique fusion super-méchante.",
-    "mega": "oui",
-    "megaNote": "Méga-Sépiatroce x Méga-Trioxhydre",
-    "expl": [],
-    "tags": "Aéroporté, Thématique, Strat, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "sepiatroce-x-trioxhydre"
-   }
+   "idx": 26
   },
   {
    "d": "2026-11-30T23:02:26.274Z",
@@ -29882,27 +29524,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "trioxhydre-x-kravarech",
-   "idx": 28,
-   "avant": {
-    "nom": "Trioxhydre x Kravarech",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Trioxhydre",
-    "b": "Kravarech",
-    "types": "Dragon/Poison/Ténèbres",
-    "talents": "Lévitation / Adaptabilité / Point Poison / Toxitouche",
-    "adn": "",
-    "desc": "Trioxhydre et Kravarech se complètent à merveille ; Accès au type poison/ténèbres + lévitation qui ne comporte aucune faiblesse ; potentiel méga + accès à d'excellents talents de manière générale.",
-    "mega": "oui",
-    "megaNote": "Méga-Trioxhydre x Méga-Kravarech",
-    "expl": [],
-    "tags": "Aéroporté, Strat, Méga-fusion",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "trioxhydre-x-kravarech"
-   }
+   "idx": 28
   },
   {
    "d": "2026-11-30T23:03:47.483Z",
@@ -29916,27 +29538,7 @@
    "msg": "Modification : Famille d'idées, Tags",
    "coll": "propositions",
    "ref": "zoroark-x-pijako",
-   "idx": 42,
-   "avant": {
-    "nom": "Zoroark x Pijako",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Zoroark",
-    "b": "Pijako",
-    "types": "Ténèbres/Vol/Normal/Spectre",
-    "talents": "Illusion / Regard Vif / Pieds confus / Cœur de Coq",
-    "adn": "",
-    "desc": "Fusion spécialisée dans l'infiltration : cumule l'illusion de Zoroark pour passer inaperçu, et la capacité Babil de Pijako pour créer des illusions auditives à destination de ses victimes.\n\nEn prime, la fusion se targue d'être Aéroporté, ce qui ajoute de l'utilité supplémentaire.\n\nIdéal pour un personnage doté de la compétence Infiltration.",
-    "mega": "oui",
-    "megaNote": "Méga-Zoroark et Méga-Pijako de pokémon insurgence",
-    "expl": [],
-    "tags": "Thématique, Spécialisée, Infiltration, Aéroporté",
-    "real": "",
-    "pour": "",
-    "par": "PijakoDeter",
-    "img": "",
-    "id": "zoroark-x-pijako"
-   }
+   "idx": 42
   },
   {
    "d": "2026-11-30T23:08:07.117Z",
@@ -29949,27 +29551,7 @@
    "msg": "Modification : Tags",
    "coll": "propositions",
    "ref": "blindepique-x-galeking",
-   "idx": 49,
-   "avant": {
-    "nom": "Blindépique x Galeking",
-    "kind": "",
-    "base": "Méga-Fusions",
-    "a": "Blindépique",
-    "b": "Galeking",
-    "types": "Plante/Combat/Roche/Acier",
-    "talents": "Engrais / Pare-balles / Fermeté / Tête de Roc / Heavy Metal",
-    "adn": "",
-    "desc": "Méga-fusion thématique ARMURE VIVANTE.\n\nDouble type Acier/Plante à l'instar du célébrissime Noacier. \nUn méga-Galéking avec les capacités régénératives de Blindépique. \n\nFonctionnerait bien dans une équipe distorsion. Bonne synergie avec un Lugulabre ou Malvalame.\n\nIdéal pour protéger tout un groupe de tirs ennemis ( talent pare-balles + filtre + immense défense )",
-    "mega": "oui",
-    "megaNote": "Méga-Blindépique x Méga-Galeking",
-    "expl": [],
-    "tags": "Strat, Thématique, Stylax, Méga-fusion, Spécialisée, Défensif",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "blindepique-x-galeking"
-   }
+   "idx": 49
   },
   {
    "d": "2026-11-30T23:28:47.328Z",
@@ -29994,8 +29576,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "mysdibule-x-momartik",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-11-30T23:36:20.801Z",
@@ -30018,8 +29599,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "amphinobi-x-limaspeed",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-02T12:10:54.358Z",
@@ -30030,55 +29610,7 @@
    "msg": "Suppression",
    "coll": "persos",
    "ref": "api",
-   "idx": 145,
-   "avant": {
-    "id": "api",
-    "nom": "Api",
-    "famille": "",
-    "classe": "",
-    "sous": "Agente des services intérieurs de Kalos-Nord, nom de code Absol Chromatique",
-    "cat": "Non rencontrés",
-    "lieu": "volcanopark",
-    "img": "",
-    "images": [],
-    "extras": "",
-    "relations": [],
-    "appart": [
-     "{418} Gouvernement Kalos-Nord | Agente des services intérieurs, nom de code Absol Chromatique"
-    ],
-    "recherche": "Api; Absol Chromatique; PIRE escouade",
-    "equipe": [
-     {
-      "raw": "{418} Engloutyran (Bouftou), niveau 50"
-     },
-     {
-      "raw": "{418} Câblifère (Câblifère), niveau 50"
-     },
-     {
-      "raw": "{418} Ama-Ama (Cailloux), niveau 50"
-     },
-     {
-      "raw": "{418} Pierroteknik (Kaboum), niveau 50"
-     },
-     {
-      "raw": "{418} Zéroïd (Câlinou), niveau 50"
-     },
-     {
-      "raw": "{418} Katagami (Couptou), niveau 50"
-     }
-    ],
-    "bio": [
-     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Son profil : « Nom : Api. Âge : 24 ans. Anniversaire : 30 octobre. Statut : agente des services intérieurs de Kalos-Nord. Nom de code : Absol Chromatique. » Elle est « Certifiée équivalent quatre badges ».",
-     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Ses compétences : « Chuchoteur - +4. Survivalisme - +3. Instinct - +3 », l'Instinct étant un « mélange entre Observation, Psychologue et Ésotérisme », puis « Cuisine - +2. Stratégie - Malus -2. »",
-     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) À l'aise dans la nature, mais avec un « sens de l'orientation complètement à la ramasse » : partie pour « la réserve de Toitiers », à Kalos-Nord, elle se retrouve au Volcanopark. Son Engloutyran lui ouvre un passage en dévorant la forêt, et un ranger veut l'arrêter « pour avoir illégalement franchi la frontière ».",
-     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Le ranger lance son Caninos : Cailloux, l'Ama-Ama d'Api, l'écrase, puis enferme le ranger « à l'intérieur de son corps creux ». Elle repart assise sur son Pokémon : « On y va, tu recraches l'autre quand t'as envie. »",
-     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) À la nuit, elle demande l'hospitalité au domaine d'Élie Desplanques, un manoir isolé « à une quinzaine de kilomètres de la frontière vers Kalos-Nord ». Il l'héberge contre un service : assurer la sécurité face au « Bateleur Cruel », un voleur qui en aurait après sa vie. Elle se présente : « Api, juste Api. Comme la pomme de rainette, sauf que c'est la pomme d'Api. C'est pour ça que j'ai les cheveux rouges. »",
-     "{418} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 1) Le lendemain, elle veut repasser la frontière ; le majordome lui apprend qu'elle est « déjà inscrite » au « grand tournoi de dresseurs dans les larges sous-sols » du domaine. Elle tombe alors sur Florence De La Nuvelle, qui l'entraîne avec elle.",
-     "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Duel d'échauffement dans les jardins : Couptou, son Katagami, perd contre Bellune, la Roserade Delta de Florence, et réduit les haies en pétales. Api avoue : « Je pige rien à la stratégie, d'habitude j'envoie un pokémon au hasard et ça fait le taf. » Ce qu'elle veut : « un salaire et un coin tranquille où vivre ».",
-     "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Elle dit avoir fait un virement à son « copain », hospitalisé : « L'acteur Unysien super méga populaire, le vrai Brad Snubb », qui « avait juste besoin de 20 000 pokédollars ».",
-     "{419} (Spin-off « La PIRE escouade de Kalos-Sud », chap. 1, partie 2) Dans la bibliothèque, elle flaire un passage secret derrière un mur nu. Croyant envoyer Cailloux, elle libère Kaboum, son Pierroteknik, qui explose : le mur tombe, la bibliothèque prend feu, et les deux femmes s'engouffrent dans les sous-sols. Dans une grande salle, un colosse endetté, Balt, poursuivi par trois dresseurs, leur demande de l'aide. Le récit s'arrête là : « À suivre... »"
-    ]
-   }
+   "idx": 145
   },
   {
    "d": "2026-12-02T12:25:00.000Z",
@@ -30724,6 +30256,30 @@
    "coll": "persos",
    "ref": "daniel-racaille",
    "idx": null
+  },
+  {
+   "d": "2026-12-03T02:32:01.620Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Hariyama x Golemastoc",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "hariyama-x-golemastoc",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37489,6 +37045,31 @@
    "par": "Marlou'ent",
    "img": "portraits/accelgor-x-greninja-mx3wpp4y.webp",
    "id": "amphinobi-x-limaspeed"
+  },
+  {
+   "nom": "Hariyama x Golemastoc",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Hariyama",
+   "b": "Golemastoc",
+   "types": "Sol/Spectre/Combat",
+   "talents": "Poing-de-Fer / Annule Garde / Maladresse / Isograisse / Cran / Sans-Limite",
+   "adn": "",
+   "desc": "Un titan qui donne des GIFLES de GITAN.\n\nLe GITAN colossal.",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [
+    "Combine les talents : Poing-de-Fer x Sans-Limite pour faire très très mal avec les poings élémentaires.",
+    "Possibilité de rajouter Annule-Garde pour empêcher Dynamopoing d'échouer. ( Essentiellement un close-combat sans contrepartie négative ; perte de la confusion sur l'adversaire avec Sans-Limite nonobstant  )",
+    "+ Abîme qui touche à coup sûr avec Annule-Garde ( Golemastoc peut uniquement apprendre Abîme dans pokémon Z-A, car son talent annule-garde n'existe pas : à voir si il peut quand même l'apprendre dans cette fic )",
+    "Excellent type offensif Combat/Spectre."
+   ],
+   "tags": "Strat, Aéroporté, troll",
+   "real": "",
+   "pour": "",
+   "par": "Bizzaroident",
+   "img": "",
+   "id": "hariyama-x-golemastoc"
   }
  ]
 }
