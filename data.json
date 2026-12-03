@@ -30406,6 +30406,30 @@
     "img": "",
     "id": "astronelle-x-exagide"
    }
+  },
+  {
+   "d": "2026-12-03T08:21:39.065Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Gouroutan x Apireine",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "ADN mystère recensé",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "gouroutan-x-apireine",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37250,6 +37274,32 @@
    "par": "Marlou'ent",
    "img": "",
    "id": "astronelle-x-exagide"
+  },
+  {
+   "nom": "Gouroutan x Apireine",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Gouroutan",
+   "b": "Apireine",
+   "types": "Normal/Psy/Insecte/Vol",
+   "talents": "Pression / Tension / Prestance Royale / Télépathe / Attention / Symbios",
+   "adn": "ADN mystère Apireine, non éprouvé, censé améliorer les attaques d'Appel d'Apireine ( Appel Soin, Appel attaque, etc ) : chapitre 424",
+   "desc": "Thématique \"pokémon donneur d'ordre.\"\n\nCapacité fusion Attaque d'Appel d'Apireine x Sommation de Gouroutan pour que les rejetons d'Apireine agissent deux fois + ADN mystère APIREINE qui améliore les attaques d'Appels.",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Possiblement très très nul.",
+    "Il faut également s'assurer que le pokémon soit bien une femelle lors de l'éclosion, sinon il sera impossible pour ce pokémon d'évoluer.\nInjection d'œstrogène dans l'œuf pour influencer le genre ?",
+    "De part la capacité intrinsèque de ce pokémon à donner des ordres, je soupçonne qu'il puisse être un \"Lieutenant Autonome\", comme Farfureur aurait pu le devenir en évoluant dans sa forme Dimoret : https://www.jeuxvideo.com/forums/message/1298123295",
+    "Gouroutan : \"D'un mouvement de son éventail tissé avec des feuilles et des poils, il peut manipuler les Pokémon et les forcer à agir selon sa volonté.\"",
+    "\"On le prenait autrefois pour un être humain, car on le voyait souvent donner des ordres aux Pokémon de la forêt.\""
+   ],
+   "tags": "troll, Abomination, Expérimentale, Aéroporté, Thématique",
+   "real": "",
+   "pour": "",
+   "par": "Marlou'ent",
+   "img": "",
+   "id": "gouroutan-x-apireine"
   }
  ]
 }
