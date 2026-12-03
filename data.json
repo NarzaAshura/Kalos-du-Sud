@@ -30280,6 +30280,29 @@
    "ref": "hariyama-x-golemastoc",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-03T03:04:40.132Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Astronelle x Lucanon",
+   "champs": [
+    "Nom de la fiche",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Explications",
+    "Tags",
+    "Dresseurs",
+    "Proposée par"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "astronelle-x-lucanon",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37070,6 +37093,31 @@
    "par": "Bizzaroident",
    "img": "",
    "id": "hariyama-x-golemastoc"
+  },
+  {
+   "nom": "Astronelle x Lucanon",
+   "kind": "",
+   "base": "",
+   "a": "Astronelle",
+   "b": "Lucanon",
+   "types": "Insecte/Psy/Électrik",
+   "talents": "Essaim / Fouille / Télépathie / Lévitation",
+   "adn": "",
+   "desc": "Fusion thématique Drone de reconnaissance avec un CANON intégré.",
+   "mega": "",
+   "megaNote": "",
+   "expl": [
+    "Talent télépathie pour piloter le drone à distance et recevoir ses informations en temps réel.",
+    "Partie Lucanon pour apporter de la puissance de feu via diverses attaques comme Ultralaser, élecanon, etc.",
+    "Dépend fortement de ses ADN mystère pour avoir un bon potentiel en combat.",
+    "Accès à la toile gluante."
+   ],
+   "tags": "Thématique, Aéroporté, Spécialisée, Expérimentale",
+   "real": "",
+   "pour": "Pour Minikeum Jojo",
+   "par": "Pifou",
+   "img": "",
+   "id": "astronelle-x-lucanon"
   }
  ]
 }
