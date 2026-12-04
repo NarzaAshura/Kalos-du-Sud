@@ -30502,6 +30502,30 @@
    "ref": "voiture-tesla",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-04T01:31:49.725Z",
+   "par": "Marlou",
+   "action": "ajout",
+   "cible": "Fusions proposées › Rhinolove x Pyrax",
+   "champs": [
+    "Nom de la fiche",
+    "Famille d'idées",
+    "Premier Pokémon",
+    "Second Pokémon",
+    "Types disponibles",
+    "Talents disponibles",
+    "Description brève",
+    "Potentiel méga",
+    "Tags",
+    "Proposée par",
+    "Image"
+   ],
+   "msg": "Ajout",
+   "coll": "propositions",
+   "ref": "rhinolove-x-pyrax",
+   "idx": null,
+   "avant": null
   }
  ],
  "acces": {
@@ -37459,6 +37483,26 @@
    "par": "Elon Musk",
    "img": "portraits/tesla-mx7czy4j.webp",
    "id": "voiture-tesla"
+  },
+  {
+   "nom": "Rhinolove x Pyrax",
+   "kind": "",
+   "base": "Autres possibilités",
+   "a": "Rhinolove",
+   "b": "Pyrax",
+   "types": "Psy/Vol/Insecte/Feu",
+   "talents": "Simple / Inconscient / Maladresse / Corps-Ardent / Essaim",
+   "adn": "",
+   "desc": "Talent Simple qui double l'efficacité de Papillodanse.\nAéroporté + Accès à inconscient et relais.\n\nCorps-Ardent pour punir les attaquants physiques.",
+   "mega": "non",
+   "megaNote": "",
+   "expl": [],
+   "tags": "Strat, Aéroporté, Stylax",
+   "real": "",
+   "pour": "",
+   "par": "Bizzaroident",
+   "img": "portraits/image-2026-12-04-022743326-mx8b0nw0.webp",
+   "id": "rhinolove-x-pyrax"
   }
  ]
 }
