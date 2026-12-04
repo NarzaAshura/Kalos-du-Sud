@@ -30526,6 +30526,39 @@
    "ref": "rhinolove-x-pyrax",
    "idx": null,
    "avant": null
+  },
+  {
+   "d": "2026-12-04T01:35:44.002Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Cléopsytra x Castorno",
+   "champs": [
+    "Explications"
+   ],
+   "msg": "Modification : Explications",
+   "coll": "propositions",
+   "ref": "cleopsytra-x-castorno",
+   "idx": 29,
+   "avant": {
+    "nom": "Cléopsytra x Castorno",
+    "kind": "",
+    "base": "Autres possibilités",
+    "a": "Cléopsytra",
+    "b": "Castorno",
+    "types": "Psy/Eau/Normal",
+    "talents": "Turbo / Lunatique / Simple / Inconscient / Fouille / Opportuniste",
+    "adn": "",
+    "desc": "La schizophrénie transformée en arme de destruction massive.\nLe talent Simple double les placements passifs générés par Turbo et Lunatique, ce qui augmente drastiquement le potentiel destructeur de la capacité Force ajoutée.",
+    "mega": "non",
+    "megaNote": "",
+    "expl": [],
+    "tags": "Strat, troll",
+    "real": "",
+    "pour": "",
+    "par": "Marlou'ent",
+    "img": "",
+    "id": "cleopsytra-x-castorno"
+   }
   }
  ],
  "acces": {
@@ -36089,7 +36122,13 @@
    "desc": "La schizophrénie transformée en arme de destruction massive.\nLe talent Simple double les placements passifs générés par Turbo et Lunatique, ce qui augmente drastiquement le potentiel destructeur de la capacité Force ajoutée.",
    "mega": "non",
    "megaNote": "",
-   "expl": [],
+   "expl": [
+    "Talent Simple, type Normal/Psy",
+    "----- 3 points à répartir -----",
+    "+ Lien partiel\n+ Ajout de talent : Turbo\n+ Ajout de talent : Lunatique",
+    "---------------------------------",
+    "Lui apprendre abri, clonage, et atterrissage."
+   ],
    "tags": "Strat, troll",
    "real": "",
    "pour": "",
