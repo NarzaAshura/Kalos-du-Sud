@@ -30354,8 +30354,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "hariyama-x-golemastoc",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-03T03:04:40.132Z",
@@ -30377,8 +30376,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "astronelle-x-lucanon",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-03T03:14:12.262Z",
@@ -30391,32 +30389,7 @@
    "msg": "Modification : Famille d'idées",
    "coll": "propositions",
    "ref": "astronelle-x-lucanon",
-   "idx": 84,
-   "avant": {
-    "nom": "Astronelle x Lucanon",
-    "kind": "",
-    "base": "",
-    "a": "Astronelle",
-    "b": "Lucanon",
-    "types": "Insecte/Psy/Électrik",
-    "talents": "Essaim / Fouille / Télépathie / Lévitation",
-    "adn": "",
-    "desc": "Fusion thématique Drone de reconnaissance avec un CANON intégré.",
-    "mega": "",
-    "megaNote": "",
-    "expl": [
-     "Talent télépathie pour piloter le drone à distance et recevoir ses informations en temps réel.",
-     "Partie Lucanon pour apporter de la puissance de feu via diverses attaques comme Ultralaser, élecanon, etc.",
-     "Dépend fortement de ses ADN mystère pour avoir un bon potentiel en combat.",
-     "Accès à la toile gluante."
-    ],
-    "tags": "Thématique, Aéroporté, Spécialisée, Expérimentale",
-    "real": "",
-    "pour": "Pour Minikeum Jojo",
-    "par": "Pifou",
-    "img": "",
-    "id": "astronelle-x-lucanon"
-   }
+   "idx": 84
   },
   {
    "d": "2026-12-03T03:55:20.865Z",
@@ -30438,8 +30411,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "astronelle-x-exagide",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-03T04:49:14.649Z",
@@ -30453,35 +30425,7 @@
    "msg": "Modification : Famille d'idées, Explications",
    "coll": "propositions",
    "ref": "astronelle-x-exagide",
-   "idx": 85,
-   "avant": {
-    "nom": "Astronelle x Exagide",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Astronelle",
-    "b": "Exagide",
-    "types": "Insecte/Psy/Acier/Spectre",
-    "talents": "Essaim / Fouille / Télépathie / Déclic Tactique",
-    "adn": "",
-    "desc": "Drone de reconnaissance polyvalent, Insecte/Acier.\n\nLe bouclier d'Exagide devient la soucoupe volante / L'épée devient l'insecte.",
-    "mega": "",
-    "megaNote": "",
-    "expl": [
-     "En forme défensive, l'insecte est logé dans sa soucoupe volante, à l'abri.",
-     "En forme offensive, l'insecte sort de sa soucoupe volante et s'expose pour TAPER.",
-     "-------------------------",
-     "Exagide et Astronelle ont des statistiques similaires, ce qui assure le bon fonctionnement du talent Déclic Tactique.",
-     "La fusion a un excellent recueil de capacités plutôt complémentaires :",
-     "Grosso modo il s'agit d'un Exagide avec accès à soin ; plénitude pour se placer sur le spécial \n( mais peut tout aussi bien taper sur le physique grâce à Déclic Tactique ) ; accès à la toile gluante et autres joyeusetés telles que distorsion, interversion, hypnose, onde folie, échange...",
-     "Bonne fusion pour tenter de découvrir l'ADN mystère d'Astronelle ( si l'ADN mystère échoue, la fusion restera plutôt correcte grâce à son excellent type, recueil de capacité, et talent Déclic tactique )"
-    ],
-    "tags": "Thématique, troll, Expérimentale, Stylax",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "astronelle-x-exagide"
-   }
+   "idx": 85
   },
   {
    "d": "2026-12-03T08:21:39.065Z",
@@ -30504,8 +30448,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "gouroutan-x-apireine",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-03T08:59:09.716Z",
@@ -30527,8 +30470,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "astronelle-x-neitram",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-03T09:08:54.934Z",
@@ -30552,8 +30494,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "malamandre-x-apireine",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-03T09:36:49.378Z",
@@ -30576,8 +30517,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "voiture-tesla",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-04T01:31:49.725Z",
@@ -30600,8 +30540,7 @@
    "msg": "Ajout",
    "coll": "propositions",
    "ref": "rhinolove-x-pyrax",
-   "idx": null,
-   "avant": null
+   "idx": null
   },
   {
    "d": "2026-12-04T01:35:44.002Z",
@@ -30614,27 +30553,7 @@
    "msg": "Modification : Explications",
    "coll": "propositions",
    "ref": "cleopsytra-x-castorno",
-   "idx": 29,
-   "avant": {
-    "nom": "Cléopsytra x Castorno",
-    "kind": "",
-    "base": "Autres possibilités",
-    "a": "Cléopsytra",
-    "b": "Castorno",
-    "types": "Psy/Eau/Normal",
-    "talents": "Turbo / Lunatique / Simple / Inconscient / Fouille / Opportuniste",
-    "adn": "",
-    "desc": "La schizophrénie transformée en arme de destruction massive.\nLe talent Simple double les placements passifs générés par Turbo et Lunatique, ce qui augmente drastiquement le potentiel destructeur de la capacité Force ajoutée.",
-    "mega": "non",
-    "megaNote": "",
-    "expl": [],
-    "tags": "Strat, troll",
-    "real": "",
-    "pour": "",
-    "par": "Marlou'ent",
-    "img": "",
-    "id": "cleopsytra-x-castorno"
-   }
+   "idx": 29
   },
   {
    "d": "2026-12-07T00:25:00.000Z",
@@ -31122,6 +31041,41 @@
    "coll": "chrono",
    "ref": "3-juillet-2025-ep-431",
    "idx": null
+  },
+  {
+   "d": "2026-12-14T15:52:11.910Z",
+   "par": "Marlou",
+   "action": "modif",
+   "cible": "Fusions proposées › Méga-Fusions",
+   "champs": [
+    "Explications"
+   ],
+   "msg": "Modification : Explications",
+   "coll": "propositions",
+   "ref": "mega-fusions",
+   "idx": 80,
+   "avant": {
+    "nom": "Méga-Fusions",
+    "kind": "base",
+    "base": "Méga-Fusions",
+    "a": "",
+    "b": "",
+    "types": "",
+    "talents": "",
+    "adn": "",
+    "desc": "Catégorie qui recense toutes les fusions susceptibles de méga-évoluer.",
+    "mega": "",
+    "megaNote": "",
+    "expl": [
+     "Fusion susceptible de méga-évoluer : Fusion basée sur deux pokémons capables de méga-évoluer."
+    ],
+    "tags": "",
+    "real": "",
+    "pour": "",
+    "par": "",
+    "img": "portraits/clipart1954727-mx3tue7t.webp",
+    "id": "mega-fusions"
+   }
   }
  ],
  "acces": {
@@ -37836,7 +37790,7 @@
    "mega": "",
    "megaNote": "",
    "expl": [
-    "Fusion susceptible de méga-évoluer : Fusion basée sur deux pokémons capables de méga-évoluer."
+    "à garder en tête que le potentiel méga peut échouer ; à priori, il faudrait à minima que les deux pokémons fusionnés aient au moins un type en commun. \nPeut-être même faudrait-il que les deux pokémons soient issus d'une même catégorie d'œuf."
    ],
    "tags": "",
    "real": "",
